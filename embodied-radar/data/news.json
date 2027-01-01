@@ -1,26 +1,106 @@
 {
-  "updated_at": "2026-12-31 06:20 UTC",
+  "updated_at": "2027-01-01 06:54 UTC",
   "timezone": "原始来源日期；更新时间为UTC",
   "items_count": 150,
   "category_counts": {
-    "application": 18,
-    "news": 46,
+    "news": 48,
+    "company": 27,
+    "application": 15,
     "industry": 12,
-    "jobs": 8,
-    "company": 26,
+    "interviews": 7,
+    "technology": 31,
     "events": 4,
-    "technology": 30,
-    "interviews": 6
+    "jobs": 6
   },
   "fetch_warning": "",
   "items": [
     {
-      "date": "2026-12-31",
-      "category": "application",
-      "title": "雷军晒小米汽车超级工厂机器人作业 - 新浪网",
-      "summary": "雷军晒小米汽车超级工厂机器人作业 新浪网",
+      "date": "2027-01-01",
+      "category": "news",
+      "title": "特斯拉最新人形机器人踢足球、搬沙发，马斯克称“自主完成任务” - 东方财富",
+      "summary": "特斯拉最新人形机器人踢足球、搬沙发，马斯克称“自主完成任务” 东方财富",
+      "source": "东方财富",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBtdlEwOGhKNlFFdlNfdklMTnBqdHJNRUxNNWE2ekFiSjNrWHdXMnFyUzZzYUVaSUN0Z3F4cFJ4QWJ4S3Blc2VBUkFCdGlrVWh5ZnhFYXZVcWJrbG1kOFBrb2JZWUxadw?oc=5",
+      "confidence": "媒体检索线索 · 请核对原文",
+      "evidence_type": "media_lead"
+    },
+    {
+      "date": "2027-01-01",
+      "category": "news",
+      "title": "特斯拉发布，最新人形机器人实际运行画面 - 凤凰网财经",
+      "summary": "特斯拉发布，最新人形机器人实际运行画面 凤凰网财经",
+      "source": "凤凰网财经",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5zY0ZmMlNDeE1GNVBBLW5aSF94QVRUTkoyc1BRdjVkUG1xcHhwV1JRVXduVHBGZDZkb3ZqWk5KWTRzQm9pMzBFTGtfSk9sWjdN?oc=5",
+      "confidence": "媒体检索线索 · 请核对原文",
+      "evidence_type": "media_lead"
+    },
+    {
+      "date": "2027-01-01",
+      "category": "news",
+      "title": "渐冻症病人蔡磊：2027年希望有“具身智能分身”陪伴妻儿与母亲 - 广州日报新花城",
+      "summary": "渐冻症病人蔡磊：2027年希望有“具身智能分身”陪伴妻儿与母亲 广州日报新花城",
+      "source": "广州日报新花城",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMXBiTlhkTWJoVmhNa2VhOUltSVdIbXBqbTR6cFlLSkl0NDBVTVptdDZCZWpUb1NuRWVvMzVDWURGV0hnMm9NTWJhcmgwQUpoZFNvcDhIckNtUGhfcnBBXy10a24yeU1HTVlScG1Qc2N5a0ZJc1JGbWNUVUpsYTF1U0MtWXJiUVRpS2c?oc=5",
+      "confidence": "媒体检索线索 · 请核对原文",
+      "evidence_type": "media_lead"
+    },
+    {
+      "date": "2027-01-01",
+      "category": "news",
+      "title": "机器人化身“小小航海员”，全国首个航海主题具身智能联合体在沪成立 - 上观",
+      "summary": "机器人化身“小小航海员”，全国首个航海主题具身智能联合体在沪成立 上观",
+      "source": "上观",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE02bHpmZEhINDZuT29pOVNwU20tQnhPQTRQZll4TFpuWG5BM3FkcmJtY0ZGcGNURE9qM3lHN0tlTUhTdjEyZHZudDI0OGVtb21uNllRUll6Y21aZ0d1?oc=5",
+      "confidence": "媒体检索线索 · 请核对原文",
+      "evidence_type": "media_lead"
+    },
+    {
+      "date": "2027-01-01",
+      "category": "news",
+      "title": "哈工程人形机器人冰面列队踏冰起舞 - 新浪网",
+      "summary": "哈工程人形机器人冰面列队踏冰起舞 新浪网",
       "source": "新浪网",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORHU4alFLcExDUS1QRU0wLVo1SVJvbXNvcEZGMWhsdEY0Z0EtYkRNTVhrS0E0UUxJUlVNMDllNUE1YXctWFkyc0lsNUIxMEdSV296aXVvbGEzSVV5TXdjOEpKczRERmhzLXNlc0FMdnl6TVdUWVk2N01sTzF4YTBjSg?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4ya3VkU2FUWVpuc2pmemlldFZTT0E2MzZxbmJQc0N2c0JLR3FCbUlPbVdoNmV5UE4td3FEbnNhOGY2Mzl5Wm0xdEtuUmdyUVYyVk5Sa1NuaDRHT25wdmtGemNQVFdVdHdBQUxKVHgzajJfZw?oc=5",
+      "confidence": "媒体检索线索 · 请核对原文",
+      "evidence_type": "media_lead"
+    },
+    {
+      "date": "2027-01-01",
+      "category": "company",
+      "title": "吉利成立智能体产业军团，具身机器人EvaBot 2027年量产对供应链意味着什么？ - 网通社汽车",
+      "summary": "吉利成立智能体产业军团，具身机器人EvaBot 2027年量产对供应链意味着什么？ 网通社汽车",
+      "source": "网通社汽车",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9xblRlNEFJaEd0N2xKWTJyWnYtZkJTUERRSzhGNmZUbThuYmp6dWtReGs4bXlTaG5qdlZfQi1HQXRfVUlDdnlxdHpwVWVVSTRvUUJjRGxHYmhxd3M?oc=5",
+      "confidence": "媒体检索线索 · 请核对原文",
+      "evidence_type": "media_lead"
+    },
+    {
+      "date": "2027-01-01",
+      "category": "company",
+      "title": "出海账本｜吉利具身机器人EvaBot拟2027年落地，这笔AI投资怎么算 - 网通社汽车",
+      "summary": "出海账本｜吉利具身机器人EvaBot拟2027年落地，这笔AI投资怎么算 网通社汽车",
+      "source": "网通社汽车",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9GUl9iX3RtUlU4Z3NVLUdPMzU0bExpaW43WkhfaGVaMnV0VTlMVEo5eWNBMTlsTVM2MTZrQ1Y5QVpCVkthR2k4MGpKZXY0LUR3T0R5eDhmSFB0Nzg?oc=5",
+      "confidence": "媒体检索线索 · 请核对原文",
+      "evidence_type": "media_lead"
+    },
+    {
+      "date": "2027-01-01",
+      "category": "news",
+      "title": "主题乐园联手具身智能跨界融合 为科技文旅市场打开增长新空间 - 央视网",
+      "summary": "主题乐园联手具身智能跨界融合 为科技文旅市场打开增长新空间 央视网",
+      "source": "央视网",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9Jd2t4SHU2bHByX19keUxmd0RMMElOQW5OOV9Ib0pOelI4WnlWeFZSSk1jdFpiazBfb2ZEOXNwMUFKU2RxVnJ6WEQyWXZnS1BzTWt6UHc1S0JKWFpQR2hZSTFQa1Nxb3FuS0J3cXhkWFBPOFhPbks2TA?oc=5",
+      "confidence": "媒体检索线索 · 请核对原文",
+      "evidence_type": "media_lead"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "news",
+      "title": "这年头具身大模型的就业面，属实有点广了啊… - 量子位",
+      "summary": "这年头具身大模型的就业面，属实有点广了啊… 量子位",
+      "source": "qbitai.com",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBPVnBETmlWSTVZWVJFelpxb21TLTBUNWM2VkdmbWoySWhGTmFZWGtVTm1wZllMZzhSd0FKMnA4NGRpbU52alcwQVNzdGVlRl9ldVBSRw?oc=5",
       "confidence": "媒体检索线索 · 请核对原文",
       "evidence_type": "media_lead"
     },
@@ -37,10 +117,80 @@
     {
       "date": "2026-12-31",
       "category": "application",
+      "title": "被老外追到工厂的酷库机器人卖爆全球丨外籍主播探广货 - 21财经",
+      "summary": "被老外追到工厂的酷库机器人卖爆全球丨外籍主播探广货 21财经",
+      "source": "21财经",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNekowYklEckRBcUFLcEZxM1d4d1Z5LWlHZkdiNU5UTm9rVWcwUGUyblhjdHV6Y2E4VVU4Q3NZeC0xb05BcEI5V3BlcHAxdWlGRW5lVEZtQmhxbjZoeEdiNVByXzRCalJoeUptMl84U0VHRDBneHJTVzRpRGQ0Z0tWY19HOXRMcHRJbUJJbw?oc=5",
+      "confidence": "媒体检索线索 · 请核对原文",
+      "evidence_type": "media_lead"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "news",
+      "title": "虹软科技12月31日回应具身智能话题：视觉底座延伸至具身智能场景，优势体现在端侧感知与多传感器融合 - 证券之星",
+      "summary": "虹软科技12月31日回应具身智能话题：视觉底座延伸至具身智能场景，优势体现在端侧感知与多传感器融合 证券之星",
+      "source": "证券之星",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4yTERDZkJ1ZHRlRktCNnU4QlNNbDR2bklia1QtUUdEanRrY2lNQ2lSWV9nTGZNSU14bC1PM2xDdnYtLU9PLWdWdk9lejRCblhtZm5DeEx3N01BNDB3QlduQTF3?oc=5",
+      "confidence": "媒体检索线索 · 请核对原文",
+      "evidence_type": "media_lead"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "news",
+      "title": "自变量机器人入选证券之星2026年度“未来力量”具身智能先锋榜_公司新闻 - 证券之星",
+      "summary": "自变量机器人入选证券之星2026年度“未来力量”具身智能先锋榜_公司新闻 证券之星",
+      "source": "证券之星",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5KTGVaSWdtNzY4RXBCZ3Nzanluc1VCaDhlR3h5bGNKdU10N0Z5Qko0TkJPVEJDb1NCZEdkSGFqWm9XcWpQbE9YYmliVmZKNld3ZXhySVIzMWZrTnM4bFpLRFJBVUI?oc=5",
+      "confidence": "媒体检索线索 · 请核对原文",
+      "evidence_type": "media_lead"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "company",
+      "title": "粤宏远Ａ：金旺达人形机器人相关订单合计金额不足1%_公司新闻 - 证券之星",
+      "summary": "粤宏远Ａ：金旺达人形机器人相关订单合计金额不足1%_公司新闻 证券之星",
+      "source": "证券之星",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5mRFNrZ0xCWVprUE40LUdpUVFxMWlSWm9TbnV0M0daY0FYMERuMEhGOU50MFNPR0Zrd1g3ZTJYYk1Qa01vVW5LWTdNMUNuUEhCY3dtbHdkWEx2VGl1czdUeTh3?oc=5",
+      "confidence": "媒体检索线索 · 请核对原文",
+      "evidence_type": "media_lead"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "application",
       "title": "石景山区发布十大物理AI应用场景，推动具身智能落地应用 - 北京日报",
       "summary": "石景山区发布十大物理AI应用场景，推动具身智能落地应用 北京日报",
       "source": "北京日报",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNV2NpRTVWMXpJMWlCMDVBeHNuREZKcGdQaEQ0UEtYSUgwcWxJYmd6RlYzRXVCZjFxbTRlbndpbmhkMDMtVzFxalJlVW9BTTVMU3paQVc1RnJ3ZEN5LVNCcV9FWUI3RVg4ZjJHMmhYZnZEYU81MV9ZTTA3cC05V1Zob3VWSHhtdVEtZGMtXzFYcEJNWWM0RktnRkdRazJlb0IwNlk4MlFqczBBNllsVEE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOd0RkNW5rbjlUNUF4QWZzOUhEQXNkSmllSjBseEpsSWJUbVB5VnBfbkRWRXlyT0U1ZWVTN1pyZE5zc0QwZFpvWmJ3azhPQlhVcVlfVXFBT3NGZE5wX0tCVGNmYVk0SklQRDlsNGZxSUJfSUhSSVlqWVVCTi1EWHZsOA?oc=5",
+      "confidence": "媒体检索线索 · 请核对原文",
+      "evidence_type": "media_lead"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "company",
+      "title": "看2027｜自变量杨倩：具身智能竞争将转向规模化交付 - 新京报",
+      "summary": "看2027｜自变量杨倩：具身智能竞争将转向规模化交付 新京报",
+      "source": "新京报",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9qTm9wemFSd1ROSE9ZUDBsaHc3R21WZmduVjZ2aHlST2Q5b2pRSjNnQ1c2UHFWalhNN2hYdVJJTDE1dHRFc0ViYmNCNG5rZFhNLXAzU2lHelVjdkNuVi1ZSWRac2g?oc=5",
+      "confidence": "媒体检索线索 · 请核对原文",
+      "evidence_type": "media_lead"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "news",
+      "title": "看2027｜乐享科技郭人杰：人形机器人走进家庭，数据留在本地 - 新京报",
+      "summary": "看2027｜乐享科技郭人杰：人形机器人走进家庭，数据留在本地 新京报",
+      "source": "新京报",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1hbnl0RDdaaC02MmFkb3c3ZnVtdDVCUEo2a2N5YjB3Y1VYeDBLZGdDNU50eDM2UFByN2lnQkE1cjE0SUUxWUQtYUp3N2k1bW9DeGpnQjRsd21DZXZPX1R6akMyaWU?oc=5",
+      "confidence": "媒体检索线索 · 请核对原文",
+      "evidence_type": "media_lead"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "industry",
+      "title": "湘伴丨招商拼什么？浏阳冲刺百亿产业打法已进阶 - 华声在线",
+      "summary": "湘伴丨招商拼什么？浏阳冲刺百亿产业打法已进阶 华声在线",
+      "source": "华声在线",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBrVy1ZLU5RWDNoZFU0R1VYTk1lUzZVd2R5cjUxaXo0T29na2pEbjNwQlJvS2J0dFNBRXRYRExzTjgybjZjYnVQUHZiM1l2WC1xOUpNYzN2eVFEZHpXNUxN?oc=5",
       "confidence": "媒体检索线索 · 请核对原文",
       "evidence_type": "media_lead"
     },
@@ -56,11 +206,21 @@
     },
     {
       "date": "2026-12-31",
-      "category": "jobs",
-      "title": "机器人“教官”：时薪10元，宝妈是主力 - 搜狐网",
-      "summary": "机器人“教官”：时薪10元，宝妈是主力 搜狐网",
-      "source": "搜狐网",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPekZTNWxtaUpWZU9PV1loMy1CSGZmNTluRUp3YkxiZm1jNGNzUmhwRFg5ZWpFTDk0bjRnNThuRFZEZ0VIamtkVEs4NGwzOExfMUZkR2ZZTnVVYUx1OHZSbGpLMldmTnRZaU9nOWNGU2NJbXFCQlI3b1REcnV2SUszc0NNNzB1WVo3?oc=5",
+      "category": "application",
+      "title": "极智嘉中国区服务中心落地苏州 创新机器人备件流动服务 - 东方财富",
+      "summary": "极智嘉中国区服务中心落地苏州 创新机器人备件流动服务 东方财富",
+      "source": "东方财富",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8xVUNtekMzQUdhN1JGQTM1RVlLb182SVgwaVZUdlFuTlFDSlVTbG1SWE1LcGwtSExFb01aUkFnbUs0X0ZhVXlWV1UyWG02MmhIU0RyUEdrWHBfNXlCSWFCdV92TUNMUQ?oc=5",
+      "confidence": "媒体检索线索 · 请核对原文",
+      "evidence_type": "media_lead"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "industry",
+      "title": "机器人牛股，午后“地天板”！OpenAI传来好消息 - 同花顺财经",
+      "summary": "机器人牛股，午后“地天板”！OpenAI传来好消息 同花顺财经",
+      "source": "同花顺财经",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5za0ZSZElFRDZwTEQyZGhRZHZFUkM0X3dQcUtiRUhRNl8wNGExWUhfZjY0SVRHMExwVEpmd2tja0dSbG02NFFCQnVKdjB2RHlTOTN6Q21obEw4VURoUlk3WA?oc=5",
       "confidence": "媒体检索线索 · 请核对原文",
       "evidence_type": "media_lead"
     },
@@ -77,10 +237,50 @@
     {
       "date": "2026-12-31",
       "category": "news",
-      "title": "早盘人形机器人概念震荡反弹，华菱线缆、嵘泰股份涨停，亿嘉和、长盈精密、中控技术、丰立智能等跟涨 - 21财经",
-      "summary": "早盘人形机器人概念震荡反弹，华菱线缆、嵘泰股份涨停，亿嘉和、长盈精密、中控技术、丰立智能等跟涨 21财经",
-      "source": "21财经",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQenVWN0NfLXZWSWd4TXVZRGd4UFBSeWluYjlCOFJSOWUtTW9jU1BocGNES1JFcm9tMDBNWmN5WnZnb3RhX3VpRVVqaUdQdXZlT0hncDVuMkRWREsyQXN2dWw1YldVQkZaMmxSTWNLZlJGLTFjRnVkMDFXNEFIQkgzaUE1OW80dDZZYkREbA?oc=5",
+      "title": "智往未来入选证券之星2026年度“未来力量”具身智能先锋榜_公司新闻 - 证券之星",
+      "summary": "智往未来入选证券之星2026年度“未来力量”具身智能先锋榜_公司新闻 证券之星",
+      "source": "证券之星",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBfcW1MRGIwc0lQT2hPc0h2RFMzOWpjUTVrclFqZjBabzVtckwybHdjVGhhOFo0VG1FSEozRHZvYURCTGdOZHFxR2NpNE04WXctMjM4bTd2Zk1jcHZwQU5iVFNTUVM?oc=5",
+      "confidence": "媒体检索线索 · 请核对原文",
+      "evidence_type": "media_lead"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "application",
+      "title": "数据、无人机与3D打印心脏：麻省理工学院计算机科学与人工智能实验室2015 年亮点 - World Economic Forum",
+      "summary": "数据、无人机与3D打印心脏：麻省理工学院计算机科学与人工智能实验室2015 年亮点 World Economic Forum",
+      "source": "World Economic Forum",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNNWlQcS1sb1Rpa2lQS1I3STBwRmpFeDFPMVlHbWpULXhuOERQS2kzeVQ2R3ZZRXNlUXUzTEJ1TFVMbkVKMG1aZ01GTWcxTGwyaFo1UEhDMjhsMmltY2ZHOGkxcjEwZlFCOEtDMDVOdWpoWVZvaW1xTDBNQ3c3dGlPLTl0MWFnMlBEa29obTNBblIwdE5JS2V5X0l4N2JKc3B0MjZsRm5fejM5OE5LS0E5Z013TWM2MmRXX291dHpNbHFuTFVUVXg5MHVBR3hKYk9lLUNPVWNCSVhsUmhzd2xVaWQzOVd4RjhVdms0ejA5MEFlMjg?oc=5",
+      "confidence": "媒体检索线索 · 请核对原文",
+      "evidence_type": "media_lead"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "news",
+      "title": "德马科技具身智能机器人产业园开工 - 证券日报",
+      "summary": "德马科技具身智能机器人产业园开工 证券日报",
+      "source": "证券日报",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9rSWdWcW5idGw5SXVzTGlHeWxXTFdyTHZReGxqTk9TbWxya1lwT0RFV29xTU9VdFFVRExXRmstZk4ydkpuY1FrYjMtV1lLYTh3eW53MWtzX3JiUVNyTmstVDV5dFhkdTBuU3Zv?oc=5",
+      "confidence": "媒体检索线索 · 请核对原文",
+      "evidence_type": "media_lead"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "interviews",
+      "title": "对话智伴熊猫李跃：陪伴机器人得跨过“玩具周期” - 风闻",
+      "summary": "对话智伴熊猫李跃：陪伴机器人得跨过“玩具周期” 风闻",
+      "source": "风闻",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0tXzVMZFdoVm5HQXJiNUYzZ2xYb3hrd0NOS0dPSHctTFhoSmJwa0xydS1FSmZhQU5PV0F3cmF2d3VDWmJaVmFSSzZXekFNaHNYdTBQaVZaZU00cWs?oc=5",
+      "confidence": "媒体检索线索 · 请核对原文",
+      "evidence_type": "media_lead"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "company",
+      "title": "家用人形机器人落地“+1”：OpenAI投资的1X交付首批产品 可靠自身算力完成任务 - 财联社电报",
+      "summary": "家用人形机器人落地“+1”：OpenAI投资的1X交付首批产品 可靠自身算力完成任务 财联社电报",
+      "source": "财联社电报",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBmMUdIUWRkSUFDb3paUkJYTDJ1LXdKM21YN0VNRC1WRGs1eE5nN1RoUU5qZVR5LXlLU08yWDJ2dVMwLVp4dVE?oc=5",
       "confidence": "媒体检索线索 · 请核对原文",
       "evidence_type": "media_lead"
     },
@@ -106,41 +306,41 @@
     },
     {
       "date": "2026-12-31",
-      "category": "application",
-      "title": "启元机器人与北京大学共建联合实验室，具身智能产学研双平台同步落地 - 上观",
-      "summary": "启元机器人与北京大学共建联合实验室，具身智能产学研双平台同步落地 上观",
-      "source": "上观",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14LVVtUEEyNWhvZnltOGlFc2dybzRWUGRhLVlOZ1NxSEhDNHhnZlVheHZrTlpKZTVpcW5jSW1Yd0dxeUJwa2k2enYxSUxOcnZwNGdDVmVtOEZtQQ?oc=5",
+      "category": "news",
+      "title": "墨奇智能入选证券之星2026年度“未来力量”具身智能先锋榜_公司新闻_财经 - 证券之星",
+      "summary": "墨奇智能入选证券之星2026年度“未来力量”具身智能先锋榜_公司新闻_财经 证券之星",
+      "source": "证券之星",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Qcy1oTURuanVxdW9fbF9ueDY4OGluYUlTWGp0NTBHSWN6X3ZRU1MzWnRvWi1uazM2MWpNTVJudzVnS1FzeDJWc3BGR0NEZGFlb3Nxa1lZMmxPaUUxQXJvRg?oc=5",
+      "confidence": "媒体检索线索 · 请核对原文",
+      "evidence_type": "media_lead"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "technology",
+      "title": "具身智能新突破：大模型驱动的机器人操作范式革新 - Baidu AI Cloud",
+      "summary": "具身智能新突破：大模型驱动的机器人操作范式革新 Baidu AI Cloud",
+      "source": "Baidu AI Cloud",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE96UEFrNGxkVTBJM2tFdHV6YlcwM04xRXU5eHV4ZU9BdHE1QXNpQ05JQnNfNEtRYi0wZXhFbm1rLXNINnpWRHdFN1d4cFgyQkYzYU5rVXBENWV3VE0?oc=5",
       "confidence": "媒体检索线索 · 请核对原文",
       "evidence_type": "media_lead"
     },
     {
       "date": "2026-12-31",
       "category": "news",
-      "title": "吉利汽车开盘一度涨超3%，计划推出人形机器人EvaBot - 东方财富",
-      "summary": "吉利汽车开盘一度涨超3%，计划推出人形机器人EvaBot 东方财富",
-      "source": "东方财富",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBVY3kxV01xejFYWTlOQlBTZUMyV2J2TjItN3V4YWZXanBRc29BTEVWV2tSTWtUOHZJQnYxeGwwd2lVLVpFeHNjWXVRNUxEdFdFeHdoWkxRRDdMcFp6NFk5ejFsWk9uUQ?oc=5",
-      "confidence": "媒体检索线索 · 请核对原文",
-      "evidence_type": "media_lead"
-    },
-    {
-      "date": "2026-12-31",
-      "category": "application",
-      "title": "吉利把具身智能带进工厂 EvaBot计划2027年使用 能改变汽车制造？ - 汽车之家",
-      "summary": "吉利把具身智能带进工厂 EvaBot计划2027年使用 能改变汽车制造？ 汽车之家",
-      "source": "汽车之家",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9takJMUFItLTNoYjV4VDRWNTgwdjc0bHJkUFhWYWxXSVd5amxwMlN5Y0dBRWpHNXc5Z3gtTmNoNXg4cy1POEZpVnZKcGpwejhtbmpzdWhtTWxVWlE?oc=5",
+      "title": "具身智能产教融合发展研讨会在广东建院举行 - 新华网广东",
+      "summary": "具身智能产教融合发展研讨会在广东建院举行 新华网广东",
+      "source": "新华网广东",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNb3oyUmltbUxvdnRuRW02ekFGUXdQazZiYXU5Q3FXcTFkTW9qQVdyY1BCVlVQanZ2bDVmaWlGMUJTTkwxYkpZWGVjWVFkeDdxakczMmptMTU1NVh0TnMtUVFzRzdnbEtVUi12RG9Obm4ycmR5dFduVTE2SzZXLXZYWWVR?oc=5",
       "confidence": "媒体检索线索 · 请核对原文",
       "evidence_type": "media_lead"
     },
     {
       "date": "2026-12-31",
       "category": "news",
-      "title": "具身智能行业降温，输给石宇奇的羽毛球机器人，不讲故事先做生意 - 新浪网",
-      "summary": "具身智能行业降温，输给石宇奇的羽毛球机器人，不讲故事先做生意 新浪网",
-      "source": "新浪网",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9nYTVtN2swTkxzZGR5MUd3UkhPV2tOSGhYOUVKSG14MW1GN05UdHFHUFZUdFJDMTB6ZmloLU9zckZIbkFxSi1SdFFiNWxpMTRKdFc5QmFFcEEwX09RZV9DLVYxUFZ6YjZTZ1lSNm9sOUNQQQ?oc=5",
+      "title": "具身智能A股“买壳”这一年：442亿浮盈与334万收入 - 21财经",
+      "summary": "具身智能A股“买壳”这一年：442亿浮盈与334万收入 21财经",
+      "source": "21财经",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNmhyMjZwa1Q1ZmFyVmFnX2N5aXdDVDd6WlJBRVZJWGxhSTVHXzlxdVBuUzFmOHR5QUh5cTdhQVFrRVJmLWZkTjhtTU5LSWx1N1lCVmg5dUtsZllqcjhSU1JoX284V2FLcDEzNDRxSUlWOHBrRXpNYWYwcElKeFVFT0h4dw?oc=5",
       "confidence": "媒体检索线索 · 请核对原文",
       "evidence_type": "media_lead"
     },
@@ -157,50 +357,30 @@
     {
       "date": "2026-12-31",
       "category": "news",
-      "title": "何小鹏：人形机器人业务利润有望在三至四年内超越汽车 - 新浪网",
-      "summary": "何小鹏：人形机器人业务利润有望在三至四年内超越汽车 新浪网",
-      "source": "新浪网",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1UdEZDVkVLRE1FdHhFQV9NM253MF9UdDVhY1BZUUtJSEJ5ekhYTEktRHVHdnBtc2V2UVRpOE1XcGxuZmxpdjdjS09YdGNZRGlDVElEX1F2VTdkbW1EczdWV0RrT29LaTU4dVhvcGJvTWdhaXhuUXBndDVuWkYtdw?oc=5",
-      "confidence": "媒体检索线索 · 请核对原文",
-      "evidence_type": "media_lead"
-    },
-    {
-      "date": "2026-12-31",
-      "category": "news",
-      "title": "何小鹏称人形机器人三四年内收入将超汽车 - 新浪网",
-      "summary": "何小鹏称人形机器人三四年内收入将超汽车 新浪网",
-      "source": "新浪网",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5KbEVORTNCWnNSMzlMa1IwSkdWMThCSDc1QXJiYzk1QjJEamhHUUdvMUxwbkJFUFM4QmdvZG9RV19LbVBuTmF3MnAxdzNfcHpWcEw5UWlpdFd3Z25BX1hhSXdtUFRQVGJLNW80MlByRHUzTnpON2QzblpxdG5Jdw?oc=5",
-      "confidence": "媒体检索线索 · 请核对原文",
-      "evidence_type": "media_lead"
-    },
-    {
-      "date": "2026-12-31",
-      "category": "company",
-      "title": "从抢份额到挑项目：2026年，一线投资人眼中的具身智能 - 每日经济新闻",
-      "summary": "从抢份额到挑项目：2026年，一线投资人眼中的具身智能 每日经济新闻",
-      "source": "每日经济新闻",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1CWi1PWXh0bERnZ0Y2UDczZFJXYm1vT1ZsNU1BWHM3X0pDaXdCSEhqWndnblFOTUNiVUI2Z3FwNUZTUnhycTJ2N0RsNHdJMEVZY0tOUzBKTUZLMmw0MVhIdTJ1V0hydw?oc=5",
+      "title": "传 Grok「蒸馏」Claude，马斯克炮轰媒体；MiniMax 披露内部AI 攻防实践，推网络安全解决方案；《变形金刚8》2027 年开拍 - 极客公园",
+      "summary": "传 Grok「蒸馏」Claude，马斯克炮轰媒体；MiniMax 披露内部AI 攻防实践，推网络安全解决方案；《变形金刚8》2027 年开拍 极客公园",
+      "source": "geekpark.net",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE45TnQ2TVd4eVNLOHQwU1F2YXhLX0VfQW9MUW9aYWlld194XzlUYzRETEE2c3o3MWg4d1FUbjF1Tl8waWppMDg0UFRTV2w?oc=5",
       "confidence": "媒体检索线索 · 请核对原文",
       "evidence_type": "media_lead"
     },
     {
       "date": "2026-12-31",
       "category": "application",
-      "title": "从“造得出来”到“用得起来”：尚品宅配以月销200台验证机器人落地闭环_行业新闻 - 证券之星",
-      "summary": "从“造得出来”到“用得起来”：尚品宅配以月销200台验证机器人落地闭环_行业新闻 证券之星",
-      "source": "证券之星",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1TNENUeElhWmFWRVhoWEJMX2QxYmttY1FPRU45M0JmNFJZRTM5dnlKamo4REt0RXBvY2Z0ZXlvdDBzd1ZMZXBpbGhzVktzN24zdXpQa2xDb24zbHFqRUt2Vm9wTVQ?oc=5",
+      "title": "从秀场到工厂 山东机器人加速“打卡上班” - 搜狐网",
+      "summary": "从秀场到工厂 山东机器人加速“打卡上班” 搜狐网",
+      "source": "搜狐网",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZkE3MXhab201SndDNTZSYW5TSWJxYjJXQ1VnVHRKY2lOMXlvVmp4dkxXMWx6djlac050MUNxaXl5Nmw5OHlIOFlMMFRMa1dSajhFcHZBaU4yeUotRjNQemRSeUNHYWxOZGtkeTdXM2piZVZBRUV5NW1JVnBSV0NXNzlnWEMyY2FQd1FCWA?oc=5",
       "confidence": "媒体检索线索 · 请核对原文",
       "evidence_type": "media_lead"
     },
     {
       "date": "2026-12-31",
-      "category": "company",
-      "title": "人形机器人走进家庭！量产交付提速 多股获杠杆资金抢筹(名单) - 中金在线",
-      "summary": "人形机器人走进家庭！量产交付提速 多股获杠杆资金抢筹(名单) 中金在线",
-      "source": "中金在线",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5OZk05cFZuVUVJbmRJLVdQMGVrUXJGQU5fc01Vck5DX1dCNjBCYmFJd0dGX3JibFZsT2RNdVhSMWRrODg4SFZWQm44dmtjUHNrTW1qSjN1RmU2djh0YnBTUTZQZ05uZDZKQXc?oc=5",
+      "category": "industry",
+      "title": "人形机器人应标准先行，避免“先发展后治理” - 搜狐网",
+      "summary": "人形机器人应标准先行，避免“先发展后治理” 搜狐网",
+      "source": "搜狐网",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQLWdvUnM2bDNnODBITEdDeVRWVjRXTFBjX1BBRFVpNS1EU1I2SzE4TTJXMmxhTk1zQWZNWGU3SGE4ODNNajQ0LWlxeDVRTGdGbVZ1dHlwcEVsWGI4aEYwMXlNbURVZm01Q0ZPSWl2U1FrQ01Jd1hRT2tlQnQwOHFqNHFtZjZrcGdS?oc=5",
       "confidence": "媒体检索线索 · 请核对原文",
       "evidence_type": "media_lead"
     },
@@ -216,11 +396,41 @@
     },
     {
       "date": "2026-12-31",
-      "category": "news",
-      "title": "中坚科技旗下元思无界（金华）具身智能产业化项目启动 - 证券之星",
-      "summary": "中坚科技旗下元思无界（金华）具身智能产业化项目启动 证券之星",
+      "category": "application",
+      "title": "京东加速拓展机器人零售新布局 - 搜狐网",
+      "summary": "京东加速拓展机器人零售新布局 搜狐网",
+      "source": "搜狐网",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSFNHZFJ2WWRHT0tTMWpLTzVhaEZfUzRNbEV2eHNGaXBGUEp6elZ6c2tsRjRLR3Uwck9VMVRULU1RUXAwcXV0NkNSSWllZXo2QTY2ZmFqMkVESmtHWXFJUUxVSG1NWXhCZDZockFHYUZlMXF3b1RnOVJPaTlLRV81bmM5SlRxUDlCcFJr?oc=5",
+      "confidence": "媒体检索线索 · 请核对原文",
+      "evidence_type": "media_lead"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "industry",
+      "title": "亚通精工：公司是中国重汽的一级供应商_公司新闻 - 证券之星",
+      "summary": "亚通精工：公司是中国重汽的一级供应商_公司新闻 证券之星",
       "source": "证券之星",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5STExhUEFfeE5DTFNGdTZNNWlZQzMwMUlCb0U1ODhESHZsSzQwWjVWaFpqcEp6cmlwZHBuQjZJVElKVHdHSXFKRE5QdEdlVU56T1hIRjRjV2tfdlJmcWk4cFdB?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1vX2RaN2x1b25FUEdYdks2aTRVZ1ROMWpFUGZLYkI4ZWpHSDJjVDRkSkhHT2NyUGp3TUVQdDZvWVkxQXlJaGFveXNoVFhxdU1SSjFSbjR5S01rUlVJLURhZmxB?oc=5",
+      "confidence": "媒体检索线索 · 请核对原文",
+      "evidence_type": "media_lead"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "news",
+      "title": "云深处科技IPO 人形机器人尚处商业化起步阶段 - 中国经营网",
+      "summary": "云深处科技IPO 人形机器人尚处商业化起步阶段 中国经营网",
+      "source": "中国经营网",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5McV9fcDVTOUZpSy1PcTNLUk52N1pmRms0UDdrZXQ3cWt5ejBReklsRk1YZVE1VzRqMElyUzFQUUZsWW00S3hidUdBNWZqS1YxMmhVdGhRQzNPZlE4cmlRNG5R?oc=5",
+      "confidence": "媒体检索线索 · 请核对原文",
+      "evidence_type": "media_lead"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "company",
+      "title": "中科慧灵完成数千万元A3轮融资，在津推进具身智能制造业创新中心建设 - 中国科技网",
+      "summary": "中科慧灵完成数千万元A3轮融资，在津推进具身智能制造业创新中心建设 中国科技网",
+      "source": "中国科技网",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5aLVJBRWxzeUxHZXRQOEZVYmNCQ2VCb25yTTJRaGV1N2M5MEFCMjNhMFdabWZuenNDN0k2ajJ6b2FfQnJCRGsybHRhM3ZSYWU3YXl4UlNMVllBYzFtZjZhODU3Y1duUGJUMlI3ZGtwaHA?oc=5",
       "confidence": "媒体检索线索 · 请核对原文",
       "evidence_type": "media_lead"
     },
@@ -236,6 +446,16 @@
     },
     {
       "date": "2026-12-31",
+      "category": "news",
+      "title": "东方电热12月31日回应人形机器人话题：智元增资入股温擎智控，液冷风冷散热模组用于机器人关节等部位 - 证券之星",
+      "summary": "东方电热12月31日回应人形机器人话题：智元增资入股温擎智控，液冷风冷散热模组用于机器人关节等部位 证券之星",
+      "source": "证券之星",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0xa2ZFNjl2VmFfYVNsVno5cXp1cExHX0VqdFJHWHpGTDlsOVdqY2tPSjAxRU95aXo0QUxFQ2puZ3VSQzI2b1ktSWlKRmdMRmpLajdLdkhSZ0swM3BKd2JPVFpn?oc=5",
+      "confidence": "媒体检索线索 · 请核对原文",
+      "evidence_type": "media_lead"
+    },
+    {
+      "date": "2026-12-31",
       "category": "company",
       "title": "【年终复盘】从主题爆发到量产前夜，机器人产业链走过“高预期、高波动”的一年，2027年有何期待？ - 新浪财经",
       "summary": "【年终复盘】从主题爆发到量产前夜，机器人产业链走过“高预期、高波动”的一年，2027年有何期待？ 新浪财经",
@@ -246,21 +466,341 @@
     },
     {
       "date": "2026-12-31",
-      "category": "application",
-      "title": "TCL实业CTO谈家庭机器人落地：会翻跟头没用 真正干家务还得过三关 - 驱动之家",
-      "summary": "TCL实业CTO谈家庭机器人落地：会翻跟头没用 真正干家务还得过三关 驱动之家",
-      "source": "驱动之家",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9wOW5WOXZGTE5IX1k1YlJzNjRvd2pTMlZWbWtMV0J4Y3FQOVJ2aEFYQ0d3eXJyUURpZU04OEFYZENUbTFyM0U0enE1Ym1MTl81cEJfTE9rRW0?oc=5",
+      "category": "company",
+      "title": "[天下财经]2026财经榜 人形机器人量产提速 机器人造机器人打开想象空间 - CCTV节目官网",
+      "summary": "[天下财经]2026财经榜 人形机器人量产提速 机器人造机器人打开想象空间 CCTV节目官网",
+      "source": "CCTV节目官网",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBackc1V0ZTbGs3T1BZelZuRjMxUzV6aGd2cGtIUzMzNVFTUmN5UEgwVWNFcFp5VG1aREpZd05GUm41c2lJdE5KV1VxeFRPUzhKaWE4RURnMWZGYUFMekZaRm02dVNKRzZxYWhEVzVuNk53NE0xQVE?oc=5",
+      "confidence": "媒体检索线索 · 请核对原文",
+      "evidence_type": "media_lead"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "technology",
+      "title": "ZYT-MoBoT-0.5: A Generalist Robot Mobility System",
+      "summary": "Recent advances in vision-language models have driven substantial progress in embodied navigation, particularly in instruction following and object search. However, specialized navigation models still struggle to interpret complex requests, plan long-horizon tasks and generalize to new environments. To extend the reasoning, planning and tool-use capabilities of general agents from the digital to the physical world, we strengthen spatial understanding and embodied reasoning in large models. We introduce the MoBoT Agent System, in which a mobility agent combines spatial reasoning with real-time motion control to navigate autonomously over long horizons. When needed, a general agent uses external tools to retrieve task-relevant information. We train two vision-language models for the mobility agent, MoBoT 0.5 Flash and MoBoT 0.5 Lite, each capable of navigating independently or collaboratin",
+      "source": "arXiv",
+      "url": "http://arxiv.org/abs/2612.50262v1",
+      "confidence": "论文预印本 · 尚不代表同行评审结论",
+      "evidence_type": "preprint"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "technology",
+      "title": "TaskJev: Streaming Execution Monitoring for Hierarchical Robotic Agents",
+      "summary": "Hierarchical robotic agents typically monitor execution progress by periodically querying a vision-language model (VLM). However, this paradigm frequently blocks the agent loop, incurs high API costs, and suffers from limited recognition accuracy. To address this limitation, we present TaskJev, a streaming verifier that scores continued execution, subgoal completion, and failure intervention from visual history. Trained on existing robotic manipulation datasets, TaskJev learns when to intervene and reliably distinguishes among the predefined states (Wait, Success, and Failure). For long-context efficiency, it retains recent details in a bounded attention window while recurrently compressing earlier states. We integrate TaskJev into a robotic agent and validate its reliability in closed-loop execution. Across three simulation benchmarks, TaskJev improves task performance and reduces VLM c",
+      "source": "arXiv",
+      "url": "http://arxiv.org/abs/2612.50648v1",
+      "confidence": "论文预印本 · 尚不代表同行评审结论",
+      "evidence_type": "preprint"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "technology",
+      "title": "Targeted Adversarial Attacks on Flow-Matching Vision-Language-Action Models",
+      "summary": "Vision-language-action (VLA) models are increasingly deployed on physical robots, where attacks can affect real-world actions. Existing targeted attacks, however, rely on testing candidate inputs on the robot or poisoning the training data. We show that a static visual or language input, optimized without either requirement, can drive a flow-matching VLA to a target behavior while preserving the original instruction. Our attacks cover visual and language inputs, ranging from digital manipulation to physical stickers and printable text. To represent the target behavior, we use trajectory-level reference data collected from a few executions, reconstructed from videos, or concatenated from trajectory segments. From these data, we formulate a common velocity-matching objective for both modalities, avoiding back-propagation through multi-step action integration. We prove a theoretical bound r",
+      "source": "arXiv",
+      "url": "http://arxiv.org/abs/2612.49921v1",
+      "confidence": "论文预印本 · 尚不代表同行评审结论",
+      "evidence_type": "preprint"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "technology",
+      "title": "StickRUA: From Mind to Humanoid Motion with Stick Figures",
+      "summary": "Robot-use agents bring pretrained reasoning to embodied tasks, yet directing the whole body of a humanoid remains challenging. Task-level commands leave the coordination of body parts underspecified, while joint control requires responses to balance and contact disturbances at rates beyond current reasoning models. We present StickRUA, a framework that lets a reasoning agent (System~2) program whole-body motion directly from language and onboard observations. The agent queries scene geometry, writes synchronized trajectories for the head, pelvis, wrists, and ankles of a stick figure, and uses the observed outcome of each stage to generate the next motion. A unified policy, StickMimic (System~0), learns to execute these programs by preserving all six trajectories while adapting tracking feedback to the physical demands of precise interaction, highly dynamic motion, and terrain traversal. ",
+      "source": "arXiv",
+      "url": "http://arxiv.org/abs/2612.50021v1",
+      "confidence": "论文预印本 · 尚不代表同行评审结论",
+      "evidence_type": "preprint"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "technology",
+      "title": "StateKV: Visibility-Aware KV Cache Management for Vision-Language-Action Policies",
+      "summary": "We study bounded visual memory for history-dependent Vision-Language-Action (VLA) manipulation in simulation on RoboMME. On RoboMME, the released uniform frame-sampling baseline (FrameSamp+Modul) retained a relevant evidence frame in 356 of 388 test failures outside InsertPeg, yet still chose the wrong object in 277 of 278 validation failures across eight selection tasks and dropped from 65.7% to 20.6% under a 300-step static wait. We propose StateKV, a visibility-aware key-value (KV) cache manager that bounds the active memory payload exposed to the policy reader. StateKV stores pre-occlusion visual keys and values by image grid cell in a spatial state table, updates entries online under occlusion, cover motion, and reappearance, and records arm motion in a separate change-triggered event log read through the standard modulator. Base-camera patches attend to their spatially indexed tabl",
+      "source": "arXiv",
+      "url": "http://arxiv.org/abs/2612.50662v1",
+      "confidence": "论文预印本 · 尚不代表同行评审结论",
+      "evidence_type": "preprint"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "technology",
+      "title": "SnakeVLA: A Vision-Language-Action Model for Snake Robots",
+      "summary": "Vision-Language-Action (VLA) models for wheeled, legged and aerial robots generally assume a base that carries the camera and follows a velocity command. Snake robots, which can enter narrow spaces in collapsed buildings, have no such base, and their joints swing the camera during locomotion. In this paper, we present SnakeVLA, the first VLA model for snake robots. A vision-language model trained from the low viewpoint of the snake robot finds the target of a natural language instruction in the image of the head camera. The target is expressed with respect to the axis of the whole body, which compensates for the swing of the camera, and a single whole-body policy moves all joints toward it. We also present RubbleRoom, a dataset of 7,198 intact and collapsed indoor scenes with people. In held-out houses of RubbleRoom, SnakeVLA reaches the target person in 64.8% of the trials, compared wit",
+      "source": "arXiv",
+      "url": "http://arxiv.org/abs/2612.50583v1",
+      "confidence": "论文预印本 · 尚不代表同行评审结论",
+      "evidence_type": "preprint"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "technology",
+      "title": "Serving π0.5 on One Intel Arc Pro B70: Accuracy, Latency and Moving Scenes",
+      "summary": "Vision-language-action (VLA) policies such as π0.5 are reported on NVIDIA GPUs and evaluated with the world paused during inference. We ask whether one Intel Arc Pro B70 GPU can serve π0.5 at published accuracy in real time, and what limits success on moving scenes. With vla.cpp's SYCL backend, graph replay and epilogue fusion, the engine answers in 52.8 ms (p50, 10 denoise steps, BF16) and in 24.0 ms with a hybrid of a FoldQuant W4A4 prefix and a 2-bit action expert. The RTX 5090 is a much faster card, with 2.9x the memory bandwidth and 2.5x the board power, yet the hybrid's engine latency is 1.14x lower than that of FlashRT BF16 on it (27.4 ms; protocols differ) and on par in the closed loop, where it meets the one-control-step deadline (p95 below 30 ms). By a rated-power proxy the hybrid uses 5.5 J per inference, less than every 5090 configuration (9.6-15.7 J). It reaches 98.1% standa",
+      "source": "arXiv",
+      "url": "http://arxiv.org/abs/2612.50598v1",
+      "confidence": "论文预印本 · 尚不代表同行评审结论",
+      "evidence_type": "preprint"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "technology",
+      "title": "Robometrics: Benchmarking Human Capabilities for Generalist Humanoid Robots",
+      "summary": "Recent agentic systems operate a humanoid robot through a vision-language model and a whole-body controller, and they are emerging as a promising path toward generalist humanoid robots that handle open-ended tasks beyond a fixed set of skills. However, existing humanoid benchmarks focus mostly on motor skills, and their tasks are hand-crafted without a principled account of the abilities that a generalist should have. We introduce \\textbf{Robometrics}, a benchmark that is grounded in a well-established assessment of early human development. Our benchmark comprises 150 tasks for a simulated humanoid robot, which cover 50 capabilities in five domains: cognition, receptive and expressive communication, and fine and gross motor skill. Each task is scored with a partial-credit rubric, which yields a diagnostic profile over capabilities alongside an overall score. Beyond instruction following,",
+      "source": "arXiv",
+      "url": "http://arxiv.org/abs/2612.50307v1",
+      "confidence": "论文预印本 · 尚不代表同行评审结论",
+      "evidence_type": "preprint"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "technology",
+      "title": "RoboLesson: Closing the Learning Loop for Robot-Use Agents via Adaptive Curricula",
+      "summary": "Improving the end-to-end task performance of robot-use agents requires scalable ways to learn from interactions. Simulation provides repeatable task execution and verifiable outcomes, so agents can expose weaknesses and learn from targeted experience. However, manual coordination across scene setup, data generation, training, and evaluation limits efficiency and scalability, while fixed training distributions fail to match evolving learning needs. We present RoboLesson, a closed-loop learning system that connects weakness diagnosis, on-demand practice supply, model updates, and independent re-evaluation in an automated pipeline. Within each round, its adaptive curriculum uses feedback from complete simulated executions to jointly select which scene conditions need more exposure and which student decisions require corrective supervision. Guided by this curriculum, RoboLesson retrieves, ed",
+      "source": "arXiv",
+      "url": "http://arxiv.org/abs/2612.50057v1",
+      "confidence": "论文预印本 · 尚不代表同行评审结论",
+      "evidence_type": "preprint"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "technology",
+      "title": "Real-Time Stereo Visual Odometry with Learned Stereo Edges on Sparse Patches",
+      "summary": "Deep Patch Visual Odometry (DPVO) has shown that tracking a sparse set of image patches with a recurrent network yields accurate camera motion at a fraction of the cost of dense optical flow. As a monocular method, however, it cannot recover metric scale. In this paper, we present OGAM-VO, a learned stereo visual odometry system that extends sparse patch tracking to a calibrated stereo pair. For each patch, we introduce a single additional correspondence in the right image of the same stereo pair, which makes metric scale and patch depth observable without camera motion. Previous systems obtain this correspondence either with a network trained on monocular video or with a matching step outside the network. In contrast, we design and train the recurrent update operator for this stereo correspondence. The operator encodes the correlation along the epipolar line with a dedicated encoder, ag",
+      "source": "arXiv",
+      "url": "http://arxiv.org/abs/2612.50580v1",
+      "confidence": "论文预印本 · 尚不代表同行评审结论",
+      "evidence_type": "preprint"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "technology",
+      "title": "QR-DOV: A DeepONet-Aided Unscented Kalman Filter for Quadrupedal Robot Navigation",
+      "summary": "Legged robots often operate in environments where GNSS is unavailable (such as indoors or underground) and where other sensors, such as cameras and LiDAR, suffer from degraded performance due to challenging operational conditions (e.g., darkness, dust, or high dynamics). Under these conditions, navigation relies solely on inertial sensors and leg odometry. In the latter, velocity measurements are corrupted by contact detection errors, foot deformation, and kinematic model inaccuracies, causing position error to accumulate with traveled distance. To enhance leg odometry performance, we propose QR-DOV, a DeepONet-aided framework that provides velocity updates to the navigation unscented Kalman filter without using external sensors. The branch network encodes a window of joint states, foot contacts, and inertial measurements, and the trunk network encodes the time within the window, so the ",
+      "source": "arXiv",
+      "url": "http://arxiv.org/abs/2612.50035v1",
+      "confidence": "论文预印本 · 尚不代表同行评审结论",
+      "evidence_type": "preprint"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "technology",
+      "title": "PoseAdapt: Pose-Conditioned Action Policy Learning with Test-Time Adaptation for Robotic Manipulation",
+      "summary": "Imitation learning has shown strong potential for robotic manipulation, yet its deployment remains limited by insufficient geometric guidance and poor robustness to distribution shifts. Existing 3D visuomotor policies typically generate action chunks directly from the current scene point cloud, without an explicit manipulation-relevant condition that captures the global geometric relationship between the robot and target objects. Consequently, locally plausible predictions may lead to globally unstable action trajectories. Moreover, collecting real-world demonstrations is costly, and the resulting training data often cover only a narrow range of robot-object configurations, causing substantial performance degradation under out-of-distribution evaluation. To address these limitations, we propose a pose-conditioned visuomotor policy with test-time adaptation. Our framework first estimates ",
+      "source": "arXiv",
+      "url": "http://arxiv.org/abs/2612.50682v1",
+      "confidence": "论文预印本 · 尚不代表同行评审结论",
+      "evidence_type": "preprint"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "technology",
+      "title": "Old Ideas, New Authors: Agent-Tuned Grasp Programs Rival Learned Models",
+      "summary": "Grasp candidate generation by geometry-based methods, which decompose an object into primitive shapes and sample grasps on them, has been replaced by learning-based methods that take a raw point cloud and output grasp candidates. We ask whether this replacement reflects a lack of merit in geometry-based methods or a lack of engineering effort, an effort whose cost coding agents now change. We treat heuristic code as the search space and a coding agent as the optimizer. The agent wrote a grasp program, GraspProg, that fits superquadric parts to an object point cloud and ranks antipodal grasps on them. GraspProg has no neural network, has about 140 tuned parameters, and can be read and edited by a person. GraspProg matches or exceeds GraspGen, the learned state of the art. On GraspGen's own validation objects, it is ahead on complete object point clouds and level on single-view point cloud",
+      "source": "arXiv",
+      "url": "http://arxiv.org/abs/2612.50692v1",
+      "confidence": "论文预印本 · 尚不代表同行评审结论",
+      "evidence_type": "preprint"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "technology",
+      "title": "OccluAfford: Structure-Aware Affordance Learning for Deformable Object Manipulation under Self-Occlusion",
+      "summary": "Deformable objects exhibit high degrees of freedom, complex deformations, and frequent self-occlusion during multi-stage manipulation. For relatively large cloth objects, self-occlusion obscures potential grasp regions and their spatial relationships, challenging single-view affordance perception and evaluation. To address these challenges, we propose OccluAfford, a structure-aware affordance learning framework for two-stage grasp point localization and optimization under self-occlusion. First, we integrate randomized deformation generation, programmatic demonstrations, and task outcome feedback to automatically construct a multiview manipulation dataset without manual pointwise annotations. Second, we construct a global structural response field using sparse task-relevant 3D keypoints and their spatial relationships, and distill complementary cross-view structural information into singl",
+      "source": "arXiv",
+      "url": "http://arxiv.org/abs/2612.50029v1",
+      "confidence": "论文预印本 · 尚不代表同行评审结论",
+      "evidence_type": "preprint"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "technology",
+      "title": "MemoWrist: Spatial Memory for Real-Time Robot Manipulation with a Single Wrist Camera",
+      "summary": "Most vision-language-action (VLA) policies rely on external cameras for broad scene coverage, which assumes a fixed setup and limits deployment in unfamiliar and unstructured environments. While a single wrist camera removes this infrastructure requirement, its narrow field of view and frequent occlusions leave the policy without sufficient context to plan beyond the current view. We introduce MemoWrist, a fine-tuning and deployment framework based on the insight that scene context can persist in spatial memory even when it disappears from view. From a short wrist-camera scan before execution, MemoWrist constructs a 3D spatial memory that complements live wrist observations and supports action planning beyond the visible region. The memory serves as a plug-and-play input across VLA backbones, with only a single wrist camera required during fine-tuning and inference. We evaluate the robus",
+      "source": "arXiv",
+      "url": "http://arxiv.org/abs/2612.49995v1",
+      "confidence": "论文预印本 · 尚不代表同行评审结论",
+      "evidence_type": "preprint"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "technology",
+      "title": "Learning transferable aerodynamic laws across heterogeneous flapping-wing platforms: from simulation to a dynamically scaled robotic wing",
+      "summary": "Model-based control, estimation and design of flapping-wing robots require instantaneous aerodynamic force models, yet identifying one on a new platform demands intrusive force measurement in a controlled fluid, so experimental data are scarce where simulation is abundant. We study how to transfer a force model from simulation to a physical platform that shares the governing physics but differs in geometry, fluid medium, flapping frequency (${\\sim}100\\times$) and observable state. We first show, without any learned model, that a simulated wing in air and a dynamically scaled robotic wing in mineral oil obey a common non-dimensional normal-force law (shape $R^2 = 0.95$ after absorbing one scalar). We then propose a predictor that represents kinematics in stroke phase and factorises into a domain-private input map, a shared law operator and a domain-private two-parameter output scale. Cali",
+      "source": "arXiv",
+      "url": "http://arxiv.org/abs/2612.50116v1",
+      "confidence": "论文预印本 · 尚不代表同行评审结论",
+      "evidence_type": "preprint"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "technology",
+      "title": "LFO-BTG: A Symbolic Connection Approach for Decoupling Probabilistic VLM Planning and Execution via First-Principles Skills and Typed Behavior Trees",
+      "summary": "End-to-end Vision-Language-Action (VLA) models face high data costs, non-determinism, and fine-tuning requirements for real-world deployment. Previously, we developed Operation Builder with the TSS framework, decoupling LLM planning from execution via a human-readable behavior tree. Because earlier LLMs could not reliably compose long-horizon trees from fine-grained skills, Operation Builder required macro-skills (task-cohesions) whose operand parameters were learned from human demonstrations via Learning from Observation (LfO). Leveraging recent Vision-Language Models (VLMs), we propose LFO-Behavior Tree Generator (LFO-BTG) as the next-generation evolution of this paradigm. Rather than maintaining TSS, we adopt the open execution engine of Graph-as-Policies (GaP) solely as a deterministic runtime for typed Directed Acyclic Graphs (workflow.json), replacing GaP's multi-stage inference en",
+      "source": "arXiv",
+      "url": "http://arxiv.org/abs/2612.50728v1",
+      "confidence": "论文预印本 · 尚不代表同行评审结论",
+      "evidence_type": "preprint"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "technology",
+      "title": "KineBridge-WAM: Bridging 3D Scene Geometry with Robot Actions via Kinematic 3D Velocity for Occlusion-Robust World Action Models",
+      "summary": "For manipulation, World Action Models (WAMs) reuse video diffusion priors to predict scene evolution together with executable robot actions. Recent geometry-aware WAMs incorporate 3D cues to enrich scene representations, yet inferring appropriate robot actions from incomplete scene geometry remains challenging under occlusion. Forward kinematics grounds actions in a shared 3D space with depth observations, offering a physically grounded basis for bridging scene geometry with robot actions. Building on this insight, we introduce KineBridge-WAM, a WAM trained in two stages that connects the visual-depth and action branches of a Mixture-of-Transformers (MoT) through a learnable scene-action bridge grounded in kinematics-derived 3D velocities. We introduce a visual-depth branch that fuses video tokens with Spatial Grounding Tokens (SGTs), combining inherited video priors with independent dep",
+      "source": "arXiv",
+      "url": "http://arxiv.org/abs/2612.49933v1",
+      "confidence": "论文预印本 · 尚不代表同行评审结论",
+      "evidence_type": "preprint"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "technology",
+      "title": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
+      "summary": "A failed trial reveals where a vision-language-action (VLA) policy struggles but offers no example of a better action. We introduce RoboITT, a post-training method that replays a failed trial at two points. A proactive takeover teaches prevention before the first visible error. A reactive takeover teaches recovery at error onset. We reset and replay to the selected state. In simulation, the frozen policy or a program supplies new actions. On hardware, the policy or a human takes over. We mask replayed actions and local defects, train on the remaining segments alongside demonstrations and earlier corrections, and repeat with the updated policy. Across 50 RoboTwin 2.0 tasks, two rounds raise $π_{0.5}$ success from 70.68% to 83.28% on Clean and from 43.74% to 57.14% on Random. On five physical tasks, average success rises from 14% to 67% in Round 1 and 84% in Round 2.",
+      "source": "arXiv",
+      "url": "http://arxiv.org/abs/2612.51119v1",
+      "confidence": "论文预印本 · 尚不代表同行评审结论",
+      "evidence_type": "preprint"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "technology",
+      "title": "FlowTether: Online Policy Distillation for Flow-Matching Vision-Language-Action Models under Nested Drift",
+      "summary": "Online policy distillation transfers manipulation skills from large vision-language-action (VLA) teachers into compact students during interaction, yet flow-matching VLAs suffer from nested drift across two coupled clocks: local errors in the inner continuous-time denoising loop compound across multi-step integration and cascade through the outer physical control loop into state drift and stalled rollouts. We propose FlowTether, an online policy distillation framework that pairs dual-scale continuous supervision with regulated rollout collection without modifying the student architecture or native multi-step sampler. Within each recorded decision, FlowTether matches student and teacher velocities at continuous times sampled uniformly across every Euler interval and complements this with shared-noise full-chain action alignment. Across rounds, cosine-decayed teacher intervention stabilize",
+      "source": "arXiv",
+      "url": "http://arxiv.org/abs/2612.50536v1",
+      "confidence": "论文预印本 · 尚不代表同行评审结论",
+      "evidence_type": "preprint"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "technology",
+      "title": "Evolving Physics Simulators via Next-Frame Prediction with Agent Swarms",
+      "summary": "Humans develop a mechanistic model of the physical world through interpretable theories, and improve them with data using the scientific method. Video world models also improve with data, but store their knowledge in weights rather than verifiable symbolic laws. How can a physics simulator, which expresses such laws in code, learn from data as well? We show that a physics simulator can be evolved by minimizing next-frame prediction error on real-world robot videos, with agent swarms in place of gradient descent. The agents reconstruct a 3D world from past frames, unroll the robot's next actions, and rewrite the simulator's source code, physics included. After nearly 10,000 agent hours, the evolved simulator and its real-to-sim codebase significantly outperform Cosmos 3 Super (64B) on a held-out validation set, in pixel metrics and AI judge preference. The agents built new solvers for phy",
+      "source": "arXiv",
+      "url": "http://arxiv.org/abs/2612.51061v1",
+      "confidence": "论文预印本 · 尚不代表同行评审结论",
+      "evidence_type": "preprint"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "technology",
+      "title": "DexTactile-Harness: Visuotactile In-Context Learning for Dexterous Manipulation",
+      "summary": "Visual demonstrations show how a robot hand moves, but the fingers often obscure where they touch an object. Tactile feedback reveals changes in contact, yet their meaning depends on the task stage. A drop in fingertip force may signal a failing grasp during a lift or a deliberate release after placement. Can a multimodal agent use visuotactile demonstrations to decide when and how to respond to live tactile feedback? We introduce DexTactile-Harness, a framework for visuotactile in-context learning with closed-source multimodal agents. An offline agent analyzes synchronized images, tactile readings, and actions from demonstrations to link contact patterns to task stages. It encodes these patterns in a task package of instructions, references, and tools. During execution, the online agent can consult the package to interpret live tactile feedback and plan its next actions. Under the same ",
+      "source": "arXiv",
+      "url": "http://arxiv.org/abs/2612.50100v1",
+      "confidence": "论文预印本 · 尚不代表同行评审结论",
+      "evidence_type": "preprint"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "technology",
+      "title": "DOTS: Demonstration-Guided Humanoid Obstacle Course Traversal from Single-Obstacle Motions",
+      "summary": "Humanoid robots need to adapt and connect whole-body movements to traverse a sequence of obstacles in environments designed for humans. To learn these movements, existing methods use reinforcement learning to track human reference motions. However, the demonstrated movements may no longer be appropriate when obstacle geometries or arrangements change. In such cases, tracking-based methods often require additional motion data that are difficult to generate or labor-intensive to collect. We present DOTS, which learns to adapt and connect whole-body movements from a small set of human motion clips without additional data collection or augmentation. The clips demonstrate each maneuver at a single obstacle geometry and contain no examples of transitions between obstacles. To learn these transitions and adapt each maneuver to new geometries, DOTS trains a single policy via off-policy reinforce",
+      "source": "arXiv",
+      "url": "http://arxiv.org/abs/2612.49972v1",
+      "confidence": "论文预印本 · 尚不代表同行评审结论",
+      "evidence_type": "preprint"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "technology",
+      "title": "Coverage-Driven Primitive Activation for Superquadric Decomposition",
+      "summary": "Superquadric decomposition abstracts a 3D object into a compact set of superquadric primitives and provides an interpretable representation for robotics and controllable generation. To keep the decomposition compact, recent feed-forward methods predict an existence probability for each primitive and remove primitives under a sparsity regularization. However, the sparsity regularization does not consider whether the region of a removed primitive remains covered by the other primitives. As a result, primitives representing actual object parts can be removed, which leaves regions uncovered or makes neighboring primitives extend over these regions. Moreover, the geometry of a removed primitive is effectively no longer updated, so the missing regions are hard to recover. To address these limitations, we propose CoverSQ, a superquadric decomposition framework that derives compactness directly ",
+      "source": "arXiv",
+      "url": "http://arxiv.org/abs/2612.50005v1",
+      "confidence": "论文预印本 · 尚不代表同行评审结论",
+      "evidence_type": "preprint"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "technology",
+      "title": "ConCap: Constraint- and Capability-Aware Brain-Cerebellum Collaboration for Robotic Manipulation",
+      "summary": "Reliable hierarchical manipulation requires a high-level brain to plan around skill capabilities and a low-level cerebellum to satisfy task requirements. Subtask instructions alone provide an incomplete interface for this collaboration. We present ConCap, a framework for constraint- and capability-aware brain-cerebellum collaboration. The brain expresses subtask goals, execution requirements, and successor needs as constraints on measurable spatial relations and motion states. A conditional capability model learned from execution trajectories estimates which requirements each skill can reliably satisfy under different start states and calling conditions. The intersection of task-admissible and conditional capability sets guides skill selection and handover planning, while the same constraints guide finite exploration and feedback control. Trajectories from exploration and regular executi",
+      "source": "arXiv",
+      "url": "http://arxiv.org/abs/2612.50045v1",
+      "confidence": "论文预印本 · 尚不代表同行评审结论",
+      "evidence_type": "preprint"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "technology",
+      "title": "CarryMPC: CBF-Based Nonlinear MPC for Cooperative Humanoid Loco-Manipulation",
+      "summary": "This paper presents CarryMPC, a nonlinear model predictive control (NMPC) framework based on control barrier functions (CBFs) for cooperative loco-manipulation by two humanoid robots carrying a shared payload with both hands. The robots and payload are modeled as a networked kinematic system with rigid grasp constraints, which the proposed discrete-time model preserves exactly. Using only a payload reference, a centralized NMPC coordinates the pelvis and hand motions of both robots, while CBFs promote obstacle avoidance for the payload, hands, and bases, as well as feasible arm postures. Local reinforcement learning-based whole-body controllers track the resulting commands. Experiments on two Unitree G1 humanoids demonstrate undisturbed payload tracking with mean horizontal errors below 2.5 cm, recovery from strong pushes, and transportation over, under, and around obstacles without a pa",
+      "source": "arXiv",
+      "url": "http://arxiv.org/abs/2612.51062v1",
+      "confidence": "论文预印本 · 尚不代表同行评审结论",
+      "evidence_type": "preprint"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "technology",
+      "title": "CFG-DAgger: Learning from Corrections, Steering Away from Mistakes",
+      "summary": "Vision-language-action (VLA) flow policies fine-tuned by imitation drift into uncovered states. Interactive methods like HG-DAgger imitate expert corrections while discarding failed autonomous rollouts, whereas critic-based methods like RECAP retain failures at the cost of critic overhead and noisy advantage labels under high failure rates. We show that teleoperation-free failed rollouts yield nearly free gains when expert corrections are scarce. Our \\collection{} protocol marks a pre-failure branch point on every failure to extract a local negative deviation, reserving teleoperated corrections for a chosen fraction. \\method{} conditions one critic-free flow policy on a binary positive/negative label with dropout, using classifier-free guidance at test time to steer actions away from failures. Theoretically, we prove that unconditional guidance points in the same flow-velocity direction ",
+      "source": "arXiv",
+      "url": "http://arxiv.org/abs/2612.51021v1",
+      "confidence": "论文预印本 · 尚不代表同行评审结论",
+      "evidence_type": "preprint"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "technology",
+      "title": "Beyond Task Routing: Conditional Feasible Motion Families for Humanoid Locomotion",
+      "summary": "Humanoid locomotion on mountain trails remains challenging because a swing that clears one step can leave the robot unable to reach the next foothold. We present a learning-based framework for all-terrain humanoid locomotion that selects motions according to their predicted effects on successive supports. A conditional feasible motion family captures which closed-loop trajectories complete a route for a given body state, terrain geometry, and command. Coordinate-conditioned supervision preserves distinct swings during policy transfer. Trained on paired executions, our selectors use depth and proprioceptive histories to predict which swing or expert will sustain walking beyond the obstacle. In simulation, changing the approach velocity can reverse which swing succeeds on the same terrain. Lateral foot placement also recovers routes missed by varying swing amplitude alone. In outdoor trial",
+      "source": "arXiv",
+      "url": "http://arxiv.org/abs/2612.50214v1",
+      "confidence": "论文预印本 · 尚不代表同行评审结论",
+      "evidence_type": "preprint"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "technology",
+      "title": "AutoStriking: Agile and Autonomous Robot Tennis with Onboard Perception",
+      "summary": "A robot playing tennis must judge incoming shots while moving, even as its motion changes what it can observe and which strokes remain feasible on the next shot. We present AutoStriking, a legged manipulation system that learns to sustain rallies without a prescribed stroke for each shot. Two task rewards evaluate the swing and the outgoing ball. A generalized impact time lets us score alignment and normal closing speed for both hits and near misses. On contact, we compute a generalized return trajectory to score clearance and landing position even when the net stops the ball. We train a detection encoder jointly for trajectory prediction and whole-body control. At execution time we remove the prediction head. The policy generates whole-body actions directly from shared features of the detection history and the robot's own state. In closed-loop simulation with modeled onboard sensing, a ",
+      "source": "arXiv",
+      "url": "http://arxiv.org/abs/2612.50881v1",
+      "confidence": "论文预印本 · 尚不代表同行评审结论",
+      "evidence_type": "preprint"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "technology",
+      "title": "ARMS: Alarm-triggered Routing with Matched Supervision for Frozen Vision-Language-Action Policies",
+      "summary": "Frozen vision-language-action (VLA) policies exhibit complementary strengths across stages of a manipulation rollout. However, a failure configuration can challenge both policies, leaving a simple handoff ineffective. Our key insight is to compare candidate policies at the post-recovery state that corrective intervention actually produces, where the next VLA must resume control. We present ARMS (Alarm-triggered Routing with Matched Supervision), which couples bounded VLM-based recovery with matched counterfactual supervision to route frozen VLA policies. SAFER-accel combines SAFE and accel into a joint failure alarm. During execution, SAFER-accel detects impending failures and triggers Specific-Memory-Augmented-GPT (SMAG) recovery, which grounds numerical end-effector corrections in hierarchically retrieved demonstrations under a fixed GPT chunk budget. To select the next VLA, we train a",
+      "source": "arXiv",
+      "url": "http://arxiv.org/abs/2612.50263v1",
+      "confidence": "论文预印本 · 尚不代表同行评审结论",
+      "evidence_type": "preprint"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "events",
+      "title": "2027 节点增长大会成功举办，AI 如何重构增长，20 余位嘉宾给出答案！ - 极客公园",
+      "summary": "2027 节点增长大会成功举办，AI 如何重构增长，20 余位嘉宾给出答案！ 极客公园",
+      "source": "geekpark.net",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBwbEVhWEo2bXBiUHRETUo5TkRFWWo3TDhPdDlPNlJoTmJyVy01WlZNRC1rLXJJbzJrWm9vdDdwWTdvNk8yRmhsdDFnTFA?oc=5",
       "confidence": "媒体检索线索 · 请核对原文",
       "evidence_type": "media_lead"
     },
     {
       "date": "2026-12-31",
       "category": "news",
-      "title": "A股人形机器人板块盘中集体走高，宁波华翔封涨停 - 中国基金报",
-      "summary": "A股人形机器人板块盘中集体走高，宁波华翔封涨停 中国基金报",
-      "source": "中国基金报",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5BSEp6c041ZW55VXJBSWFoa2R3R1lUOUJXTDB5a3hjSGpUeFZDdDY5eGRyNDgzZERFRGozSV9MS2xXT0V0TklhYnVudV9mdkpMeU51bmpxbzJUV3dKQjZNRFZ5ak9EVGdQSW9vTGZ1ZjJDS0l5V1Ayam1B?oc=5",
+      "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了 - 量子位",
+      "summary": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了 量子位",
+      "source": "qbitai.com",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8zNUJaZVdjVWRvSXo2VGpYSXlvNGJZNGVhdUFFS3h2SmVnLXhIdnRQY2trVFoyS3JWQlZ4YjJ0YnRmN3BVclFlNUdPYl9ITV9lODFjUA?oc=5",
+      "confidence": "媒体检索线索 · 请核对原文",
+      "evidence_type": "media_lead"
+    },
+    {
+      "date": "2026-12-30",
+      "category": "jobs",
+      "title": "高端装备与智能制造招聘职位数同比增长2%，机器人算法岗位增逾三成 - 东方财富",
+      "summary": "高端装备与智能制造招聘职位数同比增长2%，机器人算法岗位增逾三成 东方财富",
+      "source": "东方财富",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9JdW1WN2toVkhqVUMtY0FjMXRMOXMxemh3SU5xank0cUdjUzJzZG9OeWxpdVFHeHNOYlQ5cnBQd0FxQS1Gb1B0dy1HcERtQU9FYlhoczRNR2NfNTMwd3J2Sg?oc=5",
       "confidence": "媒体检索线索 · 请核对原文",
       "evidence_type": "media_lead"
     },
@@ -276,81 +816,11 @@
     },
     {
       "date": "2026-12-30",
-      "category": "news",
-      "title": "铂力特12月30日回应人形机器人话题：参股企业多维力传感器产品具微型化轻量化特色_公司新闻 - 证券之星",
-      "summary": "铂力特12月30日回应人形机器人话题：参股企业多维力传感器产品具微型化轻量化特色_公司新闻 证券之星",
-      "source": "证券之星",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8wWnE5Y01jZjFyNVI5dW14R2RkNUY4ckc1MzNreERhMVl1cW92eXA5bFBUOEM3c2IzeXByUjR3cUpmdHYzcjd4Skk5UktxQUVUU08yV1VPdW5NOWo5YjJ1dDdn?oc=5",
-      "confidence": "媒体检索线索 · 请核对原文",
-      "evidence_type": "media_lead"
-    },
-    {
-      "date": "2026-12-30",
-      "category": "industry",
-      "title": "金马游乐12月30日回应具身智能话题：否认机器人代工业务，布局具身智能产业链_公司新闻 - 证券之星",
-      "summary": "金马游乐12月30日回应具身智能话题：否认机器人代工业务，布局具身智能产业链_公司新闻 证券之星",
-      "source": "证券之星",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBuWjZqM2d6RXdvcGhoYVhLR1pmeVhmRHpVczF2Qk9ZZnFtWUFCb1pqUzJRNURlUWpoRTd3SWtlM0twRzY2Q21SdWY3SWZGS3JHNjM4RDd3RFFFeHVfNWhycG53?oc=5",
-      "confidence": "媒体检索线索 · 请核对原文",
-      "evidence_type": "media_lead"
-    },
-    {
-      "date": "2026-12-30",
-      "category": "application",
-      "title": "视频丨多项成果发布，我国智能机器人从技术突破走向规模化应用 - 京报网",
-      "summary": "视频丨多项成果发布，我国智能机器人从技术突破走向规模化应用 京报网",
-      "source": "京报网",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE41bjJWTi1GcVdBbTdvbnZrRGNseF9hRU9TcVM4VE5IeFA3MUpRd3lvY1EyUjVNRXRKbDFHZlE1azMyZ1FwTlg0NXQxZFpfVUlfcXdEV1JQdFRhVHk0c1E?oc=5",
-      "confidence": "媒体检索线索 · 请核对原文",
-      "evidence_type": "media_lead"
-    },
-    {
-      "date": "2026-12-30",
-      "category": "news",
-      "title": "裕太微12月30日回应人形机器人话题：以太网通信产品可适配人形机器人，业务处于验证阶段_公司新闻 - 证券之星",
-      "summary": "裕太微12月30日回应人形机器人话题：以太网通信产品可适配人形机器人，业务处于验证阶段_公司新闻 证券之星",
-      "source": "证券之星",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1aNzlmdnRpenpRc1g2R1dFSEt0WTlXNFlVbzBjX1dfTEVtdWZPRGFlMk1hYWZfMHVmSWlUQWE0WlZTVmFZSnZkeEhHMk5OZVpTZG5LX0JWNEFhU2s5OU9QcjR3?oc=5",
-      "confidence": "媒体检索线索 · 请核对原文",
-      "evidence_type": "media_lead"
-    },
-    {
-      "date": "2026-12-30",
-      "category": "news",
-      "title": "行进中国｜为具身智能装上“最强大脑” - 人民网－江苏频道",
-      "summary": "行进中国｜为具身智能装上“最强大脑” 人民网－江苏频道",
-      "source": "人民网－江苏频道",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1LbXVOckc2aWRMZUZ3MS1ESFhRazJyMzYwaWJsWkxYSlIzRUY2Z1RyZHhDZ1hicmhqNVI4VXR2b3ZHMHE3eU5JQV9SM1JnMlhLRVd0aHV5UklHWWdGRldNVTA2VXpMZGZFQlE?oc=5",
-      "confidence": "媒体检索线索 · 请核对原文",
-      "evidence_type": "media_lead"
-    },
-    {
-      "date": "2026-12-30",
       "category": "company",
       "title": "苏州吴中区举行消费级人形机器人量产下线交付仪式 - 央视网",
       "summary": "苏州吴中区举行消费级人形机器人量产下线交付仪式 央视网",
       "source": "央视网",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB0Tzc4eEk4UGNFU052M0c2ZDdENUV5b05pWi1oc2s3OHUxM05qbUhreE40NXVob055SWZsZFNuOUUzakV5dGR5NHZLMnhJYkN0Y1I1cVVVRXBCUjFlZ3hidFFSbm4xS3VheVV3cVMtVWlzeHhVMmZjcU1R?oc=5",
-      "confidence": "媒体检索线索 · 请核对原文",
-      "evidence_type": "media_lead"
-    },
-    {
-      "date": "2026-12-30",
-      "category": "company",
-      "title": "粤宏远Ａ12月30日回应人形机器人话题：金旺达仅间接供货，相关订单占比不足1%_公司新闻 - 证券之星",
-      "summary": "粤宏远Ａ12月30日回应人形机器人话题：金旺达仅间接供货，相关订单占比不足1%_公司新闻 证券之星",
-      "source": "证券之星",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9PXzExMVZVbTVXV25wWXRvUnA5cEdxRjdwczB6S3d0b0tIaUhNdVNhRFhfY2dzWE5RclYyYnRqM25NcTE0S1E2QV9BQlpLRXBFRHFETUkxNFBxN2FLbUpqakZn?oc=5",
-      "confidence": "媒体检索线索 · 请核对原文",
-      "evidence_type": "media_lead"
-    },
-    {
-      "date": "2026-12-30",
-      "category": "news",
-      "title": "福立旺12月30日回应人形机器人话题：关节零部件已进入小批量试制并供货_公司新闻 - 证券之星",
-      "summary": "福立旺12月30日回应人形机器人话题：关节零部件已进入小批量试制并供货_公司新闻 证券之星",
-      "source": "证券之星",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9XUGRBbXpfaHBPWFhHc2VPYVhZYlJLdjlRbnBta05KcG9XRUZmLVpIRU9fRU8wSW5OUEw5b1dQMmJOdkFrTXZCX2oyT2FFV2VaemlkUUJmcFhGWGFuTkxFWUln?oc=5",
       "confidence": "媒体检索线索 · 请核对原文",
       "evidence_type": "media_lead"
     },
@@ -367,10 +837,10 @@
     {
       "date": "2026-12-30",
       "category": "jobs",
-      "title": "特写｜数据采集员：对着摄像头表演，日结189元 - Jiemian.com",
-      "summary": "特写｜数据采集员：对着摄像头表演，日结189元 Jiemian.com",
-      "source": "Jiemian.com",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1JSDJlUi1PT0pqbE9uU0VDWDZhR0lxZnZwcnVydF9TeHBqVlAzVDdHWWFmV0tZQTlNVFVsaTFZMlNFSEczQzZaY2ptdkdvLTM2MEJfVTdn?oc=5",
+      "title": "澳廣視新聞｜Job fair offering about 85,000 jobs kicks off in Guangzhou｜ - TDM",
+      "summary": "澳廣視新聞｜Job fair offering about 85,000 jobs kicks off in Guangzhou｜ TDM",
+      "source": "TDM",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBoTFpiS3RQWnQ3QTUtUnlTWHV1MG9hbzFzbE5tV0h4cWVJSW9hYzlRYy1jOVJ5aFIxWXRoaXdYdUdqREtkeVRrS2pSQnZqSzIxU2M3MkpvMXVPeldnd29IVA?oc=5",
       "confidence": "媒体检索线索 · 请核对原文",
       "evidence_type": "media_lead"
     },
@@ -387,10 +857,10 @@
     {
       "date": "2026-12-30",
       "category": "jobs",
-      "title": "机器人数据采集行业交流核心观点 - 新浪网",
-      "summary": "机器人数据采集行业交流核心观点 新浪网",
-      "source": "新浪网",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1IYlJDTHJEN0x1TU1sWHhyeE05RkFWYVNCUnpZNVhWcEdwVm40RzljMThtVEpNMDlicXpzaDJvRzh5WVlQS0xEYm9NLVFzd2dJMFN2N0pma3VnQUFtX1JHMzY0NHg4SmticjBOUkdtTk9NUQ?oc=5",
+      "title": "机器人数据采集行业交流核心观点 - 新浪财经",
+      "summary": "机器人数据采集行业交流核心观点 新浪财经",
+      "source": "新浪财经",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ienRnRTBtNVRMeXNBalRzVktSNVNrSDl1Z1YyWXl0NUU2Vm5MdUlOYTBreXN0WHI1UGItMmplS01PbkdhRGdJZE8wMjJiWFNPY2ZjNmV4LWxLQkRLMXlVTklNdENJeldycHdwUHhfdw?oc=5",
       "confidence": "媒体检索线索 · 请核对原文",
       "evidence_type": "media_lead"
     },
@@ -407,20 +877,20 @@
     {
       "date": "2026-12-30",
       "category": "news",
-      "title": "投降还是重生，2027 年具身行业要回答的 7 个问题 - 极客公园",
-      "summary": "投降还是重生，2027 年具身行业要回答的 7 个问题 极客公园",
-      "source": "geekpark.net",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBQRzBieUNHcXY3Wl9YTGZLSC1KQkFUUTNuMTU0WWxvaUtCbUlTallzcTRNMjUyU0szRERiUkEwVzJDcmlRNDQ1TGhjbDU?oc=5",
+      "title": "小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型 - 量子位",
+      "summary": "小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型 量子位",
+      "source": "qbitai.com",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ReFlCSXIyYllZV0RVS1Nqa1lhVlFtOVdzWGFSVzN0YUxHd0o0T1c3dXIxZi00bjNqS2VXN0FrVlA3aVRnd2pzTERZWTdmNzNxdUlFeg?oc=5",
       "confidence": "媒体检索线索 · 请核对原文",
       "evidence_type": "media_lead"
     },
     {
       "date": "2026-12-30",
-      "category": "news",
-      "title": "小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型 - 量子位",
-      "summary": "小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型 量子位",
+      "category": "company",
+      "title": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂 - 量子位",
+      "summary": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂 量子位",
       "source": "qbitai.com",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ReFlCSXIyYllZV0RVS1Nqa1lhVlFtOVdzWGFSVzN0YUxHd0o0T1c3dXIxZi00bjNqS2VXN0FrVlA3aVRnd2pzTERZWTdmNzNxdUlFeg?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBjS3VGZ0xDcHFTMS15LV9uNHhqRFNuZXkzcFp3YjBPbk1NVmVzZHoxM29WZC1OMjNzdE1idmVTOHVEZ3pkcjZ5bDh6TWNwWVhSZDJYUQ?oc=5",
       "confidence": "媒体检索线索 · 请核对原文",
       "evidence_type": "media_lead"
     },
@@ -456,16 +926,6 @@
     },
     {
       "date": "2026-12-30",
-      "category": "jobs",
-      "title": "仿真任务成功率翻倍！奥比中光数采硬件助力瞬适科技NeurIPS研究 - 同花顺财经",
-      "summary": "仿真任务成功率翻倍！奥比中光数采硬件助力瞬适科技NeurIPS研究 同花顺财经",
-      "source": "同花顺财经",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5rZ0tSZk9CWks5M1ZTeFoxYWRTWW1CeGdqMC1ObzVieVBXb2NSR2Q0Q081ekI0alQyTmN3ak1FM053OWNsV2YwVXhzenFvYmhvYVNtQS05OFF2MHRIRzlaNG9R?oc=5",
-      "confidence": "媒体检索线索 · 请核对原文",
-      "evidence_type": "media_lead"
-    },
-    {
-      "date": "2026-12-30",
       "category": "company",
       "title": "人形机器人走进家庭！量产交付提速 多股获杠杆资金抢筹(名单) - 东方财富",
       "summary": "人形机器人走进家庭！量产交付提速 多股获杠杆资金抢筹(名单) 东方财富",
@@ -476,183 +936,13 @@
     },
     {
       "date": "2026-12-30",
-      "category": "application",
-      "title": "中国企业参与建设的哈萨克斯坦两座机器人工厂预计2027年建成 - 维度网",
-      "summary": "中国企业参与建设的哈萨克斯坦两座机器人工厂预计2027年建成 维度网",
-      "source": "维度网",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE95U3pUa05TclY4dkNkVlZFbFh4X3FrMlA5TzNzREtFdUkxX2lLd1M3WWdUNW1lQ3ZrdXlNTUFvQ2dOWmdBcEZCSE5BUVNacXN6aGZ4bUtLeXg?oc=5",
+      "category": "company",
+      "title": "“量产元年”之后，具身智能还要迈过几道关？ - 飞象网",
+      "summary": "“量产元年”之后，具身智能还要迈过几道关？ 飞象网",
+      "source": "飞象网",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1jdGF4T1FGdHBjcnRzMXFEdXNSWDNfbmtQQXl4cXByQmlUSjhvX18zMjFIYzFnaEl4bHQwdUxXRDlVUTB1S2h2ajZabEU?oc=5",
       "confidence": "媒体检索线索 · 请核对原文",
       "evidence_type": "media_lead"
-    },
-    {
-      "date": "2026-12-30",
-      "category": "news",
-      "title": "【南方+】千机进厂！广东人形机器人“十骏”怎样炼成｜AI问为什么 - 南方网",
-      "summary": "【南方+】千机进厂！广东人形机器人“十骏”怎样炼成｜AI问为什么 南方网",
-      "source": "南方网",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1kN0REeGZUX0hZbHpmdFdzX3JvU1QyVkdNWUlvaWdTMXFiVXdrNDNWaDBGZkF1bjhoMDhLLTlZNDZ1U1k4LUlmWTltU3hKOG9QU0lmNnVEQ2ZJRzdoU2JWejkzMnpFc1RJ?oc=5",
-      "confidence": "媒体检索线索 · 请核对原文",
-      "evidence_type": "media_lead"
-    },
-    {
-      "date": "2026-12-30",
-      "category": "technology",
-      "title": "Who Decides the Next Move? Phase-Aware Decision Allocation for Efficient Robot-Use Agents",
-      "summary": "Robot-use agents often consult a vision-language model (VLM) for successive motion adjustments even when local feedback suffices. We observe that the need for semantic reasoning varies across action phases, while similar geometric decisions recur across tasks. We introduce PhaseRUA, a phase-aware decision allocation framework that determines when the VLM should intervene and what it needs to decide. The VLM generates an action phase plan online from the instruction and scene observations. Phase objectives and tool constraints focus its reasoning on the current operation. PhaseRUA delegates motion corrections to local controllers and returns control to the VLM at critical decisions, such as whether to release an object. We further decouple task interpretation from local manipulation by learning reusable language-free manipulation skills. Once the VLM selects a target region, each skill ca",
-      "source": "arXiv",
-      "url": "http://arxiv.org/abs/2612.48877v1",
-      "confidence": "论文预印本 · 尚不代表同行评审结论",
-      "evidence_type": "preprint"
-    },
-    {
-      "date": "2026-12-30",
-      "category": "technology",
-      "title": "When the Robot's Eye is Captured: Diagnosing and Suppressing Object-Anchored Visual Shortcuts in Deployed Robot Foundation Models",
-      "summary": "Robot foundation models (RFMs) have made remarkable progress in general-purpose robotic manipulation, yet our empirical analysis shows that such models acquire object-anchored visual shortcuts, driven by the frequent co-occurrence of affordance-rich objects with contact-rich actions in training data. In open-world settings, these objects often appear only as task-irrelevant distractors, capturing attention and degrading manipulation sharply.To address this issue, we introduce COPC (Contact-Object Preference Calibrator), a training-free plug-in for any RFM that redirects robot from contact-object preference to the instructed target, counteracting adverse effect of learned shortcuts, with no retraining required. Specifically, COPC first probes a RFM with semantically inconsistent language prompts and treats the regions that remain highly activated in RFM across all prompts as shortcut cand",
-      "source": "arXiv",
-      "url": "http://arxiv.org/abs/2612.48454v1",
-      "confidence": "论文预印本 · 尚不代表同行评审结论",
-      "evidence_type": "preprint"
-    },
-    {
-      "date": "2026-12-30",
-      "category": "technology",
-      "title": "When does a drive-off reveal a loss of traversability? A simulation study of wheeled robots",
-      "summary": "A wheeled robot's published specifications do not change when a motor weakens, a tyre loses grip or a payload is added, but the terrain it can cross does. A drive-off from rest can reveal the change. We study in simulation how hard the robot must start. A short theory shows that a lowered torque limit leaves no trace in a start that stays below it, and that a start that reaches the limit identifies one robot-wide number, the net drive force per weight. It yields a design rule: the datasheet alone gives the critical acceleration that reveals a chosen loss. In a frozen test on 240 new robots, the floor had enough grip for 166. On these, one start at this rule found 97% of losses of half the drive force or more, with 7% false alarms; one fixed start for all robots found 72%. On three sets of 30 unseen robots with new terrain, an ordinary step to 0.5 m/s ranked a robot's conditions at 0.884,",
-      "source": "arXiv",
-      "url": "http://arxiv.org/abs/2612.48846v1",
-      "confidence": "论文预印本 · 尚不代表同行评审结论",
-      "evidence_type": "preprint"
-    },
-    {
-      "date": "2026-12-30",
-      "category": "technology",
-      "title": "What Heuristic Learning Leaves Behind",
-      "summary": "A rule can be cheap to execute and costly to discover. Coding agents can now run a program, investigate its failures and revise its rules in light of what they find. We study what this process of heuristic learning leaves behind. A long investigation can end in a simple reflex. It can also give a program a new way to tell situations apart, detect a mistake or learn from its next attempt. Across experiments in robotic control, planning, games and online decision making, we isolate these abilities by changing what programs retain from the past and what they observe as they act. We find that a program can use an obsolete rule to learn a new one. The old rule tells it which situations once called for the same response. When these situations still change together, a few trials can guide many decisions. The rule a program uses to learn can in turn shape the evidence it encounters next. These f",
-      "source": "arXiv",
-      "url": "http://arxiv.org/abs/2612.48218v1",
-      "confidence": "论文预印本 · 尚不代表同行评审结论",
-      "evidence_type": "preprint"
-    },
-    {
-      "date": "2026-12-30",
-      "category": "technology",
-      "title": "VisuoSelf: Embodied Self-Recognition via Visuomotor Contingencies",
-      "summary": "Multimodal large language models (MLLMs) are evaluated mainly on external abilities such as perception, reasoning, and task success, while internal capacities such as sense of agency remain little examined. Yet they matter for multi-arm robots, where each arm must represent its own state and tell its own control from the others' motion. We present VisuoSelf, a controlled benchmark of embodied self-recognition through visuomotor contingencies: given a motor-command stream, models either select the controlled arm from two candidates or judge whether a single arm is self. The frozen dataset contains 2,592 balanced simulated episodes (27,648 command-observation steps) across robot morphologies, viewpoints, and environments. Three scenes form a cue ladder that progressively removes the cues revealing the non-self arm. Across fourteen MLLMs, selecting the self succeeds only while cues and a re",
-      "source": "arXiv",
-      "url": "http://arxiv.org/abs/2612.48206v1",
-      "confidence": "论文预印本 · 尚不代表同行评审结论",
-      "evidence_type": "preprint"
-    },
-    {
-      "date": "2026-12-30",
-      "category": "technology",
-      "title": "VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code",
-      "summary": "Current approaches to reinforcing physical understanding in multimodal large language models (MLLMs) follow two tracks: physical question answering (QA) training and agentic robot training. The former scales easily but lacks physical interaction; the latter enables physical interaction, yet couples supervision to specific embodiments, scenes, and tasks, limiting generalization and scalability. We bridge this gap with Code as Generator, a paradigm in which an MLLM reconstructs an interactive 3D object from video as an executable simulation program. Executing it in a physics engine verifies feasibility, appearance, and dynamics, strengthening the model's understanding of physical space and how real-world objects behave under interaction. This scales with 3D assets alone, without human labels, reference code, or robot trajectories. We build VisionCoder-Sim (6,311 interactive objects across ",
-      "source": "arXiv",
-      "url": "http://arxiv.org/abs/2612.48731v1",
-      "confidence": "论文预印本 · 尚不代表同行评审结论",
-      "evidence_type": "preprint"
-    },
-    {
-      "date": "2026-12-30",
-      "category": "technology",
-      "title": "ThinkTime-Bench: How Fast Must a Robot Think?",
-      "summary": "A robot driven by a language model can decide at once, reason before it acts, or do both in parallel, but benchmarks for embodied planning cannot compare these strategies fairly, because they stop the world while the model thinks. We present ThinkTime-Bench, a simulated benchmark for long-horizon manipulation in which the clock keeps running: each model call is charged the time it would take on a given GPU, and scaling that time emulates other hardware. We show that a real-time score factors into decision quality, measured with thinking free, and decision efficiency, the share of that score kept once thinking is charged, and that efficiency is predictable: for an agent that waits while it thinks, charging time delays its steps but barely changes them, so replaying one paused run predicts timed scores with a mean absolute error of 0.005-0.031. The benchmark then tells when each strategy p",
-      "source": "arXiv",
-      "url": "http://arxiv.org/abs/2612.48092v1",
-      "confidence": "论文预印本 · 尚不代表同行评审结论",
-      "evidence_type": "preprint"
-    },
-    {
-      "date": "2026-12-30",
-      "category": "technology",
-      "title": "TetrisDog XR: Evidence-Based Human Supervision for Physical AI and Embodied Robots",
-      "summary": "Two cameras can agree simply because both inspected the wrong rack row. We study how the provenance and spatial alignment of observations constrain a supervisor's decision to rule out a target. TetrisDog XR specifies how an interface should display the selected region, the evidence covering it, and the conclusions that must be withdrawn when a spatial mapping changes. We derive exact check budgets under uncertain registrations and characterize when spending a single trusted reference check preserves the ability to complete verification. In a synthetic rack audit, a shared one-row shift produced 15 false exclusions among 49 possible matches. Accounting for that shift prevented all 15, whereas a larger shift broke the guarantee. In a separate replay of 5,456 recorded ultrasound scans, exact planning reduced the summed worst-case cost of simulated checks in 12 of 36 settings and tied the st",
-      "source": "arXiv",
-      "url": "http://arxiv.org/abs/2612.48208v1",
-      "confidence": "论文预印本 · 尚不代表同行评审结论",
-      "evidence_type": "preprint"
-    },
-    {
-      "date": "2026-12-30",
-      "category": "technology",
-      "title": "Test-Time Morphology Adaptation for Shared Model-Based Control",
-      "summary": "An agent that controls many robot bodies with one learned model must eventually act in a body it was not trained on. Controllers conditioned on a body description are usually deployed zero-shot, and outside the training range their performance can drop sharply even with a correct description. We study a model-based alternative that keeps all networks fixed at deployment and adapts only the body embedding. One agent with a latent world model and a planner is trained jointly on ten walker and humanoid bodies from the DeepMind Control Suite, conditioned on graph-encoder embeddings of their body descriptions. On a new body, test-time morphology adaptation (TTMA) uses 1,000 control steps of interaction: starting from the graph-encoder embedding of the new body and from the default body's embedding, it refines each by gradient descent on the world model's one-step prediction error and keeps th",
-      "source": "arXiv",
-      "url": "http://arxiv.org/abs/2612.48252v1",
-      "confidence": "论文预印本 · 尚不代表同行评审结论",
-      "evidence_type": "preprint"
-    },
-    {
-      "date": "2026-12-30",
-      "category": "technology",
-      "title": "Self-Localization and Relative Obstacle Pose Estimation During Underwater Supermaneuvers",
-      "summary": "During underwater supermaneuvers, rapid turns can carry mapped landmarks out of view as similar obstacles overlap. An identity switch can then mimic camera motion. Our stereo-inertial system estimates the robot's pose in the map and the body-relative poses of unmarked rings of unknown size and location. Turn-Aware Localization (TAL) predicts gaps in feature coverage, refines the camera projection model online, and uses visual-inertial tilt at exposure to constrain map alignment when landmarks reappear. We train two recurrent policies by reinforcement learning. In Ring Association and Invariance-based Size Estimation (RAISE), the first policy assigns stereo observations to rings or defers ambiguous matches. Self-supervised regression uses each ring's constant diameter to correct view-dependent fitting bias. Consistency-Aware Motion Sharing (CAMS) jointly estimates camera motion from stati",
-      "source": "arXiv",
-      "url": "http://arxiv.org/abs/2612.48138v1",
-      "confidence": "论文预印本 · 尚不代表同行评审结论",
-      "evidence_type": "preprint"
-    },
-    {
-      "date": "2026-12-30",
-      "category": "technology",
-      "title": "SPINE: A 3D-Stacked, Private Near-Memory Architecture for On-Robot Multi-Rate VLA Inference",
-      "summary": "Dual-system vision-language-action (VLA) policies pair a slow vision-language model (VLM) as System 2 (S2) with a fast action generator as System 1 (S1). However, running both in parallel on one GPU incurs severe shared-DRAM bandwidth contention even under compute partitioning, stalling S1 execution and causing deadline misses. Moreover, each S1 call is bound by both memory bandwidth and compute to repeatedly stream and process all weights, and merely accelerating S1 cannot resolve stale visual context between S2 updates due to costly per-call recomputation from new images. To address these challenges, we propose SPINE, a 3D-stacked, private near-memory architecture that partitions memory by rate class, much as the spinal cord closes fast reflex loops without waiting for the brain. SPINE keeps S2 on the GPU and its DRAM, while isolating the weights of S1 and the context handed off by S2 ",
-      "source": "arXiv",
-      "url": "http://arxiv.org/abs/2612.48608v1",
-      "confidence": "论文预印本 · 尚不代表同行评审结论",
-      "evidence_type": "preprint"
-    },
-    {
-      "date": "2026-12-30",
-      "category": "technology",
-      "title": "RoboDB: Retrieval-Augmented Robot In-Context Learning from Internet Demonstrations",
-      "summary": "Frontier models such as GPT-6 Astra and Claude Opus 5.6 have shown strong robotics capabilities, controlling real robots directly without robot-specific training. While they already perform well on simple tasks, recent work shows that on more complex tasks they benefit from in-context learning with demonstrations of the same task, collected beforehand on the same robot in the same scene. In this paper, we show that robots can instead benefit from experience retrieved from internet-scale robot data, an approach we call Robot RAG. Specifically, we build RoboDB, a database that cleans and indexes robot episodes from more than 11K datasets on Hugging Face. At execution time, a robot-use agent (RUA) queries RoboDB with its task instruction and a photo of its scene, and selects the useful ones among the retrieved episodes, which were recorded on other robots. It then reasons about how this exp",
-      "source": "arXiv",
-      "url": "http://arxiv.org/abs/2612.48582v1",
-      "confidence": "论文预印本 · 尚不代表同行评审结论",
-      "evidence_type": "preprint"
-    },
-    {
-      "date": "2026-12-30",
-      "category": "technology",
-      "title": "RG-VLN: Benchmarking Underspecified Request Grounding in Vision-Language Navigation",
-      "summary": "Vision-language navigation (VLN) and embodied navigation benchmarks span specified goals, route instructions, target descriptions, and user intentions. In everyday interaction, users may express an underspecified request that combines intent, multiple entities, and partial spatial cues while providing incomplete navigation information. Fulfilling such requests jointly requires target grounding, spatial reasoning, and route planning from the request and online observations. We formulate this complementary setting as Request Grounding VLN. To bridge this research gap, we introduce RG-VLN, a benchmark with over 6,000 episodes across MP3D and HM3D scenes, with both VLM-generated and human-written requests. RG-VLN associates trajectories with detailed route instructions, route-preserving paraphrases, and underspecified requests containing progressively less route information, thereby enabling",
-      "source": "arXiv",
-      "url": "http://arxiv.org/abs/2612.47997v1",
-      "confidence": "论文预印本 · 尚不代表同行评审结论",
-      "evidence_type": "preprint"
-    },
-    {
-      "date": "2026-12-30",
-      "category": "technology",
-      "title": "OpenMotion: Open Infrastructure for Building and Benchmarking Legged Controllers",
-      "summary": "Choosing a controller for a legged robot requires knowing how it performs on the intended task. Comparing controllers is difficult when each study uses a different robot model, command interface or definition of success. We present OpenMotion, an open framework for building, reusing and evaluating legged controllers under common test conditions. For analytical feedback, model-based optimization, reinforcement learning and motion imitation, OpenMotion specifies what each controller observes and how its outputs drive the robot. These specifications let researchers exchange compatible controllers on the same robot, repeat trials from matched initial states and compare the resulting trajectories. We used OpenMotion to evaluate walking policies in 4,500 simulation trials across 6 tasks on 8 bipeds. On Unitree G1, two policies shared the same steering rule, yet the policy with the higher overa",
-      "source": "arXiv",
-      "url": "http://arxiv.org/abs/2612.47947v1",
-      "confidence": "论文预印本 · 尚不代表同行评审结论",
-      "evidence_type": "preprint"
-    },
-    {
-      "date": "2026-12-30",
-      "category": "technology",
-      "title": "More is different: Asymmetric kinematics unlocks scaling law of agile multi-legged locomotion",
-      "summary": "Animals with six or more legs constitute much of terrestrial animal diversity, yet the pursuit of agility in robotics has largely focused on machines with two or four legs. The benefits of additional legs are commonly attributed to stability and robustness, leaving fundamental questions unresolved: Can additional legs make robots faster and more adaptable, and how do these benefits depend on environmental conditions? Here, we develop a physics-designed control framework integrating geometric and statistical mechanics to uncover controllers that emerge with increasing morphological complexity. We demonstrate that conventional control symmetries constrain the locomotor benefits of additional legs and that breaking these symmetries fundamentally changes how locomotion speed scales with leg number. On flat terrain, appropriately coordinating contralateral and ipsilateral asymmetries enables ",
-      "source": "arXiv",
-      "url": "http://arxiv.org/abs/2612.48841v1",
-      "confidence": "论文预印本 · 尚不代表同行评审结论",
-      "evidence_type": "preprint"
-    },
-    {
-      "date": "2026-12-30",
-      "category": "technology",
-      "title": "MarisSim: A Physics-Based Simulator for Coherent Forward-Looking Sonar Imaging",
-      "summary": "Accurate simulation of high-frequency forward-looking sonar (FLS) requires modeling acoustic phase, surface scattering, and receiver response. At 2.1 MHz, a reflector displacement of just 0.179 mm can reverse the round-trip phase, causing near-complete cancellation of the received signal. Conventional robotics simulators generally discard phase information before signal summation, making it difficult to reproduce such coherent effects. We present MarisSim, an OptiX/CUDA-based simulator that models coherent acoustic propagation through rough elastic and layered boundaries, including multipath interactions and near-field array reception. Its core methods combine reciprocal energy-conserving scattering, dual-weight broadband transport, and spherical-focus beamforming. MarisSim also models major sources of sonar image degradation, including surface speckle, multipath reverberation, volume sc",
-      "source": "arXiv",
-      "url": "http://arxiv.org/abs/2612.48631v1",
-      "confidence": "论文预印本 · 尚不代表同行评审结论",
-      "evidence_type": "preprint"
     },
     {
       "date": "2026-12-30",
@@ -666,36 +956,6 @@
     },
     {
       "date": "2026-12-30",
-      "category": "events",
-      "title": "M-Robots 机器人操作系统技术大会将于1月8日在港中大（深圳）举办 - CSDN",
-      "summary": "M-Robots 机器人操作系统技术大会将于1月8日在港中大（深圳）举办 CSDN",
-      "source": "CSDN",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5OS0dFWFk0X1VhVmY3VGJTRWJ0OWVBSHhyTlNuVjdBX25oRFFvMkdLdlNTel8wZXNNTXZCQVJ5VDB3RWdUZE5VWmxwX0todHJSOXBmWHdkd0prb3dwQUE?oc=5",
-      "confidence": "媒体检索线索 · 请核对原文",
-      "evidence_type": "media_lead"
-    },
-    {
-      "date": "2026-12-30",
-      "category": "technology",
-      "title": "Interject: Measuring the Value of Interrupting a Robot Policy",
-      "summary": "A language model can correct a vision-language-action (VLA) policy at run time, but an episode that succeeds after a correction does not show that the correction helped. The policy may have recovered on its own, and the supervisor may only know its tasks. We introduce Interject, a protocol that measures what an interruption adds to a frozen VLA. From one simulator state it runs every correction and an uninterrupted continuation under the same deadline, and credits only the margin over a second, fresh continuation. In closed loop it pairs whole episodes from the same start and adds a task lookup and held-out tasks as controls. For three policies on LIBERO-PRO, RoboCasa365 and RoboTwin 2.0, these controls change which interventions look useful. On LIBERO-PRO, repositioning the gripper gains 9.0 points at likely failures but costs 38.3 at likely successes. At stalls where the policy fails 7",
-      "source": "arXiv",
-      "url": "http://arxiv.org/abs/2612.48327v1",
-      "confidence": "论文预印本 · 尚不代表同行评审结论",
-      "evidence_type": "preprint"
-    },
-    {
-      "date": "2026-12-30",
-      "category": "technology",
-      "title": "ICLDuo: Dual-System Robotic In-Context Learning via Human-to-Robot Video Translation",
-      "summary": "Recently, human demonstration videos have gained attention in robot learning for their ability to capture hand-object interactions at scale. A promising application is robotic in-context learning, where videos provide richer task specifications than language alone. However, end-to-end policies often require costly human-robot video pairs with action labels, while agent-based systems can lose motion detail when converting demonstrations into text or action plans. We introduce ICLDuo, a dual-system framework for robotic in-context learning that comprises two modules. Given the robot's initial observation, ICLDuo-Brain translates a human demonstration into a scene-aligned robot reference video, while ICLDuo-Act uses this reference and live observations to jointly predict future frames and action chunks. Separating video translation from action prediction allows Brain to learn from human-rob",
-      "source": "arXiv",
-      "url": "http://arxiv.org/abs/2612.48670v1",
-      "confidence": "论文预印本 · 尚不代表同行评审结论",
-      "evidence_type": "preprint"
-    },
-    {
-      "date": "2026-12-30",
       "category": "news",
       "title": "Google 遭攻击，Carbon 等模型数据被盗；传 SpaceX 要布局「月链」卫星；腾讯推个人AI 助手「小元」 - 极客公园",
       "summary": "Google 遭攻击，Carbon 等模型数据被盗；传 SpaceX 要布局「月链」卫星；腾讯推个人AI 助手「小元」 极客公园",
@@ -706,131 +966,11 @@
     },
     {
       "date": "2026-12-30",
-      "category": "technology",
-      "title": "ESD: Beyond Data and Model Scaling for Embodied Self-Driving",
-      "summary": "Scaling end-to-end (E2E) autonomous driving typically relies on expanding dataset volume or online model capacity. Under standard trajectory imitation, however, each logged scene is supervised primarily by a single executed ego trajectory, leaving spatial context, short-horizon traffic dynamics, and multi-objective behavioral constraints under-exploited. We formulate supervision efficiency--maximizing decision-relevant learning signals extracted per recorded frame under a fixed dataset, perception interface, and onboard budget--and instantiate it in ESD (Embodied Self-Driving), a compact BEV-to-trajectory planner built around a 64-token scene bottleneck. ESD couples three offline-concentrated mechanisms: (i) an asymmetric Global + Navigation Query bottleneck (32G+32N) separating route-agnostic global context from route-anchored corridor retrieval; (ii) a lightweight, training-only residu",
-      "source": "arXiv",
-      "url": "http://arxiv.org/abs/2612.48132v1",
-      "confidence": "论文预印本 · 尚不代表同行评审结论",
-      "evidence_type": "preprint"
-    },
-    {
-      "date": "2026-12-30",
-      "category": "technology",
-      "title": "Dual-Sim: Interlocked Physical-Generative World Simulator for Robotic Manipulation",
-      "summary": "Action-conditioned video world models, i.e., world simulators, predict future videos of a robot executing given actions, offering a photorealistic environment for robotic manipulation. However, three limitations remain in existing methods: (1) generated robot motion gradually drifts from the given actions over long horizons; (2) each new embodiment requires a separately fine-tuned model; and (3) the proprioceptive state needed for policy training and evaluation is missing or inaccurate. In contrast, a physics simulator explicitly computes robot kinematics and states for any specified embodiment, naturally compensating for these limitations. To this end, we present Dual-Sim, a world simulator that interlocks a physics simulator with a generative simulator, combining the former's kinematic fidelity with the latter's visual realism. Specifically, Dual-Sim casts world prediction as a conditi",
-      "source": "arXiv",
-      "url": "http://arxiv.org/abs/2612.48815v1",
-      "confidence": "论文预印本 · 尚不代表同行评审结论",
-      "evidence_type": "preprint"
-    },
-    {
-      "date": "2026-12-30",
-      "category": "technology",
-      "title": "Do We Need Agents at Test Time? Rethinking Agentic Vision-and-Language Navigation",
-      "summary": "Does adaptive navigation require a planning agent at test time? Existing agentic vision-and-language navigation (VLN) methods rely on online reasoning to orchestrate skills, verify task progress, and recover from deviations. We observe that, while navigation tasks vary, much of their decision logic is shared across instructions and environments. This motivates \\textbf{A2G} (\\textbf{A}gents to \\textbf{G}raphs), a framework that shifts agentic reasoning from online decision-making to offline policy construction. A2G compiles navigation experience into a reusable, executable policy graph through offline multi-agent collaboration. By tracing failures along graph dependencies and jointly revising skill interfaces, completion criteria, and recovery branches, agents iteratively refine the graph while keeping all underlying models frozen. At deployment, the graph remains fixed, yet its execution",
-      "source": "arXiv",
-      "url": "http://arxiv.org/abs/2612.49133v1",
-      "confidence": "论文预印本 · 尚不代表同行评审结论",
-      "evidence_type": "preprint"
-    },
-    {
-      "date": "2026-12-30",
-      "category": "technology",
-      "title": "Cross-Layer Cooperative Intelligence in Assistive and Rehabilitative Robots- A Futuristic Perspective",
-      "summary": "Assistive and rehabilitative robots are evolving from executing pre-programmed motions toward becoming cooperative partners that share physical space, physical load, and decision authority with humans. However, their architectures remain compartmentalized, with perception, planning, control, safety, and learning modules operating largely independently. We argue that this fragmentation is a fundamental barrier to safe, adaptive, and trustworthy cooperation. We propose Cross-Layer Cooperative Intelligence (CLCI), a knowledge-centred architecture in which heterogeneous knowledge continuously flows across the control hierarchy, connecting high-level reasoning about human intent and task semantics with cooperative planning, physical actuation, and feedback. We identify eleven cooperative capabilities, six categories of knowledge, and a lifecycle encompassing knowledge acquisition, representat",
-      "source": "arXiv",
-      "url": "http://arxiv.org/abs/2612.49009v1",
-      "confidence": "论文预印本 · 尚不代表同行评审结论",
-      "evidence_type": "preprint"
-    },
-    {
-      "date": "2026-12-30",
-      "category": "technology",
-      "title": "Characterizing and Predicting Stage Contention in Heterogeneous Vision-Language-Action Serving",
-      "summary": "Robot factories offload heterogeneous vision-language-action (VLA) inference to shared multi-GPU servers under strict latency service-level objectives (SLOs). Executing one stage at a time underutilizes streaming multiprocessors and stalls urgent requests. Although overlapping heterogeneous stages reclaims idle GPU capacity, it introduces asymmetric interference across combinations too numerous to profile. Our characterization of VLA serving reveals that this interference decomposes into per-stage properties when multiple stages run concurrently under CUDA stream priorities. We present ROCADE, a multi-GPU serving system that calibrates each stage against a small reference pool to predict slowdowns for unseen overlaps, guiding cross-GPU dispatch and priority-aware stage scheduling. Across two datacenter GPU generations under heterogeneous multi-model fleets, ROCADE serves up to 2.62$\\time",
-      "source": "arXiv",
-      "url": "http://arxiv.org/abs/2612.47940v1",
-      "confidence": "论文预印本 · 尚不代表同行评审结论",
-      "evidence_type": "preprint"
-    },
-    {
-      "date": "2026-12-30",
-      "category": "technology",
-      "title": "CR-VLA: Compression-Robust Vision-Language-Action Models for Remote Deployment",
-      "summary": "Under limited bandwidth, remotely deployed Vision-Language-Action (VLA) models often require visual compression to meet runtime frequency demands, which inevitably degrades perception and manipulation performance. To address this issue, we propose a Compression-Robust VLA (CR-VLA) for remote deployment, enabling fast adaptation to varying compression levels while preserving task performance. Specifically, we design a two-stage compression adapter, consisting of Compression Prior Extraction (CPE) and Compression-Aware Modulation (CAM). CPE employs a pretrained compression-adaptive extractor to derive a compact compression prior from compressed inputs and aligns it with the scale of the vision tokens. CAM uses these priors to refine visual tokens. During training, an auxiliary head aligns intermediate VLM features with their clean counterparts, efficiently improves the model's perception a",
-      "source": "arXiv",
-      "url": "http://arxiv.org/abs/2612.48262v1",
-      "confidence": "论文预印本 · 尚不代表同行评审结论",
-      "evidence_type": "preprint"
-    },
-    {
-      "date": "2026-12-30",
-      "category": "technology",
-      "title": "Bridging Wings, Legs, and Fins: A Transformation-Free Drone for Spatial Intelligence",
-      "summary": "Flight opens three-dimensional space to drones, yet the surfaces and media they encounter offer possibilities that flight alone cannot fully exploit. A central challenge in aerial multimodal robotics is to combine the functions of wings, legs, and fins without the added mass of separate locomotion mechanisms or the delays of morphological reconfiguration. In nature, agile flying insects such as fruit flies repurpose the same structures as they transition between flight and walking. Here we extend this principle to build MetaDrone, which can fly, walk, and swim without changing its morphology. We developed a learning-based multiphysics design framework to unify these seemingly disparate functions within the meta-net, an anisotropic three-dimensional lattice. The multifunctional meta-net design enables MetaDrone to to achieve multimodal locomotion with just five actuators driving one rotor",
-      "source": "arXiv",
-      "url": "http://arxiv.org/abs/2612.48680v1",
-      "confidence": "论文预印本 · 尚不代表同行评审结论",
-      "evidence_type": "preprint"
-    },
-    {
-      "date": "2026-12-30",
-      "category": "technology",
-      "title": "Applications and Extensions of Heuristic Learning: Joint Optimization and Incremental Module Replacement in Robotics and Computer Vision",
-      "summary": "A solver may need a different solution for every input even when the rules for finding one stay the same. In Heuristic Learning, proposed by Jiayi Weng, a coding agent studies execution traces and encodes what it learns from feedback in the solver itself. We study this approach in motion retargeting, robot arm planning, multi-object tracking, and camera motion estimation. We introduce two extensions. Joint optimization across modules evaluates combinations of programs by task outcome without passing gradients between modules. Incremental module replacement compares implementations on identical inputs to identify which decisions a simple rule can take over and which capabilities it must preserve. We include both extensions in a reusable agent Skill that pairs recurring failures with experiments to diagnose them. We also test rapid adaptation and generalization across robots. A large langu",
-      "source": "arXiv",
-      "url": "http://arxiv.org/abs/2612.48653v1",
-      "confidence": "论文预印本 · 尚不代表同行评审结论",
-      "evidence_type": "preprint"
-    },
-    {
-      "date": "2026-12-30",
-      "category": "technology",
-      "title": "AnthroVLA: Towards Human-Like Whole-Body Intelligence",
-      "summary": "Humanoid loco-manipulation systems have steadily improved in task success, yet on real robots their motion often remains jerky, pauses between action chunks, and deviates from the planned trajectory during locomotion. Humans, in contrast, show whole-body intelligence (WBI): spatially, they coordinate the whole body to accomplish a task, and temporally, they move smoothly and continuously. We present AnthroVLA, a humanoid loco-manipulation system aimed at human-like WBI. Since a task constrains the body only through hand-object contact and foot placement, its high-level policy, System 1 (S1), predicts only the poses of the wrists and ankles and is pretrained on about 50,000 hours of egocentric human video. Its whole-body tracker, System 0 (S0), is trained once on over 4,000 hours of human motion and generates human-like motion for the rest of the body. Because a walking robot predicts eac",
-      "source": "arXiv",
-      "url": "http://arxiv.org/abs/2612.49157v1",
-      "confidence": "论文预印本 · 尚不代表同行评审结论",
-      "evidence_type": "preprint"
-    },
-    {
-      "date": "2026-12-30",
-      "category": "technology",
-      "title": "Adversarially Robust Failure Monitoring for Vision--Language--Action Policies",
-      "summary": "Vision-language-action (VLA) policies map camera images and natural-language instructions to robot actions, enabling a single model to perform a wide range of manipulation tasks. Runtime failure monitors are needed to promptly detect executions that are likely to be unsuccessful without repeatedly interrupting successful ones. Existing monitors, such as SAFE, control the probability of a false alarm via conformal calibration, assuming that successful calibration and test rollouts are exchangeable. However, this guarantee may not hold under inference-time adversarial attacks to the VLA, which indirectly modify the inputs of the failure detector. Furthermore, conformal calibration requires a sufficiently large number of successful calibration rollouts, which may be costly to collect for robotic rollouts. We introduce two complementary monitoring schemes. ARMOR calibrates the alarm threshol",
-      "source": "arXiv",
-      "url": "http://arxiv.org/abs/2612.48217v1",
-      "confidence": "论文预印本 · 尚不代表同行评审结论",
-      "evidence_type": "preprint"
-    },
-    {
-      "date": "2026-12-30",
-      "category": "technology",
-      "title": "ActMirror: Agentic Real2Sim Reconstruction from Monocular Manipulation Videos",
-      "summary": "Reconstructing interactive 3D workspaces and object motion from monocular videos of human manipulation offers a scalable Real2Sim bridge for robot learning. Yet hands often occlude the surfaces they grasp, and the objects and constraints that matter vary across tasks. We present ActMirror, an open-ended agent harness for recovering editable scenes and synchronized hand--object motion. ActMirror pairs a specialized hand estimator with a multimodal coding agent that designs a reconstruction procedure for each video and revises geometry, solvers, or tests in response to visual and geometric feedback. Reliable hand estimates guide scene fitting, and grasp geometry in turn helps resolve wrist depth. Objects fitted jointly retain independently editable geometry and trajectories. On ten HOT3D clips, ActMirror reduces mean camera-space hand joint error from 21.38 mm for FAH-L to 18.27 mm. All 20",
-      "source": "arXiv",
-      "url": "http://arxiv.org/abs/2612.48047v1",
-      "confidence": "论文预印本 · 尚不代表同行评审结论",
-      "evidence_type": "preprint"
-    },
-    {
-      "date": "2026-12-30",
-      "category": "technology",
-      "title": "AVeG: Agentic Generation of Verifiable and Task-Aware Simulation Environments for Embodied AI",
-      "summary": "3D simulation environments are essential infrastructure for embodied AI, where rapid iteration demands generating environments at scale. Yet expanding coverage across diverse inputs, multi-room layouts, and long-tail domains often breaks prompt fidelity, functional organization, or task feasibility. We present AVeG, an agentic framework for verifiable and task-aware environment generation whose quality and feasibility judgments rest on explicit criteria, recorded check results, and traceable evidence. Its stage-aware generator extracts traceable requirements and reference visual cues into a Functional Scene Program, guiding decisions across eight construction hooks while layouts remain adjustable, from single rooms to multi-story buildings. Building on this generator, scene families vary layout, object, appearance, and difficulty factors under shared task invariants, rebinding and revali",
-      "source": "arXiv",
-      "url": "http://arxiv.org/abs/2612.48312v1",
-      "confidence": "论文预印本 · 尚不代表同行评审结论",
-      "evidence_type": "preprint"
-    },
-    {
-      "date": "2026-12-30",
-      "category": "jobs",
-      "title": "5家单位、10个项目获江苏具身智能机器人数据采集项目“语料券” - 钢铁网",
-      "summary": "5家单位、10个项目获江苏具身智能机器人数据采集项目“语料券” 钢铁网",
-      "source": "钢铁网",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9FU0NCNjhNSm5TNGdnYzVERFpkRldGVlNIdW4xQ05zcXFCb0c4QlYxUXI1MFRTMGFEUklOX1dweFB1d3VXNFBENGFJVFpTdkp5bnh3Z3RwZWcyR1NfY3FiUjNMVWxmN1VM?oc=5",
+      "category": "news",
+      "title": "Anthropic 工程负责人警告：大模型每升级一次，就有一批创业公司消失 - InfoQ.cn",
+      "summary": "Anthropic 工程负责人警告：大模型每升级一次，就有一批创业公司消失 InfoQ.cn",
+      "source": "infoq.cn",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB1X2pYVEVWa1VyM0VNelM5N0NQQ3RUbkVtd3ZINFA3Y0RnRkVEZzNUekREQzJ5c2dEcVY3STE4dkFfLS1oMnJ0UjhDV0RBZW1LYVozdUVVSFhDSHBGbGc?oc=5",
       "confidence": "媒体检索线索 · 请核对原文",
       "evidence_type": "media_lead"
     },
@@ -867,20 +1007,20 @@
     {
       "date": "2026-12-29",
       "category": "news",
-      "title": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重 - 量子位",
-      "summary": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重 量子位",
+      "title": "用iPhone直接开发App，OpenAI新功能把Mac省了 - 量子位",
+      "summary": "用iPhone直接开发App，OpenAI新功能把Mac省了 量子位",
       "source": "qbitai.com",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5TTTM5dFlzeUFWeHBnTU9IZ2FFTW9xT1JCZUtRdVdRMHRMSU5GTDk4aVRJRmpQbHJKRVNCRk1CNkpaVXdsd3hqMmJmWUdvWWZGX0tkeg?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1MSFk2NTJYcHctQW5zM1o5QWpoU25tak83SEFzM202Q1pfQmJGTkdGejU0LTdvcGlSX1ZLZV8zLUhHampnMTVZb0E3c2NyNDhzcnR2Wg?oc=5",
       "confidence": "媒体检索线索 · 请核对原文",
       "evidence_type": "media_lead"
     },
     {
       "date": "2026-12-29",
-      "category": "news",
-      "title": "用iPhone直接开发App，OpenAI新功能把Mac省了 - 量子位",
-      "summary": "用iPhone直接开发App，OpenAI新功能把Mac省了 量子位",
-      "source": "qbitai.com",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1MSFk2NTJYcHctQW5zM1o5QWpoU25tak83SEFzM202Q1pfQmJGTkdGejU0LTdvcGlSX1ZLZV8zLUhHampnMTVZb0E3c2NyNDhzcnR2Wg?oc=5",
+      "category": "jobs",
+      "title": "特写｜数据采集员：对着摄像头表演，日结189元 - Jiemian.com",
+      "summary": "特写｜数据采集员：对着摄像头表演，日结189元 Jiemian.com",
+      "source": "Jiemian.com",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1JSDJlUi1PT0pqbE9uU0VDWDZhR0lxZnZwcnVydF9TeHBqVlAzVDdHWWFmV0tZQTlNVFVsaTFZMlNFSEczQzZaY2ptdkdvLTM2MEJfVTdn?oc=5",
       "confidence": "媒体检索线索 · 请核对原文",
       "evidence_type": "media_lead"
     },
@@ -911,6 +1051,16 @@
       "summary": "机器人加速落地生活场景 看它们如何“72变” 重庆日报",
       "source": "重庆日报",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5lTWNfcTRYTFh5Y01zbTM3NlA2RElhSW1RYWVSODZuNktvanNGcmVKUkRXMWxoUG5YQ2FJOFpGVng5V1dINlJTOGxocDhob3J2R21BdzNwNVBNUU9Bbll4Mw?oc=5",
+      "confidence": "媒体检索线索 · 请核对原文",
+      "evidence_type": "media_lead"
+    },
+    {
+      "date": "2026-12-29",
+      "category": "news",
+      "title": "新华社旗下四大财经媒体看“十五五”开局成绩单丨一台机器人的进阶路——“十五五”开局之年具身智能产业破局记 - 新华网",
+      "summary": "新华社旗下四大财经媒体看“十五五”开局成绩单丨一台机器人的进阶路——“十五五”开局之年具身智能产业破局记 新华网",
+      "source": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQ2dSTl9FajVwdS1rTkZxSHQ5cVZFRmtIRldOejUyNFh5TWh2S2EzZWk5WnVyQm9na1NKamZkemZ2Wm80RTY3aHNpSFlIM3FBN255ME15RWMyVkt1V1dQdl9ibmEtTmdITkpPWmRvQmFUdEo5ZDlZUkdBOEhuRUN4a2R3?oc=5",
       "confidence": "媒体检索线索 · 请核对原文",
       "evidence_type": "media_lead"
     },
@@ -971,16 +1121,6 @@
       "summary": "周鸿祎：智能体将成未来网络攻防主体，360推出AI全自动防御体系 量子位",
       "source": "qbitai.com",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9DR0cwam5SQlUyeVNFOVo3NGhUM1o0SHdPSmgwbVNMRTFHVzlsaUhwenV4Z0Rad3M1SWlGMFEtY1hQUFljb1dZcUNwYm50MV84RmNtcw?oc=5",
-      "confidence": "媒体检索线索 · 请核对原文",
-      "evidence_type": "media_lead"
-    },
-    {
-      "date": "2026-12-29",
-      "category": "jobs",
-      "title": "凌云光12月29日回应具身智能话题：子公司元客视界具身智能数采业务及FZMotion运动捕捉系统收入同比增长80%以上 - 证券之星",
-      "summary": "凌云光12月29日回应具身智能话题：子公司元客视界具身智能数采业务及FZMotion运动捕捉系统收入同比增长80%以上 证券之星",
-      "source": "证券之星",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5rRG9veUVPZmNWclgxY2VsRVVYeWZ2LW1PVU5makFVMDJzcUtWMmhNWVRsZ2ZrbzM5QWRzWk1LSEp1SWxtV0lnWjY1UWlwRVZXWkVKMGxhb1pXMXIybm1kaEFn?oc=5",
       "confidence": "媒体检索线索 · 请核对原文",
       "evidence_type": "media_lead"
     },
@@ -1076,16 +1216,6 @@
     },
     {
       "date": "2026-12-29",
-      "category": "company",
-      "title": "“量产元年”之后 具身智能还要迈过几道关 - 21财经",
-      "summary": "“量产元年”之后 具身智能还要迈过几道关 21财经",
-      "source": "21财经",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbE9fLVNnTkt2Y19ENXg3c01YUjg3R3lPbm54WFY1eDZtUGpuWmFITTdiVmNLcHB0V3dHc2ZjMURsZUxTVWRIOUF0R0FNZk5GSndSbXJJcU9TRzc0VXhGQjdmMlRQc0k1am5MMjNnQTAzTG1YX0U1bXlob2RnRnlnZS1fQQ?oc=5",
-      "confidence": "媒体检索线索 · 请核对原文",
-      "evidence_type": "media_lead"
-    },
-    {
-      "date": "2026-12-29",
       "category": "news",
       "title": "Sand.ai 正式开源 MAGI-2，助力前沿人工智能技术普及普惠 - 极客公园",
       "summary": "Sand.ai 正式开源 MAGI-2，助力前沿人工智能技术普及普惠 极客公园",
@@ -1156,36 +1286,6 @@
     },
     {
       "date": "2026-12-29",
-      "category": "company",
-      "title": "3.8万台出货与0笔十亿融资之间：「合流 · 2026」把具身智能拉回真实工位 - 36氪",
-      "summary": "3.8万台出货与0笔十亿融资之间：「合流 · 2026」把具身智能拉回真实工位 36氪",
-      "source": "36氪",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9zVF9aNUhsU1JjQzBqakVuMFhJTGNYbURyOER5SzBHcFpkcUNzY3lQNHY5SmphTEVNQlg2eS1KWFFsaWx5eG05UlkxT3JlQQ?oc=5",
-      "confidence": "媒体检索线索 · 请核对原文",
-      "evidence_type": "media_lead"
-    },
-    {
-      "date": "2026-12-29",
-      "category": "industry",
-      "title": "2027年“两新”政策发布，新购新能源乘用车、家庭清洁机器人等纳入“国补” - ThePaper.cn",
-      "summary": "2027年“两新”政策发布，新购新能源乘用车、家庭清洁机器人等纳入“国补” ThePaper.cn",
-      "source": "ThePaper.cn",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5iYkowUWhSS3RJRUc1Nm1YY0dtcU5nTUw4cWtDYWJsMTZSZ3g0MldDU3RTaGlQeXpOMEFrOGFOby03SHl0bGdDdUdqMFZIdDBaVndwV0d2bDJfbHZaS0NGdA?oc=5",
-      "confidence": "媒体检索线索 · 请核对原文",
-      "evidence_type": "media_lead"
-    },
-    {
-      "date": "2026-12-29",
-      "category": "industry",
-      "title": "2027国补政策新增扫地机器人 板块有望迎来盈利改善周期 - 财联社电报",
-      "summary": "2027国补政策新增扫地机器人 板块有望迎来盈利改善周期 财联社电报",
-      "source": "财联社电报",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1uWTlEUndvVktCZzFjZ0VPSWlPVjRhRnFRNTZCVDVkT3g3ZjBVeDg3aHJOOVhlY0Nib08xQjdhcXRiNUQxcmc?oc=5",
-      "confidence": "媒体检索线索 · 请核对原文",
-      "evidence_type": "media_lead"
-    },
-    {
-      "date": "2026-12-29",
       "category": "industry",
       "title": "2027国补政策出炉：新增扫地机器人，燃油车补贴被剔除 - 东方财富",
       "summary": "2027国补政策出炉：新增扫地机器人，燃油车补贴被剔除 东方财富",
@@ -1206,11 +1306,11 @@
     },
     {
       "date": "2026-12-28",
-      "category": "news",
-      "title": "这 101 款 AI 硬件，为什么能成为年度风向标 - 极客公园",
-      "summary": "这 101 款 AI 硬件，为什么能成为年度风向标 极客公园",
-      "source": "geekpark.net",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1vOE5ub09QZDF3elhOeEZPOXJpYUU2UjhEckhuS05LSkJlRjdaX1BFRkxSUFVaOVIxbFk5enJOTW8yZVY2Q2NyaWlPUXQ?oc=5",
+      "category": "jobs",
+      "title": "机器人教官时薪10元 宝妈成主力背后的AI训练师行业真相 - 36Kr",
+      "summary": "机器人教官时薪10元 宝妈成主力背后的AI训练师行业真相 36Kr",
+      "source": "36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE53Vkxrd2RxVHdHN0pnR3VtUTJlX2xfOVdZMm1vdkJiYUtyMEJ5eWFzbjh2cERTYVJWN0VLZHM4UUxmVm5IOWFMSS14WW5GVGxvUG80?oc=5",
       "confidence": "媒体检索线索 · 请核对原文",
       "evidence_type": "media_lead"
     },
@@ -1306,16 +1406,6 @@
     },
     {
       "date": "2026-12-28",
-      "category": "news",
-      "title": "全球首个通用物理基础模型！仿真提速1000倍，打通设计、仿真、制造全闭环 - 量子位",
-      "summary": "全球首个通用物理基础模型！仿真提速1000倍，打通设计、仿真、制造全闭环 量子位",
-      "source": "qbitai.com",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5sZndidDZUcmdhLXpRNUQtWW04dFpiZXpFeVItRThNbTJocU4xblU1NUlqYlh6VE5WX2ZhTEJjZnAzSU9sM3dkQW14c0lWa2ZfZGhFLQ?oc=5",
-      "confidence": "媒体检索线索 · 请核对原文",
-      "evidence_type": "media_lead"
-    },
-    {
-      "date": "2026-12-28",
       "category": "company",
       "title": "优必选、茉莉奶白合作具身智能机器人茶饮旗舰店开业 - 东方财富",
       "summary": "优必选、茉莉奶白合作具身智能机器人茶饮旗舰店开业 东方财富",
@@ -1331,6 +1421,16 @@
       "summary": "中国“人形机器人”走进欧洲汽车工厂（一线探访） 人民日报",
       "source": "人民日报",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1YS1hGdkppSmRVTjl0SDhFb3FLb1ZGMG8xNTB5WS1IRklyZU5TU2xPLTNkaWFHRGlJeVR3STN6b2V1eFIzUEc1dmFYLUVXS2pRVy1qSG1pZUZBekdtcXkydnlPcU0xSzdFYVVLb3JyWFAycjJsaXRub05nM3c3VjQ?oc=5",
+      "confidence": "媒体检索线索 · 请核对原文",
+      "evidence_type": "media_lead"
+    },
+    {
+      "date": "2026-12-28",
+      "category": "application",
+      "title": "中国“人形机器人”走进欧洲汽车工厂 - 新华网",
+      "summary": "中国“人形机器人”走进欧洲汽车工厂 新华网",
+      "source": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBvMlFiRjV3dTB4NG5uX2FMVnRQcExlQ1VUZGNCZmFqUVpGQkRNQ0JGTXZoVDg2QVZueEVmeFNRTWhtY05aOE5WYTU0QjBNMjdfUlBsYnU2OFdUcVZTeWZpSTl3dFpxSTlsM0JXbXR6UEtDUHd0UEpTLU9mNkVBUQ?oc=5",
       "confidence": "媒体检索线索 · 请核对原文",
       "evidence_type": "media_lead"
     },
@@ -1386,16 +1486,6 @@
     },
     {
       "date": "2026-12-27",
-      "category": "news",
-      "title": "原来OpenAI找到了数学猜想的万能钥匙！ - 量子位",
-      "summary": "原来OpenAI找到了数学猜想的万能钥匙！ 量子位",
-      "source": "qbitai.com",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE02MmdjTGhydDNwY0dGMlNCU2p1c2lNWlJ2ekJhc1QzU19qbkNOaDVYbDNXcjVibk9uRnZta0FoczRadEpYNzA4TVp2NE5mTlBSdHVhTQ?oc=5",
-      "confidence": "媒体检索线索 · 请核对原文",
-      "evidence_type": "media_lead"
-    },
-    {
-      "date": "2026-12-27",
       "category": "application",
       "title": "具身智能，闯进工厂！ - 同花顺财经",
       "summary": "具身智能，闯进工厂！ 同花顺财经",
@@ -1421,96 +1511,6 @@
       "summary": "优必选第5000台工业人形机器人下线 工业场景规模化落地提速 东方财富",
       "source": "东方财富",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9pNGxaaF9LSkVoVEl5MmQtcU5UTzh2bnc3ZFdZRVFMUHNXYXNPOTZ3c2h4NGdHNGhzblZycXpkT0dfbkxzbVp6NmZ6TXhucVgxeEdNbDlubmhSM3lJYlZFR3VyTVhsQQ?oc=5",
-      "confidence": "媒体检索线索 · 请核对原文",
-      "evidence_type": "media_lead"
-    },
-    {
-      "date": "2026-12-27",
-      "category": "company",
-      "title": "人形机器人迎量产爬坡前的最后一段路，数据与大脑成胜负手 - 21财经",
-      "summary": "人形机器人迎量产爬坡前的最后一段路，数据与大脑成胜负手 21财经",
-      "source": "21财经",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTHJlZThnVm9kZ2ZmdDdXR1NWelh6NDJycFNKZGJtVE1mU1ctRVItT29VTjFEYVgzcDdLYTVSU2tYYmFWQWxIVFlFMEs2VmtxZUVjTUUzSjVJOFVDcFFQenF3Z2cyYjVjY1k4RUcxR3lrcUJoVVIxbC1hQmpoNVpHb3o3d2tiU3JRVERBeQ?oc=5",
-      "confidence": "媒体检索线索 · 请核对原文",
-      "evidence_type": "media_lead"
-    },
-    {
-      "date": "2026-12-27",
-      "category": "application",
-      "title": "中国“人形机器人”走进欧洲汽车工厂（一线探访） --国际 - 人民网",
-      "summary": "中国“人形机器人”走进欧洲汽车工厂（一线探访） --国际 人民网",
-      "source": "人民网",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1HN2lUVXF3bDhTMHhqUFZpZ2NmbkpNYVFBZVVXQnVHdkRfYzEyeUdoNU83WThTU3d2RGR6VVhpdm8zcEg5b0gtUUwxSnRESGFUVllqU0hVNnN3SVZpamR3OFN4U3ZuODhaejF6dA?oc=5",
-      "confidence": "媒体检索线索 · 请核对原文",
-      "evidence_type": "media_lead"
-    },
-    {
-      "date": "2026-12-26",
-      "category": "industry",
-      "title": "赛场设在产业链上 黑龙江机器人赛场上演“真刀真枪” - 中国网新闻中心",
-      "summary": "赛场设在产业链上 黑龙江机器人赛场上演“真刀真枪” 中国网新闻中心",
-      "source": "中国网新闻中心",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBxcDlDY0hOa3RDTDNYOGNuQVR2dEp1Wks3dVJYMFJ4OHJpeHJ0WC03cl80bkZvWlhuWEpWT0VnNW1MbWFQdWR0MFRNWjdBSFY0d0MxRUNsOGZrQTdjN3doaWxpR1VTVWRvUkJZ?oc=5",
-      "confidence": "媒体检索线索 · 请核对原文",
-      "evidence_type": "media_lead"
-    },
-    {
-      "date": "2026-12-26",
-      "category": "jobs",
-      "title": "视频丨家务机器人“上岗”前先在这里“闯关” - 北京日报",
-      "summary": "视频丨家务机器人“上岗”前先在这里“闯关” 北京日报",
-      "source": "北京日报",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQejlhQXFCcDhaMUhaZFd2X1JiQ1VVU3BsZkVqd05ZTW5ZNENSZl9GNXNjMVRON29Za25FUm1mU0dUVVdnb2VKTV9hVUU5ell1VHZMSFUtTTBXeVhXU1c2SFNVS1lqdnN4TFpybGUteVJTR1Jxb2YxWGNBV1Z1RE85dw?oc=5",
-      "confidence": "媒体检索线索 · 请核对原文",
-      "evidence_type": "media_lead"
-    },
-    {
-      "date": "2026-12-26",
-      "category": "news",
-      "title": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜 - 量子位",
-      "summary": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜 量子位",
-      "source": "qbitai.com",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA1MVI5ZVB5T1FNb2M2dW1VbjQ1akhqV1pmVG1LN1pNajJDYlVkOERidldiUUlqWWs2dG5id3lQVDBwZkRzNzluN2wxeUxlR0Rnbjc0Wg?oc=5",
-      "confidence": "媒体检索线索 · 请核对原文",
-      "evidence_type": "media_lead"
-    },
-    {
-      "date": "2026-12-26",
-      "category": "application",
-      "title": "从实验室奔向工厂 深圳人形机器人加速跑 - 东方财富",
-      "summary": "从实验室奔向工厂 深圳人形机器人加速跑 东方财富",
-      "source": "东方财富",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE55dDRWSjVaVUFYaHZ2UXgwRk5sRmZqTndzZi15Z0JWZzNNeWV5eVZlUnBqVkxGRlVETmg5Nkw5RlVlSU9ldTlVU09yVzVBNG5DcjFxTkVlQUZCcnNFcHZWWWtMQXdPUQ?oc=5",
-      "confidence": "媒体检索线索 · 请核对原文",
-      "evidence_type": "media_lead"
-    },
-    {
-      "date": "2026-12-25",
-      "category": "news",
-      "title": "超一年没手写代码，团队连长期路线图都取消了！Claude Code 之父公开最新 AI 编程工作流 - InfoQ.cn",
-      "summary": "超一年没手写代码，团队连长期路线图都取消了！Claude Code 之父公开最新 AI 编程工作流 InfoQ.cn",
-      "source": "infoq.cn",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1zSEZfcV9IMnliMHFhQjd6SjZVRVdhNDhDSzBvcWdfdWZsY0cxM1MxbXhHeWJNWF92dlFfYnNpTFRQVnlYTXJFcDV2anNtby1NTlVycS1IZ0x6bnpENXc?oc=5",
-      "confidence": "媒体检索线索 · 请核对原文",
-      "evidence_type": "media_lead"
-    },
-    {
-      "date": "2026-12-25",
-      "category": "company",
-      "title": "行之途完成Pre-A轮融资 加速配送机器人落地社区场景 - 中国科技网",
-      "summary": "行之途完成Pre-A轮融资 加速配送机器人落地社区场景 中国科技网",
-      "source": "中国科技网",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9qRXV6VW5CdXdiYzNidURrNS00WU5hMmdrV1dBaEo1WjJDZTd0YVUwTUR4QUJGSklFVkdSN2dEMWoxZ1hqY3kwQ0pSQ3lwQnVhNTNQZkJ4S0lLOFYtTXc0czJpVUFCdnZQV0t4blVVeTA?oc=5",
-      "confidence": "媒体检索线索 · 请核对原文",
-      "evidence_type": "media_lead"
-    },
-    {
-      "date": "2026-12-25",
-      "category": "company",
-      "title": "罕见，马斯克刚收购了一家德国公司 - 量子位",
-      "summary": "罕见，马斯克刚收购了一家德国公司 量子位",
-      "source": "qbitai.com",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9jT085UHlpMGJhbWNRQkhkTk9wWE9OZGRzekkxY2dkTkphV2doTU5OUGo5QWJzNE5DRVVZNXpBRzdCcWE2SUpXb2xHbHJSWDRQQmNRUg?oc=5",
       "confidence": "媒体检索线索 · 请核对原文",
       "evidence_type": "media_lead"
     }
