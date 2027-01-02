@@ -1,19 +1,109 @@
 {
-  "updated_at": "2027-01-01 06:54 UTC",
+  "updated_at": "2027-01-02 06:12 UTC",
   "timezone": "原始来源日期；更新时间为UTC",
   "items_count": 150,
   "category_counts": {
-    "news": 48,
-    "company": 27,
-    "application": 15,
+    "news": 44,
+    "company": 26,
+    "application": 17,
+    "technology": 32,
+    "jobs": 9,
     "industry": 12,
-    "interviews": 7,
-    "technology": 31,
-    "events": 4,
-    "jobs": 6
+    "interviews": 8,
+    "events": 2
   },
   "fetch_warning": "",
   "items": [
+    {
+      "date": "2027-01-02",
+      "category": "news",
+      "title": "特斯拉第三代人形机器人Optimus亮相，马斯克称非事先编排 - 新浪网",
+      "summary": "特斯拉第三代人形机器人Optimus亮相，马斯克称非事先编排 新浪网",
+      "source": "新浪网",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5LX2s0UG8wZ2ZzQlEyeHpCa2FpVTZrQ1BoVXBBb2lzbVJaVWVXbTlTZmE2OF9PRFBCTGVIUTMyeDdBamQ5Wm5PM2pCNS15SG5KQzNIV3JrZkxHZmNaRDJKMEdrTXJhUDZGaTZoQjBXUmVHUQ?oc=5",
+      "confidence": "媒体检索线索 · 请核对原文",
+      "evidence_type": "media_lead"
+    },
+    {
+      "date": "2027-01-02",
+      "category": "company",
+      "title": "特斯拉暗盘股价大涨 第三代人形机器人重磅亮相 马斯克预计将于2027年底交付 - 东方财富",
+      "summary": "特斯拉暗盘股价大涨 第三代人形机器人重磅亮相 马斯克预计将于2027年底交付 东方财富",
+      "source": "东方财富",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5pWk8ya2tEdlN3NHlqUjFmZDhPb2hMNmtkOFBhRUg4UzdhSlhvLVU3Z0JldFdNckV6b2VCcjZFa2tUbFoxbTdUSE1wV1hfWUwzVFpPcVN5Q3c3TnRhbUpjbw?oc=5",
+      "confidence": "媒体检索线索 · 请核对原文",
+      "evidence_type": "media_lead"
+    },
+    {
+      "date": "2027-01-02",
+      "category": "news",
+      "title": "特斯拉展示第三代人形机器人自主踢球搬运分拣 - 新浪网",
+      "summary": "特斯拉展示第三代人形机器人自主踢球搬运分拣 新浪网",
+      "source": "新浪网",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVVhMZDJGOFhhLTFxNjRjRGNYZGR0aFBOMktCQ0R6YnZtVDNHRDhTUU9tVWJiSUdMRUp6dE5iUmZNc1dheTFPN240SEV5d3llMExCRHFLeFk1Q3hLeE9YNVU2c0RmVWZ6YmhNZjhRZHRuRWk1M2tSejhaOXRtcUY1cg?oc=5",
+      "confidence": "媒体检索线索 · 请核对原文",
+      "evidence_type": "media_lead"
+    },
+    {
+      "date": "2027-01-02",
+      "category": "news",
+      "title": "浙江杭州：人形机器人交警元旦亮相萧山路口 - 人民网-图片频道",
+      "summary": "浙江杭州：人形机器人交警元旦亮相萧山路口 人民网-图片频道",
+      "source": "人民网-图片频道",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9XNnRXM2ZlS05JeEdEMU5Ga0xfUnRRWEtmWWhKNWRkT01HRUNqN3Y5bFZmMlhoQWhKZmdadDU2LUdUaXNZTjJuWlNuT3d1Vk40TU4yU1JhWTBHdktKV21SQ3R3YVFYWFlN?oc=5",
+      "confidence": "媒体检索线索 · 请核对原文",
+      "evidence_type": "media_lead"
+    },
+    {
+      "date": "2027-01-02",
+      "category": "application",
+      "title": "实探追觅系人形机器人公司：苏州一办公地几乎搬空，无锡总部工厂尚未投产 - 第一财经",
+      "summary": "实探追觅系人形机器人公司：苏州一办公地几乎搬空，无锡总部工厂尚未投产 第一财经",
+      "source": "第一财经",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBGXzdTMjF1SlBNcXBDT01XZWE3WW10X01wTFoxZ2dKNUlXUG56WUE0RHozOWVrWUlObTdpb0RUeVYycFZxZHFkVkpUNkhpR2tH?oc=5",
+      "confidence": "媒体检索线索 · 请核对原文",
+      "evidence_type": "media_lead"
+    },
+    {
+      "date": "2027-01-02",
+      "category": "news",
+      "title": "吉利拟建三大产业军团并推人形机器人EvaBot - 新浪网",
+      "summary": "吉利拟建三大产业军团并推人形机器人EvaBot 新浪网",
+      "source": "新浪网",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1tdDdycTZscWpHUWNMN3RfMEJ2NlRqZ29qWEN2dGtxcDZMSmtCMmc1TS1jR0dOSXRJNnh5VXBxeHB6QXVMTjVIQ3NUZmQ4cWpIUWdkaWJiUUxLa0xrR1E3YkpRam1jVHExSnhBZVpRaEVYUTYtTEkyOXMxVXUtdw?oc=5",
+      "confidence": "媒体检索线索 · 请核对原文",
+      "evidence_type": "media_lead"
+    },
+    {
+      "date": "2027-01-02",
+      "category": "news",
+      "title": "具身智能2027：热潮能否延续？ - ThePaper.cn",
+      "summary": "具身智能2027：热潮能否延续？ ThePaper.cn",
+      "source": "ThePaper.cn",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5rRTlhaElaUUVwckwtVGpzT2xybnNreE11R3ppZU5pRTVuZm1nMkI5NnZKLW1jZ0g5R2hMbkRNU1Nkc2NXQmF3cUQ5THM4a3Vpa0g2VmlvNlFhYnE1TVBLbA?oc=5",
+      "confidence": "媒体检索线索 · 请核对原文",
+      "evidence_type": "media_lead"
+    },
+    {
+      "date": "2027-01-02",
+      "category": "news",
+      "title": "中国航海博物馆、华东师大、启元机器人共建全国首个具身智能创新联合体 - 上观",
+      "summary": "中国航海博物馆、华东师大、启元机器人共建全国首个具身智能创新联合体 上观",
+      "source": "上观",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBHelFPSHhqWlVzOEJMQnlLWVRYQ1A4VE1HWVNHdWJJd213TmZDelNWb3F3bERmMWVaRVJFcUlqNThQenlsbnRXSkpDSlAxSnlYOEQ5dUZra1JJdw?oc=5",
+      "confidence": "媒体检索线索 · 请核对原文",
+      "evidence_type": "media_lead"
+    },
+    {
+      "date": "2027-01-01",
+      "category": "news",
+      "title": "特斯拉第三代人形机器人亮相，晒出3分钟足球单挑实录 - ThePaper.cn",
+      "summary": "特斯拉第三代人形机器人亮相，晒出3分钟足球单挑实录 ThePaper.cn",
+      "source": "ThePaper.cn",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBVN2pvQlh4eHo0R1VxN2J3MjFmOXF0WW5QYzc3Q1daZHA5X1VhckVfbWV6eTdaOUg3WGV1ZTRURU5xX3hPNmkxRV9ZanpaN3pqelc3ZjE3VzUzSVhRTXBILQ?oc=5",
+      "confidence": "媒体检索线索 · 请核对原文",
+      "evidence_type": "media_lead"
+    },
     {
       "date": "2027-01-01",
       "category": "news",
@@ -26,71 +116,81 @@
     },
     {
       "date": "2027-01-01",
-      "category": "news",
-      "title": "特斯拉发布，最新人形机器人实际运行画面 - 凤凰网财经",
-      "summary": "特斯拉发布，最新人形机器人实际运行画面 凤凰网财经",
-      "source": "凤凰网财经",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5zY0ZmMlNDeE1GNVBBLW5aSF94QVRUTkoyc1BRdjVkUG1xcHhwV1JRVXduVHBGZDZkb3ZqWk5KWTRzQm9pMzBFTGtfSk9sWjdN?oc=5",
+      "category": "technology",
+      "title": "灵巧智能朱豪华：具身智能进厂 难在灵巧操作的“最后一厘米” - 中国经营网",
+      "summary": "灵巧智能朱豪华：具身智能进厂 难在灵巧操作的“最后一厘米” 中国经营网",
+      "source": "中国经营网",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE53d3NGaG9EVGZjeEw3dUVxTU5QaDB6bUdZWXpUUVlzWk8xLVByWWE1aUx1bnpycGU2b1V6b0Y1OHRKdTQ4ZmdodGxBM01nLTRvazRESnNtaUxVSGE3eDgzcExaa18?oc=5",
       "confidence": "媒体检索线索 · 请核对原文",
       "evidence_type": "media_lead"
     },
     {
       "date": "2027-01-01",
-      "category": "news",
-      "title": "渐冻症病人蔡磊：2027年希望有“具身智能分身”陪伴妻儿与母亲 - 广州日报新花城",
-      "summary": "渐冻症病人蔡磊：2027年希望有“具身智能分身”陪伴妻儿与母亲 广州日报新花城",
-      "source": "广州日报新花城",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMXBiTlhkTWJoVmhNa2VhOUltSVdIbXBqbTR6cFlLSkl0NDBVTVptdDZCZWpUb1NuRWVvMzVDWURGV0hnMm9NTWJhcmgwQUpoZFNvcDhIckNtUGhfcnBBXy10a24yeU1HTVlScG1Qc2N5a0ZJc1JGbWNUVUpsYTF1U0MtWXJiUVRpS2c?oc=5",
+      "category": "jobs",
+      "title": "广东惠州携4440个优质岗位向广州学子递出“橄榄枝” - http://www.jingjiribao.cn/",
+      "summary": "广东惠州携4440个优质岗位向广州学子递出“橄榄枝” http://www.jingjiribao.cn/",
+      "source": "http://www.jingjiribao.cn/",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE95RmVfTm1iNDlfbHdzQTZheUlSa2swWkt6SzM5Y004NkhVYVhqaHhVNTBqYkpFdjNFSVk2QXhBWWZDUEdZbnFuamJMQUV2OXZseU5aVUF3ZmtDR0pRMmZsdUVXYw?oc=5",
       "confidence": "媒体检索线索 · 请核对原文",
       "evidence_type": "media_lead"
     },
     {
       "date": "2027-01-01",
-      "category": "news",
-      "title": "机器人化身“小小航海员”，全国首个航海主题具身智能联合体在沪成立 - 上观",
-      "summary": "机器人化身“小小航海员”，全国首个航海主题具身智能联合体在沪成立 上观",
-      "source": "上观",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE02bHpmZEhINDZuT29pOVNwU20tQnhPQTRQZll4TFpuWG5BM3FkcmJtY0ZGcGNURE9qM3lHN0tlTUhTdjEyZHZudDI0OGVtb21uNllRUll6Y21aZ0d1?oc=5",
-      "confidence": "媒体检索线索 · 请核对原文",
-      "evidence_type": "media_lead"
-    },
-    {
-      "date": "2027-01-01",
-      "category": "news",
-      "title": "哈工程人形机器人冰面列队踏冰起舞 - 新浪网",
-      "summary": "哈工程人形机器人冰面列队踏冰起舞 新浪网",
-      "source": "新浪网",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4ya3VkU2FUWVpuc2pmemlldFZTT0E2MzZxbmJQc0N2c0JLR3FCbUlPbVdoNmV5UE4td3FEbnNhOGY2Mzl5Wm0xdEtuUmdyUVYyVk5Sa1NuaDRHT25wdmtGemNQVFdVdHdBQUxKVHgzajJfZw?oc=5",
+      "category": "application",
+      "title": "全省首个具身智能机器人主题街区落地南昌高新区 - 凤凰网江西",
+      "summary": "全省首个具身智能机器人主题街区落地南昌高新区 凤凰网江西",
+      "source": "凤凰网江西",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9XREdfM3JoYWRtZUs1SWVwRzlLSHRMNUxkNnBtYTNmdjBTVWJHaXFQZjJxT0R5UXFJWTNSNjM0RWk1dk1NQnltSjZB?oc=5",
       "confidence": "媒体检索线索 · 请核对原文",
       "evidence_type": "media_lead"
     },
     {
       "date": "2027-01-01",
       "category": "company",
-      "title": "吉利成立智能体产业军团，具身机器人EvaBot 2027年量产对供应链意味着什么？ - 网通社汽车",
-      "summary": "吉利成立智能体产业军团，具身机器人EvaBot 2027年量产对供应链意味着什么？ 网通社汽车",
-      "source": "网通社汽车",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9xblRlNEFJaEd0N2xKWTJyWnYtZkJTUERRSzhGNmZUbThuYmp6dWtReGs4bXlTaG5qdlZfQi1HQXRfVUlDdnlxdHpwVWVVSTRvUUJjRGxHYmhxd3M?oc=5",
+      "title": "人形机器人走进家庭！量产交付提速 多股获杠杆资金抢筹(名单) - 东方财富",
+      "summary": "人形机器人走进家庭！量产交付提速 多股获杠杆资金抢筹(名单) 东方财富",
+      "source": "东方财富",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE43N3JSREdLYm1HckoxMF92Y2s4WWZONTRtZ1VaSHJpOWh0aTN6b3MtSFpxam9SODVXUnZrWGpMVHBmd3VsQnVJT0R1NzNNMGh6Vy1qUzJEM3FfdDFITzVEcA?oc=5",
       "confidence": "媒体检索线索 · 请核对原文",
       "evidence_type": "media_lead"
     },
     {
       "date": "2027-01-01",
-      "category": "company",
-      "title": "出海账本｜吉利具身机器人EvaBot拟2027年落地，这笔AI投资怎么算 - 网通社汽车",
-      "summary": "出海账本｜吉利具身机器人EvaBot拟2027年落地，这笔AI投资怎么算 网通社汽车",
-      "source": "网通社汽车",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9GUl9iX3RtUlU4Z3NVLUdPMzU0bExpaW43WkhfaGVaMnV0VTlMVEo5eWNBMTlsTVM2MTZrQ1Y5QVpCVkthR2k4MGpKZXY0LUR3T0R5eDhmSFB0Nzg?oc=5",
+      "category": "application",
+      "title": "产品观察：AI按摩机器人解压新赛道 商业化落地已实现盈利 - 36Kr",
+      "summary": "产品观察：AI按摩机器人解压新赛道 商业化落地已实现盈利 36Kr",
+      "source": "36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBtQ0tUMmVuNlJOQVRWRlpVQWs0WW5ES1RPRDkzOUJ1dmNFMjgxT2JQbTcxV2s1WHZaQmZEWVA0TnB2VnR1MXJNeWhVa1hBSmpocGFZ?oc=5",
       "confidence": "媒体检索线索 · 请核对原文",
       "evidence_type": "media_lead"
     },
     {
       "date": "2027-01-01",
       "category": "news",
-      "title": "主题乐园联手具身智能跨界融合 为科技文旅市场打开增长新空间 - 央视网",
-      "summary": "主题乐园联手具身智能跨界融合 为科技文旅市场打开增长新空间 央视网",
-      "source": "央视网",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9Jd2t4SHU2bHByX19keUxmd0RMMElOQW5OOV9Ib0pOelI4WnlWeFZSSk1jdFpiazBfb2ZEOXNwMUFKU2RxVnJ6WEQyWXZnS1BzTWt6UHc1S0JKWFpQR2hZSTFQa1Nxb3FuS0J3cXhkWFBPOFhPbks2TA?oc=5",
+      "title": "“具身智能产教融合文博创新联合体”在沪发布 - 中国新闻网",
+      "summary": "“具身智能产教融合文博创新联合体”在沪发布 中国新闻网",
+      "source": "中国新闻网",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBvajgyQ0Nyekg4TVJYeE42dTlsRTd4MkkwR1FKY3hlVTM5U2stemtsOGkyQ0VqM2xnLWRZNnF1eHdXdnBHdWc0ck9naDN5OER0MHAyVHFWYlNlc2V0X2pfbThTU1BRLXpH?oc=5",
+      "confidence": "媒体检索线索 · 请核对原文",
+      "evidence_type": "media_lead"
+    },
+    {
+      "date": "2027-01-01",
+      "category": "news",
+      "title": "2027具身智能产业竞争重心生变：从拼技术到拼投入产出 - 东方财富",
+      "summary": "2027具身智能产业竞争重心生变：从拼技术到拼投入产出 东方财富",
+      "source": "东方财富",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE90WEtFUDNFZVhQa05rT3JaWlY2N1ByV1MzYjhiNUp4VThzXzlzQnRINUFLSFlyVEItXzNXeFh6VmQtaWZfTzM3NVp2VXNoeUJqRUlmbkxPbGF4bXR6VDgxR2gyRQ?oc=5",
+      "confidence": "媒体检索线索 · 请核对原文",
+      "evidence_type": "media_lead"
+    },
+    {
+      "date": "2027-01-01",
+      "category": "news",
+      "title": "2027 年第一天，全球 AI 一线大佬集体立下开年 Flag，存档待验！ - InfoQ.cn",
+      "summary": "2027 年第一天，全球 AI 一线大佬集体立下开年 Flag，存档待验！ InfoQ.cn",
+      "source": "infoq.cn",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5LR05oMG5EdVhjSGZXN0NaMzloWUlJWThxQUI3UlFnSkV1Tkt1d21Eck5fRWh2cnRlXzdlRklHRHlYaWs4TUttRzBtdDVoSFNpVDl1dndUVTBLWm81ckE?oc=5",
       "confidence": "媒体检索线索 · 请核对原文",
       "evidence_type": "media_lead"
     },
@@ -126,51 +226,11 @@
     },
     {
       "date": "2026-12-31",
-      "category": "news",
-      "title": "虹软科技12月31日回应具身智能话题：视觉底座延伸至具身智能场景，优势体现在端侧感知与多传感器融合 - 证券之星",
-      "summary": "虹软科技12月31日回应具身智能话题：视觉底座延伸至具身智能场景，优势体现在端侧感知与多传感器融合 证券之星",
-      "source": "证券之星",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4yTERDZkJ1ZHRlRktCNnU4QlNNbDR2bklia1QtUUdEanRrY2lNQ2lSWV9nTGZNSU14bC1PM2xDdnYtLU9PLWdWdk9lejRCblhtZm5DeEx3N01BNDB3QlduQTF3?oc=5",
-      "confidence": "媒体检索线索 · 请核对原文",
-      "evidence_type": "media_lead"
-    },
-    {
-      "date": "2026-12-31",
-      "category": "news",
-      "title": "自变量机器人入选证券之星2026年度“未来力量”具身智能先锋榜_公司新闻 - 证券之星",
-      "summary": "自变量机器人入选证券之星2026年度“未来力量”具身智能先锋榜_公司新闻 证券之星",
-      "source": "证券之星",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5KTGVaSWdtNzY4RXBCZ3Nzanluc1VCaDhlR3h5bGNKdU10N0Z5Qko0TkJPVEJDb1NCZEdkSGFqWm9XcWpQbE9YYmliVmZKNld3ZXhySVIzMWZrTnM4bFpLRFJBVUI?oc=5",
-      "confidence": "媒体检索线索 · 请核对原文",
-      "evidence_type": "media_lead"
-    },
-    {
-      "date": "2026-12-31",
       "category": "company",
-      "title": "粤宏远Ａ：金旺达人形机器人相关订单合计金额不足1%_公司新闻 - 证券之星",
-      "summary": "粤宏远Ａ：金旺达人形机器人相关订单合计金额不足1%_公司新闻 证券之星",
-      "source": "证券之星",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5mRFNrZ0xCWVprUE40LUdpUVFxMWlSWm9TbnV0M0daY0FYMERuMEhGOU50MFNPR0Zrd1g3ZTJYYk1Qa01vVW5LWTdNMUNuUEhCY3dtbHdkWEx2VGl1czdUeTh3?oc=5",
-      "confidence": "媒体检索线索 · 请核对原文",
-      "evidence_type": "media_lead"
-    },
-    {
-      "date": "2026-12-31",
-      "category": "application",
-      "title": "石景山区发布十大物理AI应用场景，推动具身智能落地应用 - 北京日报",
-      "summary": "石景山区发布十大物理AI应用场景，推动具身智能落地应用 北京日报",
-      "source": "北京日报",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOd0RkNW5rbjlUNUF4QWZzOUhEQXNkSmllSjBseEpsSWJUbVB5VnBfbkRWRXlyT0U1ZWVTN1pyZE5zc0QwZFpvWmJ3azhPQlhVcVlfVXFBT3NGZE5wX0tCVGNmYVk0SklQRDlsNGZxSUJfSUhSSVlqWVVCTi1EWHZsOA?oc=5",
-      "confidence": "媒体检索线索 · 请核对原文",
-      "evidence_type": "media_lead"
-    },
-    {
-      "date": "2026-12-31",
-      "category": "company",
-      "title": "看2027｜自变量杨倩：具身智能竞争将转向规模化交付 - 新京报",
-      "summary": "看2027｜自变量杨倩：具身智能竞争将转向规模化交付 新京报",
+      "title": "看2027｜埃夫特游玮：工业具身智能立足产线，看重投资回报 - 新京报",
+      "summary": "看2027｜埃夫特游玮：工业具身智能立足产线，看重投资回报 新京报",
       "source": "新京报",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9qTm9wemFSd1ROSE9ZUDBsaHc3R21WZmduVjZ2aHlST2Q5b2pRSjNnQ1c2UHFWalhNN2hYdVJJTDE1dHRFc0ViYmNCNG5rZFhNLXAzU2lHelVjdkNuVi1ZSWRac2g?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1NLVpJN0ZGUWlQS3BoM3pYM2syUVBLeU15NTlaUEk2d3Ezb2VVODE2bGEzdXZrbTRqVDJVeGRDczJnR2NuMDFLaFVEdUlPTVpWRDVRYlNPaEJhcUVqWHlFWHFSWi0?oc=5",
       "confidence": "媒体检索线索 · 请核对原文",
       "evidence_type": "media_lead"
     },
@@ -181,16 +241,6 @@
       "summary": "看2027｜乐享科技郭人杰：人形机器人走进家庭，数据留在本地 新京报",
       "source": "新京报",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1hbnl0RDdaaC02MmFkb3c3ZnVtdDVCUEo2a2N5YjB3Y1VYeDBLZGdDNU50eDM2UFByN2lnQkE1cjE0SUUxWUQtYUp3N2k1bW9DeGpnQjRsd21DZXZPX1R6akMyaWU?oc=5",
-      "confidence": "媒体检索线索 · 请核对原文",
-      "evidence_type": "media_lead"
-    },
-    {
-      "date": "2026-12-31",
-      "category": "industry",
-      "title": "湘伴丨招商拼什么？浏阳冲刺百亿产业打法已进阶 - 华声在线",
-      "summary": "湘伴丨招商拼什么？浏阳冲刺百亿产业打法已进阶 华声在线",
-      "source": "华声在线",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBrVy1ZLU5RWDNoZFU0R1VYTk1lUzZVd2R5cjUxaXo0T29na2pEbjNwQlJvS2J0dFNBRXRYRExzTjgybjZjYnVQUHZiM1l2WC1xOUpNYzN2eVFEZHpXNUxN?oc=5",
       "confidence": "媒体检索线索 · 请核对原文",
       "evidence_type": "media_lead"
     },
@@ -221,26 +271,6 @@
       "summary": "机器人牛股，午后“地天板”！OpenAI传来好消息 同花顺财经",
       "source": "同花顺财经",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5za0ZSZElFRDZwTEQyZGhRZHZFUkM0X3dQcUtiRUhRNl8wNGExWUhfZjY0SVRHMExwVEpmd2tja0dSbG02NFFCQnVKdjB2RHlTOTN6Q21obEw4VURoUlk3WA?oc=5",
-      "confidence": "媒体检索线索 · 请核对原文",
-      "evidence_type": "media_lead"
-    },
-    {
-      "date": "2026-12-31",
-      "category": "application",
-      "title": "智愈医疗metaFlow®水刀手术机器人获欧盟CE MDR 认证 - 美通社",
-      "summary": "智愈医疗metaFlow®水刀手术机器人获欧盟CE MDR 认证 美通社",
-      "source": "美通社",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1BZVJpTlRhRVZkR0VLc1o3SkZRUGxhY2R0cUJOTG5wdUVVRnUyQWJZd01XSW5iTzNqdW1WYkZYTXM1OUttZi1SLXdfRnhDVGZnQkdiMDVkYw?oc=5",
-      "confidence": "媒体检索线索 · 请核对原文",
-      "evidence_type": "media_lead"
-    },
-    {
-      "date": "2026-12-31",
-      "category": "news",
-      "title": "智往未来入选证券之星2026年度“未来力量”具身智能先锋榜_公司新闻 - 证券之星",
-      "summary": "智往未来入选证券之星2026年度“未来力量”具身智能先锋榜_公司新闻 证券之星",
-      "source": "证券之星",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBfcW1MRGIwc0lQT2hPc0h2RFMzOWpjUTVrclFqZjBabzVtckwybHdjVGhhOFo0VG1FSEozRHZvYURCTGdOZHFxR2NpNE04WXctMjM4bTd2Zk1jcHZwQU5iVFNTUVM?oc=5",
       "confidence": "媒体检索线索 · 请核对原文",
       "evidence_type": "media_lead"
     },
@@ -306,11 +336,11 @@
     },
     {
       "date": "2026-12-31",
-      "category": "news",
-      "title": "墨奇智能入选证券之星2026年度“未来力量”具身智能先锋榜_公司新闻_财经 - 证券之星",
-      "summary": "墨奇智能入选证券之星2026年度“未来力量”具身智能先锋榜_公司新闻_财经 证券之星",
-      "source": "证券之星",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Qcy1oTURuanVxdW9fbF9ueDY4OGluYUlTWGp0NTBHSWN6X3ZRU1MzWnRvWi1uazM2MWpNTVJudzVnS1FzeDJWc3BGR0NEZGFlb3Nxa1lZMmxPaUUxQXJvRg?oc=5",
+      "category": "application",
+      "title": "原力灵机与临界点签约，联合开发工业物流机器人 - 汽车之家",
+      "summary": "原力灵机与临界点签约，联合开发工业物流机器人 汽车之家",
+      "source": "汽车之家",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXVUhucGZqM0tKRWRSZjVGZllkRGVYUzV6OGVXVEQ3N3I1bFRfTzJteVV6SUtHWG5IN3RWZDRTSWFpYnFhcWRqT29Bek1FbXZkNnk1dVI1THJuYUU?oc=5",
       "confidence": "媒体检索线索 · 请核对原文",
       "evidence_type": "media_lead"
     },
@@ -326,31 +356,21 @@
     },
     {
       "date": "2026-12-31",
-      "category": "news",
-      "title": "具身智能产教融合发展研讨会在广东建院举行 - 新华网广东",
-      "summary": "具身智能产教融合发展研讨会在广东建院举行 新华网广东",
-      "source": "新华网广东",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNb3oyUmltbUxvdnRuRW02ekFGUXdQazZiYXU5Q3FXcTFkTW9qQVdyY1BCVlVQanZ2bDVmaWlGMUJTTkwxYkpZWGVjWVFkeDdxakczMmptMTU1NVh0TnMtUVFzRzdnbEtVUi12RG9Obm4ycmR5dFduVTE2SzZXLXZYWWVR?oc=5",
-      "confidence": "媒体检索线索 · 请核对原文",
-      "evidence_type": "media_lead"
-    },
-    {
-      "date": "2026-12-31",
-      "category": "news",
-      "title": "具身智能A股“买壳”这一年：442亿浮盈与334万收入 - 21财经",
-      "summary": "具身智能A股“买壳”这一年：442亿浮盈与334万收入 21财经",
-      "source": "21财经",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNmhyMjZwa1Q1ZmFyVmFnX2N5aXdDVDd6WlJBRVZJWGxhSTVHXzlxdVBuUzFmOHR5QUh5cTdhQVFrRVJmLWZkTjhtTU5LSWx1N1lCVmg5dUtsZllqcjhSU1JoX284V2FLcDEzNDRxSUlWOHBrRXpNYWYwcElKeFVFT0h4dw?oc=5",
-      "confidence": "媒体检索线索 · 请核对原文",
-      "evidence_type": "media_lead"
-    },
-    {
-      "date": "2026-12-31",
       "category": "industry",
       "title": "充电机器人进入车企供应链，是噱头还是无人补能时代要来了？ - 国际充换电网",
       "summary": "充电机器人进入车企供应链，是噱头还是无人补能时代要来了？ 国际充换电网",
       "source": "国际充换电网",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAxTVZLZTRFVVNIblJaYjIwZFg0MnBIdE54WmlORmg0WmpGRThjNTdVT3U5QzZvZmM0REUtbXVsbUhkeXNxMWRqQ3JEemZPOVVWQ1BZNElUT3Y?oc=5",
+      "confidence": "媒体检索线索 · 请核对原文",
+      "evidence_type": "media_lead"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "company",
+      "title": "元思无界4条产线落子永康，“上海研发、永康制造”协同推动具身智能量产 - 中国日报网",
+      "summary": "元思无界4条产线落子永康，“上海研发、永康制造”协同推动具身智能量产 中国日报网",
+      "source": "中国日报网",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5UZHFlZFdBbl9kSXVmS3EzQjVfYnZmSGpzTEllVU45SmVscVQxNXY3Nk1OdGxvOVgzVUFOYWpyazdoeUlzaXB3cXQ4NVN0alVrOG1XbFlNMkdGMEpXSEEzRm5SNXlpWDJHTE1OZEE4V1NGdHZlNXJXTll6OVY?oc=5",
       "confidence": "媒体检索线索 · 请核对原文",
       "evidence_type": "media_lead"
     },
@@ -367,10 +387,10 @@
     {
       "date": "2026-12-31",
       "category": "application",
-      "title": "从秀场到工厂 山东机器人加速“打卡上班” - 搜狐网",
-      "summary": "从秀场到工厂 山东机器人加速“打卡上班” 搜狐网",
-      "source": "搜狐网",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZkE3MXhab201SndDNTZSYW5TSWJxYjJXQ1VnVHRKY2lOMXlvVmp4dkxXMWx6djlac050MUNxaXl5Nmw5OHlIOFlMMFRMa1dSajhFcHZBaU4yeUotRjNQemRSeUNHYWxOZGtkeTdXM2piZVZBRUV5NW1JVnBSV0NXNzlnWEMyY2FQd1FCWA?oc=5",
+      "title": "从秀场到工厂 山东机器人加速“打卡上班” - 中国新闻网",
+      "summary": "从秀场到工厂 山东机器人加速“打卡上班” 中国新闻网",
+      "source": "中国新闻网",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE12R1puaHdnald3SHA5dmFWUHdnZkZQVHdEQTVicUtpcWt5aXJyaGF3c2hWMUViYnNuWTZEZThkSDNEMEN0aWJWb09HM3NwOFZJZFBXMExUR3RNbmwtcXdxOGJPUmpqR25S?oc=5",
       "confidence": "媒体检索线索 · 请核对原文",
       "evidence_type": "media_lead"
     },
@@ -386,41 +406,11 @@
     },
     {
       "date": "2026-12-31",
-      "category": "company",
-      "title": "人形机器人减重写入国标 轻量化材料量产待2028年 - 同花顺财经",
-      "summary": "人形机器人减重写入国标 轻量化材料量产待2028年 同花顺财经",
-      "source": "同花顺财经",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9wenY0MnBhQUloZXlMZ3hGUmlzOVpWOW1uUUJCZXZVQ0JsRldITDBfd2sxdlR2UldMSk5QdlhySU40WU5TYy1xTEFkUy0yOElEX21GclB1dWxuTzFsQUdGVg?oc=5",
-      "confidence": "媒体检索线索 · 请核对原文",
-      "evidence_type": "media_lead"
-    },
-    {
-      "date": "2026-12-31",
       "category": "application",
       "title": "京东加速拓展机器人零售新布局 - 搜狐网",
       "summary": "京东加速拓展机器人零售新布局 搜狐网",
       "source": "搜狐网",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSFNHZFJ2WWRHT0tTMWpLTzVhaEZfUzRNbEV2eHNGaXBGUEp6elZ6c2tsRjRLR3Uwck9VMVRULU1RUXAwcXV0NkNSSWllZXo2QTY2ZmFqMkVESmtHWXFJUUxVSG1NWXhCZDZockFHYUZlMXF3b1RnOVJPaTlLRV81bmM5SlRxUDlCcFJr?oc=5",
-      "confidence": "媒体检索线索 · 请核对原文",
-      "evidence_type": "media_lead"
-    },
-    {
-      "date": "2026-12-31",
-      "category": "industry",
-      "title": "亚通精工：公司是中国重汽的一级供应商_公司新闻 - 证券之星",
-      "summary": "亚通精工：公司是中国重汽的一级供应商_公司新闻 证券之星",
-      "source": "证券之星",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1vX2RaN2x1b25FUEdYdks2aTRVZ1ROMWpFUGZLYkI4ZWpHSDJjVDRkSkhHT2NyUGp3TUVQdDZvWVkxQXlJaGFveXNoVFhxdU1SSjFSbjR5S01rUlVJLURhZmxB?oc=5",
-      "confidence": "媒体检索线索 · 请核对原文",
-      "evidence_type": "media_lead"
-    },
-    {
-      "date": "2026-12-31",
-      "category": "news",
-      "title": "云深处科技IPO 人形机器人尚处商业化起步阶段 - 中国经营网",
-      "summary": "云深处科技IPO 人形机器人尚处商业化起步阶段 中国经营网",
-      "source": "中国经营网",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5McV9fcDVTOUZpSy1PcTNLUk52N1pmRms0UDdrZXQ3cWt5ejBReklsRk1YZVE1VzRqMElyUzFQUUZsWW00S3hidUdBNWZqS1YxMmhVdGhRQzNPZlE4cmlRNG5R?oc=5",
       "confidence": "媒体检索线索 · 请核对原文",
       "evidence_type": "media_lead"
     },
@@ -441,26 +431,6 @@
       "summary": "中国机器人产业进入技术涌现应用铺开的新阶段 2026-12-31 14:10:06 经济形势报告网",
       "source": "经济形势报告网",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE12aUhqQkdKV3FSLUxVNVd2NDNraklBdUpOaTBKUU1zazllV3RiTVhvRXhmaUVkLVRCbkNpbktuSDdLZVNReTI3MG9jdmNXZmJPclQyUTBFOTFWbkhidjd4SQ?oc=5",
-      "confidence": "媒体检索线索 · 请核对原文",
-      "evidence_type": "media_lead"
-    },
-    {
-      "date": "2026-12-31",
-      "category": "news",
-      "title": "东方电热12月31日回应人形机器人话题：智元增资入股温擎智控，液冷风冷散热模组用于机器人关节等部位 - 证券之星",
-      "summary": "东方电热12月31日回应人形机器人话题：智元增资入股温擎智控，液冷风冷散热模组用于机器人关节等部位 证券之星",
-      "source": "证券之星",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0xa2ZFNjl2VmFfYVNsVno5cXp1cExHX0VqdFJHWHpGTDlsOVdqY2tPSjAxRU95aXo0QUxFQ2puZ3VSQzI2b1ktSWlKRmdMRmpLajdLdkhSZ0swM3BKd2JPVFpn?oc=5",
-      "confidence": "媒体检索线索 · 请核对原文",
-      "evidence_type": "media_lead"
-    },
-    {
-      "date": "2026-12-31",
-      "category": "company",
-      "title": "【年终复盘】从主题爆发到量产前夜，机器人产业链走过“高预期、高波动”的一年，2027年有何期待？ - 新浪财经",
-      "summary": "【年终复盘】从主题爆发到量产前夜，机器人产业链走过“高预期、高波动”的一年，2027年有何期待？ 新浪财经",
-      "source": "新浪财经",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0zRXI0Y0tCUTZaVVduR1RPNjZmOUR1REtBMmpmcy1RVUtqc2RVdGY2U2FJQ2ZYQ0ZDSng5dUVlM2pBMTRwdjFpQTZZT2NmN19xSGw4cWVfRG1ZSFBBZUZIRzZxWDhlQ09ZZGxUVmxaRQ?oc=5",
       "confidence": "媒体检索线索 · 请核对原文",
       "evidence_type": "media_lead"
     },
@@ -706,6 +676,16 @@
     },
     {
       "date": "2026-12-31",
+      "category": "industry",
+      "title": "DNV联手纳百机器人，建立三大船体清洗全球标准 - 国际船舶网",
+      "summary": "DNV联手纳百机器人，建立三大船体清洗全球标准 国际船舶网",
+      "source": "国际船舶网",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1kc0szU1FXRjJwNUpwdGd3RGI3NnV1S2VzOUFJYkN2RkFCa3pvaGt3bG1MTjJ1VUM5SlgzbVNvQWN5MFlNNVNPX3UzZ0ozRU1mekx4bGZEdFBnTkpvWnVhRXpwN09nVVBRdU0waWJlcjN3SF9uRUVwV21n?oc=5",
+      "confidence": "媒体检索线索 · 请核对原文",
+      "evidence_type": "media_lead"
+    },
+    {
+      "date": "2026-12-31",
       "category": "technology",
       "title": "Coverage-Driven Primitive Activation for Superquadric Decomposition",
       "summary": "Superquadric decomposition abstracts a 3D object into a compact set of superquadric primitives and provides an interpretable representation for robotics and controllable generation. To keep the decomposition compact, recent feed-forward methods predict an existence probability for each primitive and remove primitives under a sparsity regularization. However, the sparsity regularization does not consider whether the region of a removed primitive remains covered by the other primitives. As a result, primitives representing actual object parts can be removed, which leaves regions uncovered or makes neighboring primitives extend over these regions. Moreover, the geometry of a removed primitive is effectively no longer updated, so the missing regions are hard to recover. To address these limitations, we propose CoverSQ, a superquadric decomposition framework that derives compactness directly ",
@@ -723,6 +703,16 @@
       "url": "http://arxiv.org/abs/2612.50045v1",
       "confidence": "论文预印本 · 尚不代表同行评审结论",
       "evidence_type": "preprint"
+    },
+    {
+      "date": "2026-12-31",
+      "category": "news",
+      "title": "Coding Agent 跨界杀疯了：OpenAI 华人研究员用一行代码攻克灵巧手转笔难题 - InfoQ.cn",
+      "summary": "Coding Agent 跨界杀疯了：OpenAI 华人研究员用一行代码攻克灵巧手转笔难题 InfoQ.cn",
+      "source": "infoq.cn",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE45ZXR0UEVRQ2UxOWY2MUFacXJ6MVJpak9LUC1wbjVpeFZiSGQ2eHNhQUZNZU5JMmJHWkJVcHY4a2hkT0pXZTJPN0RxWWxEMlRZd3FvT19iZUoyTl9MVkE?oc=5",
+      "confidence": "媒体检索线索 · 请核对原文",
+      "evidence_type": "media_lead"
     },
     {
       "date": "2026-12-31",
@@ -776,16 +766,6 @@
     },
     {
       "date": "2026-12-31",
-      "category": "events",
-      "title": "2027 节点增长大会成功举办，AI 如何重构增长，20 余位嘉宾给出答案！ - 极客公园",
-      "summary": "2027 节点增长大会成功举办，AI 如何重构增长，20 余位嘉宾给出答案！ 极客公园",
-      "source": "geekpark.net",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBwbEVhWEo2bXBiUHRETUo5TkRFWWo3TDhPdDlPNlJoTmJyVy01WlZNRC1rLXJJbzJrWm9vdDdwWTdvNk8yRmhsdDFnTFA?oc=5",
-      "confidence": "媒体检索线索 · 请核对原文",
-      "evidence_type": "media_lead"
-    },
-    {
-      "date": "2026-12-31",
       "category": "news",
       "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了 - 量子位",
       "summary": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了 量子位",
@@ -816,21 +796,21 @@
     },
     {
       "date": "2026-12-30",
-      "category": "company",
-      "title": "苏州吴中区举行消费级人形机器人量产下线交付仪式 - 央视网",
-      "summary": "苏州吴中区举行消费级人形机器人量产下线交付仪式 央视网",
-      "source": "央视网",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB0Tzc4eEk4UGNFU052M0c2ZDdENUV5b05pWi1oc2s3OHUxM05qbUhreE40NXVob055SWZsZFNuOUUzakV5dGR5NHZLMnhJYkN0Y1I1cVVVRXBCUjFlZ3hidFFSbm4xS3VheVV3cVMtVWlzeHhVMmZjcU1R?oc=5",
+      "category": "application",
+      "title": "视频丨多项成果发布，我国智能机器人从技术突破走向规模化应用 - 京报网",
+      "summary": "视频丨多项成果发布，我国智能机器人从技术突破走向规模化应用 京报网",
+      "source": "京报网",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE41bjJWTi1GcVdBbTdvbnZrRGNseF9hRU9TcVM4VE5IeFA3MUpRd3lvY1EyUjVNRXRKbDFHZlE1azMyZ1FwTlg0NXQxZFpfVUlfcXdEV1JQdFRhVHk0c1E?oc=5",
       "confidence": "媒体检索线索 · 请核对原文",
       "evidence_type": "media_lead"
     },
     {
       "date": "2026-12-30",
-      "category": "application",
-      "title": "睿尔曼智能携手昆腾动力，以真实场景共拓物流仓储具身智能落地 - 上观",
-      "summary": "睿尔曼智能携手昆腾动力，以真实场景共拓物流仓储具身智能落地 上观",
-      "source": "上观",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBNSGp5bWZvYmp2TlBJMGRrcUdtVGFCd2FyXzJMaTE4M0t0V29lMHdULXV6RXAwckV6aExMMXVDbmF2Uy1WV3lubnFicVA2RURWMFNKLTlBb240dw?oc=5",
+      "category": "company",
+      "title": "苏州吴中区举行消费级人形机器人量产下线交付仪式 - 央视网",
+      "summary": "苏州吴中区举行消费级人形机器人量产下线交付仪式 央视网",
+      "source": "央视网",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB0Tzc4eEk4UGNFU052M0c2ZDdENUV5b05pWi1oc2s3OHUxM05qbUhreE40NXVob055SWZsZFNuOUUzakV5dGR5NHZLMnhJYkN0Y1I1cVVVRXBCUjFlZ3hidFFSbm4xS3VheVV3cVMtVWlzeHhVMmZjcU1R?oc=5",
       "confidence": "媒体检索线索 · 请核对原文",
       "evidence_type": "media_lead"
     },
@@ -851,6 +831,16 @@
       "summary": "消费级人形机器人量产交付提速 乐享科技M1良率升至90%以上 21财经",
       "source": "21财经",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbk1DTE1jUTRPUU9KZEoxSUJqVUk1WTZPOUlER1Rzd3M5TkpOWEpoVG1ud1ptWGtDZklwaDE0U1pOZTFTT19CY3FHcjZTZ0xsX1R1UEJnOXFpUGE5elgtc0JIZkFEMFNaQkFkT1ZxYmlLQm95N0FJQWRTOElBd3RWZExTbkhHS1F5cHZfcg?oc=5",
+      "confidence": "媒体检索线索 · 请核对原文",
+      "evidence_type": "media_lead"
+    },
+    {
+      "date": "2026-12-30",
+      "category": "jobs",
+      "title": "机器人训练卡在数据采集，波士顿动力、特斯拉、小鹏的路线和商业模式各有不同 - 新浪财经",
+      "summary": "机器人训练卡在数据采集，波士顿动力、特斯拉、小鹏的路线和商业模式各有不同 新浪财经",
+      "source": "新浪财经",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBvTC1iN3VOLUtPN2k0YWpCMTI2VlZ0OXE5NXdiY1M4WXJleHNPWGxYaFFYYm1RSmg0T1JFSTNycjFqM0pDRnpHa25nOWtOY0NBT2pzZG5WX0ZZV2lCS1R0MTFxVy0wTXpPOVRDWG9MRmk?oc=5",
       "confidence": "媒体检索线索 · 请核对原文",
       "evidence_type": "media_lead"
     },
@@ -886,6 +876,26 @@
     },
     {
       "date": "2026-12-30",
+      "category": "interviews",
+      "title": "对话灵巧智能朱豪华：具身智能进厂，难在灵巧操作的“最后一厘米” - 中国经营网",
+      "summary": "对话灵巧智能朱豪华：具身智能进厂，难在灵巧操作的“最后一厘米” 中国经营网",
+      "source": "中国经营网",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB3WmJhYm9yVWRzLUdRVmdpbE1mSnlLVWtBcEtOSzJUdzNZeXh3bkstUXV5MzNqS1MwV0FnOC13bXhlNXo2NWtvOGVRREZacS1oZU9GaDcxc0VmbUs5Y3lxS1VR?oc=5",
+      "confidence": "媒体检索线索 · 请核对原文",
+      "evidence_type": "media_lead"
+    },
+    {
+      "date": "2026-12-30",
+      "category": "news",
+      "title": "国芯训国模！摩尔线程发布旗舰GPU S6000：DeepSeek 跑出480 Token/s，万亿科学模型已开训 - InfoQ.cn",
+      "summary": "国芯训国模！摩尔线程发布旗舰GPU S6000：DeepSeek 跑出480 Token/s，万亿科学模型已开训 InfoQ.cn",
+      "source": "infoq.cn",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5KaFc1Y1JzdDZkYUdoY3RoSXpOMGQ5RHp4WE14QURQWTNNekRxV3JWZV9jOVptUnVocGdicjRyenpXc0xEaXRldnhSNkNfb2kzeTFZLXFSeDgwdW1ZSUE?oc=5",
+      "confidence": "媒体检索线索 · 请核对原文",
+      "evidence_type": "media_lead"
+    },
+    {
+      "date": "2026-12-30",
       "category": "company",
       "title": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂 - 量子位",
       "summary": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂 量子位",
@@ -901,6 +911,16 @@
       "summary": "元点机器人达成5000台消费级人形机器人量产交付 www.gasgoo.com",
       "source": "www.gasgoo.com",
       "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPVEZRWG95dmVHQTdzdzdWTENkdkR1NjlRN1JRUzdFd05NYkVXUm1ZT0g4a2xheWNzeHBKOFA1YkJnN213dHktZmhqaGRabUNOTTMyZkMyeWdhci05NVE0aEZhSmhCV21rTmlBVDFzT0huV0kzdHBMY1dQbnVya1poV0cySGVrajd6N1hLV3RhWFE4OEJ1cUdHcHRULXRqOFMtcm1TR2IyVTZsOGEwQ3NpN294NmNFdVFZbXZCYS14bEZobldFdFVkVGQ3OWtuYnR4aFlQdmltV1hzcDR5Nlh6UW9hQmJYQnlTSGp6aUhDQzl2ZW1jY2RuV2JjWXFyQ3g5VlotOXh6b0cyVEpFczZLeDFQM0Q4Q0NLaVNoMHd2QnROYTVJend4cVVndzYzS1c5VXVxdmpucFFnNnpEX2U0OUpVXzE3c3RobFhvbw?oc=5",
+      "confidence": "媒体检索线索 · 请核对原文",
+      "evidence_type": "media_lead"
+    },
+    {
+      "date": "2026-12-30",
+      "category": "company",
+      "title": "元点机器人5000台消费级人形机器人量产交付 - 东方财富",
+      "summary": "元点机器人5000台消费级人形机器人量产交付 东方财富",
+      "source": "东方财富",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBoZFpDTDczREdyUE5EVDRxMmpGT2VfcVFoSGFoTHFhazZlY3JfYnpzV3p2RkxWZFNxYzR5MGpTZGxTUF9WMEgwQjFIXzJkZ1NMWW85czNYWXVsVmw5Nks1MjBYWThkQQ?oc=5",
       "confidence": "媒体检索线索 · 请核对原文",
       "evidence_type": "media_lead"
     },
@@ -926,11 +946,11 @@
     },
     {
       "date": "2026-12-30",
-      "category": "company",
-      "title": "人形机器人走进家庭！量产交付提速 多股获杠杆资金抢筹(名单) - 东方财富",
-      "summary": "人形机器人走进家庭！量产交付提速 多股获杠杆资金抢筹(名单) 东方财富",
-      "source": "东方财富",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE43N3JSREdLYm1HckoxMF92Y2s4WWZONTRtZ1VaSHJpOWh0aTN6b3MtSFpxam9SODVXUnZrWGpMVHBmd3VsQnVJT0R1NzNNMGh6Vy1qUzJEM3FfdDFITzVEcA?oc=5",
+      "category": "application",
+      "title": "中国企业参与建设的哈萨克斯坦两座机器人工厂预计2027年建成 - 维度网",
+      "summary": "中国企业参与建设的哈萨克斯坦两座机器人工厂预计2027年建成 维度网",
+      "source": "维度网",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE95U3pUa05TclY4dkNkVlZFbFh4X3FrMlA5TzNzREtFdUkxX2lLd1M3WWdUNW1lQ3ZrdXlNTUFvQ2dOWmdBcEZCSE5BUVNacXN6aGZ4bUtLeXg?oc=5",
       "confidence": "媒体检索线索 · 请核对原文",
       "evidence_type": "media_lead"
     },
@@ -947,30 +967,10 @@
     {
       "date": "2026-12-30",
       "category": "news",
-      "title": "Make It Quick！AICon 跨界共创现场 ｜ 业务和技术坐一桌，能造出什么样的 Agent？ - InfoQ.cn",
-      "summary": "Make It Quick！AICon 跨界共创现场 ｜ 业务和技术坐一桌，能造出什么样的 Agent？ InfoQ.cn",
-      "source": "infoq.cn",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWSDNfYW1ldFVibUpyR0JrTG1HSmdkcEo0OW9vV3lsbUIteDNZOXFMZGFUR0xObWZTZTEyQkNzM0Q3N3hXU2hIWEwxQTd4ZDA1dDRndS0tY0xkbms?oc=5",
-      "confidence": "媒体检索线索 · 请核对原文",
-      "evidence_type": "media_lead"
-    },
-    {
-      "date": "2026-12-30",
-      "category": "news",
       "title": "Google 遭攻击，Carbon 等模型数据被盗；传 SpaceX 要布局「月链」卫星；腾讯推个人AI 助手「小元」 - 极客公园",
       "summary": "Google 遭攻击，Carbon 等模型数据被盗；传 SpaceX 要布局「月链」卫星；腾讯推个人AI 助手「小元」 极客公园",
       "source": "geekpark.net",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4yeGZBbUZKQnpiQy1uMkhUU0FhYzB5a1ZsYjA3eC1vUEltZkRUam92THhGTzVVOG81Ml96RTBtYVI4UUlxeGpyY1VSd20?oc=5",
-      "confidence": "媒体检索线索 · 请核对原文",
-      "evidence_type": "media_lead"
-    },
-    {
-      "date": "2026-12-30",
-      "category": "news",
-      "title": "Anthropic 工程负责人警告：大模型每升级一次，就有一批创业公司消失 - InfoQ.cn",
-      "summary": "Anthropic 工程负责人警告：大模型每升级一次，就有一批创业公司消失 InfoQ.cn",
-      "source": "infoq.cn",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB1X2pYVEVWa1VyM0VNelM5N0NQQ3RUbkVtd3ZINFA3Y0RnRkVEZzNUekREQzJ5c2dEcVY3STE4dkFfLS1oMnJ0UjhDV0RBZW1LYVozdUVVSFhDSHBGbGc?oc=5",
       "confidence": "媒体检索线索 · 请核对原文",
       "evidence_type": "media_lead"
     },
@@ -991,16 +991,6 @@
       "summary": "首届智能机器人应用技能大展启幕 产业对接助机器人落地应用 央视网",
       "source": "央视网",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9kLXIyaWQ5VWI4WUJwSU1ZNGRadnJwYU1jTUtPcWpvU0dHYjVhd3d0RU9qTGM0M2h4MXhkSXJ0RUJ0UHlNckkxLWNvLWc4ODJhX0RkcTVwZ1Bqb29xX3E4T25abkJFVXo5N1JFOG8wLWxMd1BoUlFESg?oc=5",
-      "confidence": "媒体检索线索 · 请核对原文",
-      "evidence_type": "media_lead"
-    },
-    {
-      "date": "2026-12-29",
-      "category": "news",
-      "title": "让好内容发生，让真经验流动｜AICon 北京 2026 优秀出品人与明星讲师揭晓 - InfoQ.cn",
-      "summary": "让好内容发生，让真经验流动｜AICon 北京 2026 优秀出品人与明星讲师揭晓 InfoQ.cn",
-      "source": "infoq.cn",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1oNGNGTUp5OFJhQ19CbGN4QUxZU0UweUwwc25OS1NKTVhzTTVOZW4xUEhCSEVSM041S1dVdHZKMDlMNlV4T2xFWHVscS00Q2QtVnRjeXEzQnlMQ0FnYlE?oc=5",
       "confidence": "媒体检索线索 · 请核对原文",
       "evidence_type": "media_lead"
     },
@@ -1051,16 +1041,6 @@
       "summary": "机器人加速落地生活场景 看它们如何“72变” 重庆日报",
       "source": "重庆日报",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5lTWNfcTRYTFh5Y01zbTM3NlA2RElhSW1RYWVSODZuNktvanNGcmVKUkRXMWxoUG5YQ2FJOFpGVng5V1dINlJTOGxocDhob3J2R21BdzNwNVBNUU9Bbll4Mw?oc=5",
-      "confidence": "媒体检索线索 · 请核对原文",
-      "evidence_type": "media_lead"
-    },
-    {
-      "date": "2026-12-29",
-      "category": "news",
-      "title": "新华社旗下四大财经媒体看“十五五”开局成绩单丨一台机器人的进阶路——“十五五”开局之年具身智能产业破局记 - 新华网",
-      "summary": "新华社旗下四大财经媒体看“十五五”开局成绩单丨一台机器人的进阶路——“十五五”开局之年具身智能产业破局记 新华网",
-      "source": "新华网",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQ2dSTl9FajVwdS1rTkZxSHQ5cVZFRmtIRldOejUyNFh5TWh2S2EzZWk5WnVyQm9na1NKamZkemZ2Wm80RTY3aHNpSFlIM3FBN255ME15RWMyVkt1V1dQdl9ibmEtTmdITkpPWmRvQmFUdEo5ZDlZUkdBOEhuRUN4a2R3?oc=5",
       "confidence": "媒体检索线索 · 请核对原文",
       "evidence_type": "media_lead"
     },
@@ -1147,16 +1127,6 @@
     {
       "date": "2026-12-29",
       "category": "company",
-      "title": "人形机器人量产爬坡 整机厂与零部件商谁先兑现 - 同花顺财经",
-      "summary": "人形机器人量产爬坡 整机厂与零部件商谁先兑现 同花顺财经",
-      "source": "同花顺财经",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4wUzZyZXJodkJRMmpkU3BqLU1RaWY4bThoUEtWVG11VnA4Q19DTnhCZTktRk51VWJ3TEFVckp6enc0amhBZWotYkFrTkJ0eVB4NU90UU4tMHRZQTRHcnhrVg?oc=5",
-      "confidence": "媒体检索线索 · 请核对原文",
-      "evidence_type": "media_lead"
-    },
-    {
-      "date": "2026-12-29",
-      "category": "company",
       "title": "人形机器人量产提速 关键部件订单仍待放量 - 同花顺财经",
       "summary": "人形机器人量产提速 关键部件订单仍待放量 同花顺财经",
       "source": "同花顺财经",
@@ -1211,6 +1181,16 @@
       "summary": "专访郭人杰：人形机器人工厂并非全自动化 仍提供相当多工作岗位 搜狐网",
       "source": "搜狐网",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbFdPNnNhbnlPUUtVNkxEUVFtWVF0LWNhZmZYNXRBMDdXZ0RNdnRIOHczQTN6QndwaTRHRHhwZGVZTDkyb0lxU2o4Z2JTZmJhTVh6MDJFNFJNTXpiTG9fZ2NLbjAwWVBMYU0yMlRqeElNLWJYMUhpWm05RVNBLUpvdFIwdEhlN1N6?oc=5",
+      "confidence": "媒体检索线索 · 请核对原文",
+      "evidence_type": "media_lead"
+    },
+    {
+      "date": "2026-12-29",
+      "category": "company",
+      "title": "一台9999元的人形机器人，融资近亿元 - 机器人大讲堂",
+      "summary": "一台9999元的人形机器人，融资近亿元 机器人大讲堂",
+      "source": "机器人大讲堂",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5WZ0h2TGFwLUR4c1JWNnZ6RTEydEFtTnZWc2JLc0xmUWxEQ0V5RjhSbEZVdHFVbmY4cmk5ZGtiODAyLVVuTTVnWVFmYmJ0QQ?oc=5",
       "confidence": "媒体检索线索 · 请核对原文",
       "evidence_type": "media_lead"
     },
@@ -1287,6 +1267,16 @@
     {
       "date": "2026-12-29",
       "category": "industry",
+      "title": "2027国补政策新增扫地机器人 板块有望迎来盈利改善周期 - 财联社电报",
+      "summary": "2027国补政策新增扫地机器人 板块有望迎来盈利改善周期 财联社电报",
+      "source": "财联社电报",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1uWTlEUndvVktCZzFjZ0VPSWlPVjRhRnFRNTZCVDVkT3g3ZjBVeDg3aHJOOVhlY0Nib08xQjdhcXRiNUQxcmc?oc=5",
+      "confidence": "媒体检索线索 · 请核对原文",
+      "evidence_type": "media_lead"
+    },
+    {
+      "date": "2026-12-29",
+      "category": "industry",
       "title": "2027国补政策出炉：新增扫地机器人，燃油车补贴被剔除 - 东方财富",
       "summary": "2027国补政策出炉：新增扫地机器人，燃油车补贴被剔除 东方财富",
       "source": "东方财富",
@@ -1297,20 +1287,20 @@
     {
       "date": "2026-12-28",
       "category": "news",
-      "title": "首个对Anthropic说不的中国团队，AI测谎大幅甩开GPT 6.3 - 极客公园",
-      "summary": "首个对Anthropic说不的中国团队，AI测谎大幅甩开GPT 6.3 极客公园",
+      "title": "这 101 款 AI 硬件，为什么能成为年度风向标 - 极客公园",
+      "summary": "这 101 款 AI 硬件，为什么能成为年度风向标 极客公园",
       "source": "geekpark.net",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9JNFdiT2llYkp4bF9JbzdSczRvc2t2eTJZdkhYZW41LWRkZDh5U2NvbGhneTVWR055MzFIcXBQVFFUZjlxVDJlWXhHTng?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1vOE5ub09QZDF3elhOeEZPOXJpYUU2UjhEckhuS05LSkJlRjdaX1BFRkxSUFVaOVIxbFk5enJOTW8yZVY2Q2NyaWlPUXQ?oc=5",
       "confidence": "媒体检索线索 · 请核对原文",
       "evidence_type": "media_lead"
     },
     {
       "date": "2026-12-28",
       "category": "jobs",
-      "title": "机器人教官时薪10元 宝妈成主力背后的AI训练师行业真相 - 36Kr",
-      "summary": "机器人教官时薪10元 宝妈成主力背后的AI训练师行业真相 36Kr",
+      "title": "机器人“教官”：时薪10元，宝妈是主力 - 36Kr",
+      "summary": "机器人“教官”：时薪10元，宝妈是主力 36Kr",
       "source": "36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE53Vkxrd2RxVHdHN0pnR3VtUTJlX2xfOVdZMm1vdkJiYUtyMEJ5eWFzbjh2cERTYVJWN0VLZHM4UUxmVm5IOWFMSS14WW5GVGxvUG80?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1VZUZzVmtSd2ZpUVI2NGl5aHVMZ0pZdmkzc08yTEZkR2RpZ3F5ZTBTcWp6X1ZMenRQdFFORF9fZ3NYdzlzZjl5eEszX1E4Zw?oc=5",
       "confidence": "媒体检索线索 · 请核对原文",
       "evidence_type": "media_lead"
     },
@@ -1386,16 +1376,6 @@
     },
     {
       "date": "2026-12-28",
-      "category": "events",
-      "title": "具身破界，人形赋能｜第七届天津机器人大会重磅来袭 报名通道正式开启！ - 搜狐网",
-      "summary": "具身破界，人形赋能｜第七届天津机器人大会重磅来袭 报名通道正式开启！ 搜狐网",
-      "source": "搜狐网",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUFc5QnVlSC1icl9YUllDWi1ma1NHM0dacW1OQ2tNaUp0TUV6d0owWG0xT0pMbVNRb1YzZmVnNXd0WHlnNGZIck5wYkd3Vk9OeVN3T2pmWEFtVk5DQWppQmJsRmtNRmU4dWd3V2lBZWhuM1JyejNLVlZ5ZXFlcnNBVzV1NGp5cGFK?oc=5",
-      "confidence": "媒体检索线索 · 请核对原文",
-      "evidence_type": "media_lead"
-    },
-    {
-      "date": "2026-12-28",
       "category": "interviews",
       "title": "具身智能：技术在场，审美缺位 - 36Kr",
       "summary": "具身智能：技术在场，审美缺位 36Kr",
@@ -1406,41 +1386,11 @@
     },
     {
       "date": "2026-12-28",
-      "category": "company",
-      "title": "优必选、茉莉奶白合作具身智能机器人茶饮旗舰店开业 - 东方财富",
-      "summary": "优必选、茉莉奶白合作具身智能机器人茶饮旗舰店开业 东方财富",
-      "source": "东方财富",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE96NTNuYVBHX2ZnVWoxQTlnUmJ0NHRNUDh6OVQ4NmJQTGxCLXBhbC1TMjd6RDdKODIyVTVId090aU9XRjFmUWJmd2VKRk5QR19YR2d5S0JWM2lUWWdVM1JidlViM0ZGQQ?oc=5",
-      "confidence": "媒体检索线索 · 请核对原文",
-      "evidence_type": "media_lead"
-    },
-    {
-      "date": "2026-12-28",
-      "category": "application",
-      "title": "中国“人形机器人”走进欧洲汽车工厂（一线探访） - 人民日报",
-      "summary": "中国“人形机器人”走进欧洲汽车工厂（一线探访） 人民日报",
-      "source": "人民日报",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1YS1hGdkppSmRVTjl0SDhFb3FLb1ZGMG8xNTB5WS1IRklyZU5TU2xPLTNkaWFHRGlJeVR3STN6b2V1eFIzUEc1dmFYLUVXS2pRVy1qSG1pZUZBekdtcXkydnlPcU0xSzdFYVVLb3JyWFAycjJsaXRub05nM3c3VjQ?oc=5",
-      "confidence": "媒体检索线索 · 请核对原文",
-      "evidence_type": "media_lead"
-    },
-    {
-      "date": "2026-12-28",
       "category": "application",
       "title": "中国“人形机器人”走进欧洲汽车工厂 - 新华网",
       "summary": "中国“人形机器人”走进欧洲汽车工厂 新华网",
       "source": "新华网",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBvMlFiRjV3dTB4NG5uX2FMVnRQcExlQ1VUZGNCZmFqUVpGQkRNQ0JGTXZoVDg2QVZueEVmeFNRTWhtY05aOE5WYTU0QjBNMjdfUlBsYnU2OFdUcVZTeWZpSTl3dFpxSTlsM0JXbXR6UEtDUHd0UEpTLU9mNkVBUQ?oc=5",
-      "confidence": "媒体检索线索 · 请核对原文",
-      "evidence_type": "media_lead"
-    },
-    {
-      "date": "2026-12-28",
-      "category": "news",
-      "title": "MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务 - 量子位",
-      "summary": "MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务 量子位",
-      "source": "qbitai.com",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1qR0lXUmRkRDloOTRucGw5Tjk0ZzFjMWxnUTNtNnlyN3VkSEk3TlZ6ZzE4S0dIQlp0cnZIV0p6dVo2QkprUE4xRVFNQXg3bmx4TjJoTw?oc=5",
       "confidence": "媒体检索线索 · 请核对原文",
       "evidence_type": "media_lead"
     },
@@ -1487,30 +1437,80 @@
     {
       "date": "2026-12-27",
       "category": "application",
-      "title": "具身智能，闯进工厂！ - 同花顺财经",
-      "summary": "具身智能，闯进工厂！ 同花顺财经",
-      "source": "同花顺财经",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5nLWVNbzVDb1RGSnpmeW4zcVIzTm92b21BT295MnFiYlJxQWxDdm9zRDRKdXpGQU5uNFVzbmp0LThWYUhvX0hVdWl3NmR2by1YTlRiNnI5U09ZTjhZNTdOdXhR?oc=5",
+      "title": "优必选第5000台工业人形机器人下线 工业场景规模化落地提速 - 东方财富",
+      "summary": "优必选第5000台工业人形机器人下线 工业场景规模化落地提速 东方财富",
+      "source": "东方财富",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9pNGxaaF9LSkVoVEl5MmQtcU5UTzh2bnc3ZFdZRVFMUHNXYXNPOTZ3c2h4NGdHNGhzblZycXpkT0dfbkxzbVp6NmZ6TXhucVgxeEdNbDlubmhSM3lJYlZFR3VyTVhsQQ?oc=5",
       "confidence": "媒体检索线索 · 请核对原文",
       "evidence_type": "media_lead"
     },
     {
       "date": "2026-12-27",
       "category": "company",
-      "title": "具身智能芯片融资升温，国产GPU密集下场，如何撼动英伟达 - 东方财富",
-      "summary": "具身智能芯片融资升温，国产GPU密集下场，如何撼动英伟达 东方财富",
-      "source": "东方财富",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBkWV9QTUVVLVRkcGo5X0RJWTB2cEJ4bFNNaVVCd2VCR2ZXMnppTUNMT3FSV09DRzZHanBJX0dIYmJZbjFaa1UtVG1XRU4yaTllWU5aalpMSjVNWGlTOS1rWGhKa0t0QQ?oc=5",
+      "title": "人形机器人迎量产爬坡前的最后一段路，数据与大脑成胜负手 - 21财经",
+      "summary": "人形机器人迎量产爬坡前的最后一段路，数据与大脑成胜负手 21财经",
+      "source": "21财经",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTHJlZThnVm9kZ2ZmdDdXR1NWelh6NDJycFNKZGJtVE1mU1ctRVItT29VTjFEYVgzcDdLYTVSU2tYYmFWQWxIVFlFMEs2VmtxZUVjTUUzSjVJOFVDcFFQenF3Z2cyYjVjY1k4RUcxR3lrcUJoVVIxbC1hQmpoNVpHb3o3d2tiU3JRVERBeQ?oc=5",
       "confidence": "媒体检索线索 · 请核对原文",
       "evidence_type": "media_lead"
     },
     {
       "date": "2026-12-27",
       "category": "application",
-      "title": "优必选第5000台工业人形机器人下线 工业场景规模化落地提速 - 东方财富",
-      "summary": "优必选第5000台工业人形机器人下线 工业场景规模化落地提速 东方财富",
+      "title": "中国“人形机器人”走进欧洲汽车工厂（一线探访） --国际 - 人民网",
+      "summary": "中国“人形机器人”走进欧洲汽车工厂（一线探访） --国际 人民网",
+      "source": "人民网",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1HN2lUVXF3bDhTMHhqUFZpZ2NmbkpNYVFBZVVXQnVHdkRfYzEyeUdoNU83WThTU3d2RGR6VVhpdm8zcEg5b0gtUUwxSnRESGFUVllqU0hVNnN3SVZpamR3OFN4U3ZuODhaejF6dA?oc=5",
+      "confidence": "媒体检索线索 · 请核对原文",
+      "evidence_type": "media_lead"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "news",
+      "title": "雷军回应：目前没有造火箭的计划；iPhone 20 Pro 四曲面玻璃盖板曝光；京东上线「语音支付」功能 - 极客公园",
+      "summary": "雷军回应：目前没有造火箭的计划；iPhone 20 Pro 四曲面玻璃盖板曝光；京东上线「语音支付」功能 极客公园",
+      "source": "geekpark.net",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4yWjBudE92dWRMMFRvd202a25QRXFpcjVTUDFvQlVHQmlPR01zc3MwWER5WGxYQ3lrblFxVHVMZHY5djZPSlBEVW4yVkQ?oc=5",
+      "confidence": "媒体检索线索 · 请核对原文",
+      "evidence_type": "media_lead"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "jobs",
+      "title": "视频丨家务机器人“上岗”前先在这里“闯关” - 北京日报",
+      "summary": "视频丨家务机器人“上岗”前先在这里“闯关” 北京日报",
+      "source": "北京日报",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQejlhQXFCcDhaMUhaZFd2X1JiQ1VVU3BsZkVqd05ZTW5ZNENSZl9GNXNjMVRON29Za25FUm1mU0dUVVdnb2VKTV9hVUU5ell1VHZMSFUtTTBXeVhXU1c2SFNVS1lqdnN4TFpybGUteVJTR1Jxb2YxWGNBV1Z1RE85dw?oc=5",
+      "confidence": "媒体检索线索 · 请核对原文",
+      "evidence_type": "media_lead"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "news",
+      "title": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜 - 量子位",
+      "summary": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜 量子位",
+      "source": "qbitai.com",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA1MVI5ZVB5T1FNb2M2dW1VbjQ1akhqV1pmVG1LN1pNajJDYlVkOERidldiUUlqWWs2dG5id3lQVDBwZkRzNzluN2wxeUxlR0Rnbjc0Wg?oc=5",
+      "confidence": "媒体检索线索 · 请核对原文",
+      "evidence_type": "media_lead"
+    },
+    {
+      "date": "2026-12-25",
+      "category": "company",
+      "title": "行之途完成Pre-A轮融资 加速配送机器人落地社区场景 - 中国科技网",
+      "summary": "行之途完成Pre-A轮融资 加速配送机器人落地社区场景 中国科技网",
+      "source": "中国科技网",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9qRXV6VW5CdXdiYzNidURrNS00WU5hMmdrV1dBaEo1WjJDZTd0YVUwTUR4QUJGSklFVkdSN2dEMWoxZ1hqY3kwQ0pSQ3lwQnVhNTNQZkJ4S0lLOFYtTXc0czJpVUFCdnZQV0t4blVVeTA?oc=5",
+      "confidence": "媒体检索线索 · 请核对原文",
+      "evidence_type": "media_lead"
+    },
+    {
+      "date": "2026-12-25",
+      "category": "company",
+      "title": "【e公司观察】人形机器人标准建设不是订单流水 勿把政策文件读成业绩 - 东方财富",
+      "summary": "【e公司观察】人形机器人标准建设不是订单流水 勿把政策文件读成业绩 东方财富",
       "source": "东方财富",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9pNGxaaF9LSkVoVEl5MmQtcU5UTzh2bnc3ZFdZRVFMUHNXYXNPOTZ3c2h4NGdHNGhzblZycXpkT0dfbkxzbVp6NmZ6TXhucVgxeEdNbDlubmhSM3lJYlZFR3VyTVhsQQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBXQzJIdUo0eUd5eFlISEdqMGtvZEJzZE9tbUN4OTVVZTRXc2had2NHZEhaWE45SHhLNm1MWmZuOEZZRmhZQ2JNV1RmQVJnZ29tci1pWTJ6NVNoRlcwSE9rMA?oc=5",
       "confidence": "媒体检索线索 · 请核对原文",
       "evidence_type": "media_lead"
     }
